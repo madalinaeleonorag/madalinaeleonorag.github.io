@@ -63,7 +63,7 @@ export const DOSEMEMO = {
           { image: 'dosememo/reasons.webp', alt: "A list asking why a dose is skipped: doctor’s advice, side effects, feeling unwell, ran out, away from home, other", caption: "Skipping asks for a reason" },
         ],
         features: [
-          { title: 'Today at a glance', text: 'The date, then what comes next (“Next: 14:00 · two medications”) before any scrolling. Doses grouped by morning, lunch, evening and night, each with “1 of 4 taken” and one tap to mark them all.', ready: true },
+          { title: 'Today at a glance', text: 'The date, then what comes next (“Next: 14:00 · two medications”) before any scrolling. Doses grouped by morning, lunch, evening and night, each with “1 of 4 taken” and one tap to mark them all. Tap a name to see why the dose is there: the plan in words, the next dose and when the box runs out.', ready: true },
           { title: 'Taken, or skipped with a reason', text: 'Record a dose in one tap, or say why you skipped it. Undo is always there for five seconds.', ready: true },
           { title: 'Taken earlier…', text: 'Forgot to tap? Record the dose at the time you actually took it.', ready: true },
           { title: 'While you were away', text: 'After a night out or a hospital stay, answer all the doses you missed in one list, or mark them taken at their times.', ready: true },
@@ -122,7 +122,8 @@ export const DOSEMEMO = {
         text: 'Facts instead of memory, without tracking anything else.',
         shots: [{ image: 'dosememo/history.webp', alt: "History with 93% taken over 7 days, counted from first use, and a bar per medication", caption: "History and adherence" }],
         features: [
-          { title: 'History', text: 'Taken, skipped and missed over 7 or 30 days, per medication and day by day.', ready: true },
+          { title: 'History', text: 'Taken, skipped and missed over 7 or 30 days, per medication and day by day. A dose recorded wrong can be corrected there, with a question before anything changes.', ready: true },
+          { title: 'The month in colour', text: 'The calendar marks each past day: green when every dose was taken, orange when some were, red when none were, with the same said in words.', ready: true },
           { title: 'Patterns, without AI', text: 'After two weeks, plain facts from your own record, such as “14:00 doses at weekends: 5 of 11 missed”. Worked out on the phone, with no judgment and no advice.', ready: true },
           { title: 'List for your doctor', text: 'Your current and paused medications in words, your stock and, if you like, the doses taken over the last four weeks. Print it, save it as a PDF, or send it from your phone’s share menu.', ready: true },
           { title: 'Emergency card', text: 'An image for your lock screen or wallet with only the medications you choose, and your name or allergies if you like, so paramedics can read it without unlocking your phone. Made on the phone; it leaves only when you save or share it.', ready: true },
@@ -138,7 +139,7 @@ export const DOSEMEMO = {
         ],
         features: [
           { title: 'Your look, your size', text: 'Five color themes or your own color, light and dark, text that follows your phone, and larger buttons.', ready: true },
-          { title: 'Labelled tabs', text: 'One layout for everyone: tabs with words at the bottom (Today, Calendar, Drawer, History, Settings) and words on the main buttons, easy to scan at any text size.', ready: true },
+          { title: 'Labelled tabs', text: 'One layout for everyone: tabs with words at the bottom (Today, Calendar, Drawer, History, Settings) and words on the main buttons, easy to scan at any text size. Settings is a short list of categories, and Today stays calm: the progress circle and the streak are optional.', ready: true },
           { title: 'Six languages', text: 'Romanian, English, French, German, Italian and Spanish across the whole app, including reminders. It starts in your phone’s language.', ready: true },
           { title: 'Welcome tour', text: 'Three slides on first launch (private, flexible, reminders), then a short tip the first time each screen opens.', ready: true },
         ],
@@ -154,7 +155,7 @@ export const DOSEMEMO = {
           { title: 'Encrypted on your phone', text: 'An encrypted database, left out of cloud backups. No account, no ads, no tracking.', ready: true },
           { title: 'PIN and fingerprint lock', text: 'Optional, for phones with a screen lock. Forgot the PIN? The phone’s own screen lock lets you back in.', ready: true },
           { title: 'Reminder check', text: 'One list of the Android settings that can delay reminders (notifications, exact times, battery saving), each with a button to fix it.', ready: true },
-          { title: 'Backups you control', text: 'Save everything to a file, protected with a password if you like, and restore it on a new phone. Automatic daily copies stay on the phone, and once a month Today reminds you to keep one somewhere else.', ready: true },
+          { title: 'Backups you control', text: 'Save everything to a file, protected with a password if you like, and restore it on a new phone, after seeing its date and what it holds. Automatic daily copies stay on the phone, and once a month Today reminds you to keep one somewhere else.', ready: true },
           { title: 'A copy every day', text: 'One automatic copy a day stays on the phone, locked with your screen lock, so a mistake can be undone.', ready: true },
         ],
       },
@@ -433,7 +434,7 @@ type Recurrence =
   currentState: [
     {
       label: 'Built',
-      text: 'A pure TypeScript rule engine tested against the reference regimen; Signals state; taken, skipped and missed doses; PRN safety checks and keep-apart rules between medications; native reminders with Taken, Snooze and Skip actions; encrypted SQLite storage; PIN and biometric lock; pause, retroactive logging, supply estimate, adherence history, trip planner with per-trip situations, appointments with reminders; time zones; six languages; light and dark themes with fixed status colors, contrast-tested, and text that scales with the phone; a reminder check, automatic daily backups and medicine name suggestions from the EMA list; an emergency card image drawn on the phone. 247 unit tests.',
+      text: 'A pure TypeScript rule engine tested against the reference regimen; Signals state; taken, skipped and missed doses; PRN safety checks and keep-apart rules between medications; native reminders with Taken, Snooze and Skip actions; encrypted SQLite storage; PIN and biometric lock; pause, retroactive logging, supply estimate, adherence history, trip planner with per-trip situations, appointments with reminders; time zones; six languages; light and dark themes with fixed status colors, contrast-tested, and text that scales with the phone; a reminder check, automatic daily backups and medicine name suggestions from the EMA list; an emergency card image drawn on the phone; history corrections and a restore preview. 263 unit tests.',
     },
     { label: 'Not yet', text: 'A medication keeps its earlier plans with their dates rather than separate Regimen tables, and the summary for the doctor is shared as text, not a PDF. Next: publishing on Google Play.' },
   ],
