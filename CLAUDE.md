@@ -16,7 +16,7 @@ On Windows, run `npm test` from a path with an uppercase drive letter (`C:\...`)
 
 ## Structure
 
-- `src/app/pages/`: `home` (single long page; its sections below the fold are components in `home/sections/`, loaded with `@defer (on viewport; hydrate on viewport)` so their code and data stay out of the first bundle), `work-experience` (overview of the roles; each role has its own page, `work-experience/job`, at `/work-experience/<company slug>` with previous and next links. `work-experience/jobs.ts` prepares the data; route resolvers set the page title, description and breadcrumb, and `app.routes.server.ts` prerenders one page per role), `reviews`, `dosesync` (case study), `project-case-study` (thesis projects), `not-found`.
+- `src/app/pages/`: `home` (single long page; its sections below the fold are components in `home/sections/`, loaded with `@defer (on viewport; hydrate on viewport)` so their code and data stay out of the first bundle), `work-experience` (overview of the roles; each role has its own page, `work-experience/job`, at `/work-experience/<company slug>` with previous and next links. `work-experience/jobs.ts` prepares the data; route resolvers set the page title, description and breadcrumb, and `app.routes.server.ts` prerenders one page per role), `reviews`, `dosememo` (case study), `project-case-study` (thesis projects), `not-found`.
 - `src/app/database/`: all content as typed TypeScript data. Change text here, not in templates.
 - `src/app/interfaces/`: types for that content.
 - `src/app/components/`: `chip`, `review-card`, `svg-icon` (inline UI icons; company logos are files in `public/assets/logos/`, mapped by name in `svg-icon.ts`), `tab-bar` (accessible tabs for the case studies), `image-viewer`.
@@ -44,13 +44,13 @@ On Windows, run `npm test` from a path with an uppercase drive letter (`C:\...`)
 - Component style budget: warning at 10 kB, error at 15 kB.
 - Content is in English, plain and factual.
 
-## DoseSync case study
+## DoseMemo case study
 
-`/projects/dosesync` presents the app in three tabs: **The App** (for potential users, replaces a product landing page), **Product** (design case study) and **Architecture & Development**. Tabs can be linked directly with `#app`, `#product`, `#architecture`.
+`/projects/dosememo` presents the app in three tabs: **The App** (for potential users, replaces a product landing page), **Product** (design case study) and **Architecture & Development**. Tabs can be linked directly with `#app`, `#product`, `#architecture`.
 
-- All content is in `src/app/database/dosesync.ts`. An empty `image` field renders a placeholder; real screenshots go in `public/assets/dosesync/`.
-- The source of truth is `../DoseSync/docs/product-vision.md` plus the DoseSync code. Keep the case study consistent with both, and keep the "Where the code is today" section honest about what is built vs. planned.
-- The DoseSync repo is private, so the page does not link to it.
+- All content is in `src/app/database/dosememo.ts`. An empty `image` field renders a placeholder; real screenshots go in `public/assets/dosememo/`.
+- The source of truth is `../DoseMemo/docs/product-vision.md` plus the DoseMemo code. Keep the case study consistent with both, and keep the "Where the code is today" section honest about what is built vs. planned.
+- The DoseMemo repo is private, so the page does not link to it.
 
 ## Thesis case studies
 
@@ -59,4 +59,4 @@ On Windows, run `npm test` from a path with an uppercase drive letter (`C:\...`)
 - Content is in `src/app/database/waffic.ts` and `university-rating.ts`, typed by `src/app/interfaces/case-study.ts`. Screenshots are in `public/assets/waffic/` and `public/assets/university-rating/`.
 - Sources: the public repos (Waffic is Vue 2 + Vuex, not Angular; UniversityRating is Angular 8, published as "UniView") and the thesis documents (both in Romanian). Keep "Looking back" honest about the weaknesses of the student code.
 - Never publish screenshots that show real people's names, emails or birth dates (the admin messages, user search and profile screens).
-- Layout shared with DoseSync lives in `src/styles/_case-study.scss`; each page adds only its own rules.
+- Layout shared with DoseMemo lives in `src/styles/_case-study.scss`; each page adds only its own rules.

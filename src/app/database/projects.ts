@@ -2,14 +2,14 @@ import { Project } from '../interfaces/project';
 
 export const FEATURED_PROJECTS: Project[] = [
   {
-    id: 'dosesync',
+    id: 'dosememo',
     title: 'DoseMemo',
     type: 'Product Case Study · In Progress',
     description:
       "An offline-first, privacy-first medication app for treatment plans that don't fit a simple daily reminder. From problem discovery and market analysis to a composable schedule rule engine and native reminders, running as an MVP on Android.",
     techStack: ['Angular 21', 'Signals', 'Ionic', 'Capacitor', 'Product Discovery'],
-    imageUrl: 'dosesync/preview.webp',
-    caseStudyUrl: '/projects/dosesync',
+    imageUrl: 'dosememo/preview.webp',
+    caseStudyUrl: '/projects/dosememo',
   },
   {
     id: 'university-rating',

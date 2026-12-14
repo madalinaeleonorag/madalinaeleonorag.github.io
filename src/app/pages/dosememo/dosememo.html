@@ -4,7 +4,7 @@
       <img
         [src]="item.image | assetPath"
         [alt]="item.alt"
-        [appZoomable]="group || 'dosesync'"
+        [appZoomable]="group || 'dosememo'"
         [zoomCaption]="item.caption"
         [attr.loading]="priority ? 'eager' : 'lazy'"
         [attr.fetchpriority]="priority ? 'high' : null"
@@ -57,7 +57,7 @@
       }
     </div>
   </div>
-  <div class="hero__visual" style="view-transition-name: project-dosesync">
+  <div class="hero__visual" style="view-transition-name: project-dosememo">
     <ng-container *ngTemplateOutlet="shot; context: { $implicit: project.hero, priority: true }" />
   </div>
 </header>
@@ -112,7 +112,7 @@
                   <ng-container
                     *ngTemplateOutlet="
                       shot;
-                      context: { $implicit: screen, group: 'dosesync-features' }
+                      context: { $implicit: screen, group: 'dosememo-features' }
                     "
                   />
                 }
@@ -200,7 +200,7 @@
           @for (screen of project.gallery; track screen.image + screen.caption) {
             <div class="gallery__item">
               <ng-container
-                *ngTemplateOutlet="shot; context: { $implicit: screen, group: 'dosesync-gallery' }"
+                *ngTemplateOutlet="shot; context: { $implicit: screen, group: 'dosememo-gallery' }"
               />
             </div>
           }
@@ -217,8 +217,8 @@
           advice from your doctor or pharmacist.
         </p>
         <p class="legal-links">
-          <a routerLink="/projects/dosesync/privacy">Privacy policy</a> ·
-          <a routerLink="/projects/dosesync/terms">Terms of use</a>
+          <a routerLink="/projects/dosememo/privacy">Privacy policy</a> ·
+          <a routerLink="/projects/dosememo/terms">Terms of use</a>
         </p>
       </section>
     </div>

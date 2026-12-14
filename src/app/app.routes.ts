@@ -67,8 +67,8 @@ export const routes: Routes = [
     },
   },
   {
-    path: 'projects/dosesync',
-    loadComponent: () => import('./pages/dosesync/dosesync').then((m) => m.DoseSync),
+    path: 'projects/dosememo',
+    loadComponent: () => import('./pages/dosememo/dosememo').then((m) => m.DoseMemo),
     title: 'DoseMemo: medication scheduling for complex treatment plans',
     data: {
       breadcrumb: 'DoseMemo',
@@ -76,6 +76,10 @@ export const routes: Routes = [
         'DoseMemo is an offline-first, privacy-first medication app for treatment plans that a simple daily reminder cannot handle. Product case study and architecture.',
     },
   },
+  // Addresses from before the rename (14 December 2026) keep working.
+  { path: 'projects/dosesync', redirectTo: '/projects/dosememo', pathMatch: 'full' },
+  { path: 'projects/dosesync/privacy', redirectTo: '/projects/dosememo/privacy', pathMatch: 'full' },
+  { path: 'projects/dosesync/terms', redirectTo: '/projects/dosememo/terms', pathMatch: 'full' },
   {
     path: 'projects/waffic',
     loadComponent: () =>
@@ -101,9 +105,9 @@ export const routes: Routes = [
     },
   },
   {
-    path: 'projects/dosesync/privacy',
+    path: 'projects/dosememo/privacy',
     loadComponent: () =>
-      import('./pages/dosesync-legal/dosesync-legal').then((m) => m.DoseSyncLegal),
+      import('./pages/dosememo-legal/dosememo-legal').then((m) => m.DoseMemoLegal),
     title: 'DoseMemo privacy policy',
     data: {
       breadcrumb: 'DoseMemo privacy policy',
@@ -112,9 +116,9 @@ export const routes: Routes = [
     },
   },
   {
-    path: 'projects/dosesync/terms',
+    path: 'projects/dosememo/terms',
     loadComponent: () =>
-      import('./pages/dosesync-legal/dosesync-legal').then((m) => m.DoseSyncLegal),
+      import('./pages/dosememo-legal/dosememo-legal').then((m) => m.DoseMemoLegal),
     title: 'DoseMemo terms of use',
     data: {
       breadcrumb: 'DoseMemo terms of use',

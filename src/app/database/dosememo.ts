@@ -1,6 +1,6 @@
 // Content for the DoseMemo case study page.
-// To replace a placeholder, put the image in public/assets/dosesync/ and set `image`
-// (for example `image: 'dosesync/today.webp'`). Empty `image` renders a placeholder box.
+// To replace a placeholder, put the image in public/assets/dosememo/ and set `image`
+// (for example `image: 'dosememo/today.webp'`). Empty `image` renders a placeholder box.
 
 export interface CaseStudyImage {
   image: string;
@@ -8,19 +8,19 @@ export interface CaseStudyImage {
   caption: string;
 }
 
-export const DOSESYNC = {
+export const DOSEMEMO = {
   title: 'DoseMemo',
-  /** Renamed from DoseSync on 14 December 2026; the address and the package ID keep the old name. */
+  /** Renamed from DoseSync on 14 December 2026. The old /projects/dosesync addresses redirect here. */
   formerName: 'DoseSync',
   slogan: "Medication scheduling for treatment plans that don't fit a simple daily reminder.",
   tagline: 'Offline-first · Privacy-first · Android (iOS later)',
   status: 'MVP 0 and MVP 1 features running on my Android phone',
   techStack: ['Angular 21', 'Signals', 'Ionic', 'Capacitor', 'TypeScript', 'SQLCipher', 'Vitest'],
-  githubUrl: 'https://github.com/madalinaeleonorag/DoseSync',
+  githubUrl: 'https://github.com/madalinaeleonorag/DoseMemo',
 
   // Screenshots use made-up demo medications, never real health data.
   hero: {
-    image: 'dosesync/today.webp',
+    image: 'dosememo/today.webp',
     alt: 'DoseMemo Today view: 5 of 6 doses done, the next dose with Taken and Skip buttons, and an upcoming appointment',
     caption: 'Today: the next dose first, then upcoming appointments',
   } as CaseStudyImage,
@@ -59,13 +59,15 @@ export const DOSESYNC = {
         title: 'Your day at a glance',
         text: 'Open the app and see what to take now. One tap records it; skipping asks why, so you and your doctor know.',
         shots: [
-          { image: 'dosesync/today.webp', alt: "Today view: 5 of 6 doses done, the next dose with Taken and Skip, and an appointment in two days", caption: "Today: the next dose first" },
-          { image: 'dosesync/reasons.webp', alt: "A list asking why a dose is skipped: doctor’s advice, side effects, feeling unwell, ran out, away from home, other", caption: "Skipping asks for a reason" },
+          { image: 'dosememo/today.webp', alt: "Today view: 5 of 6 doses done, the next dose with Taken and Skip, and an appointment in two days", caption: "Today: the next dose first" },
+          { image: 'dosememo/reasons.webp', alt: "A list asking why a dose is skipped: doctor’s advice, side effects, feeling unwell, ran out, away from home, other", caption: "Skipping asks for a reason" },
         ],
         features: [
           { title: 'Today at a glance', text: 'Doses grouped by morning, lunch, evening and night. The next one is always at the top.', ready: true },
           { title: 'Taken, or skipped with a reason', text: 'Record a dose in one tap, or say why you skipped it. Undo is always there for five seconds.', ready: true },
           { title: 'Taken earlier…', text: 'Forgot to tap? Record the dose at the time you actually took it.', ready: true },
+          { title: 'While you were away', text: 'After a night out or a hospital stay, answer all the doses you missed in one list, or mark them taken at their times.', ready: true },
+          { title: 'Your own notes', text: 'With food, empty stomach, swallow whole, keep in the fridge: shown on the dose and in the reminder.', ready: true },
           { title: 'Reminders that work from the notification', text: 'Taken, Snooze and Skip right from the reminder, with names hidden on the lock screen if you like. An unanswered reminder rings again every 5 minutes, or stays on screen until you answer.', ready: true },
         ],
       },
@@ -73,12 +75,16 @@ export const DOSESYNC = {
         title: 'Schedules that fit real treatment plans',
         text: 'Most apps assume one pill a day. DoseMemo follows the plan your doctor actually wrote.',
         shots: [
-          { image: 'dosesync/editor-when.webp', alt: "Medication editor: every day at 08:00, 14:00 and 23:00, counted as missed after 4 hours, with start and end dates", caption: "Several times a day, with a course length" },
-          { image: 'dosesync/calendar.webp', alt: "Month calendar with dose dots, the next period estimate in pink and an appointment marker", caption: "Calendar with a cycle estimate" },
+          { image: 'dosememo/editor-when.webp', alt: "Medication editor: every day at 08:00, 14:00 and 23:00, counted as missed after 4 hours, with start and end dates", caption: "Several times a day, with a course length" },
+          { image: 'dosememo/calendar.webp', alt: "Month calendar with dose dots, the next period estimate in pink and an appointment marker", caption: "Calendar with a cycle estimate" },
         ],
         features: [
-          { title: 'Flexible schedules', text: 'Every day, chosen weekdays, days of the month, every few hours, seasonal, once, or only when needed.', ready: true },
-          { title: 'Courses that follow your cycle', text: 'Mark day 1 of your period and a 10-day course starts from it. The next start is estimated, never assumed.', ready: true },
+          { title: 'Flexible schedules', text: 'Every day, chosen weekdays, days of the month, every few hours, days on and days off, seasonal, once, or only when needed.', ready: true },
+          { title: 'Amounts that change', text: 'Half a tablet on some days and a whole one on others, or a dose that steps down over weeks. Stock counts each day’s amount.', ready: true },
+          { title: 'Plan changes that keep the past', text: 'Change a dose or time from today or from a chosen date. Earlier days keep the plan they had, and a short timeline shows what changed when.', ready: true },
+          { title: 'Live preview', text: 'While you set up a medication, a month view marks the dose days and lists the next five doses.', ready: true },
+          { title: 'Times that follow your routine', text: 'Tie a dose to waking up or a meal, such as 30 minutes before breakfast, with later weekend times and a “running late this morning?” button.', ready: true },
+          { title: 'Courses that follow your cycle', text: 'Mark day 1 of your period and a 10-day course starts from it. Periods can also be logged on their own. The next start is estimated, never assumed.', ready: true },
           { title: 'Pause without losing history', text: 'Stop a treatment for a while and resume it later. Past records stay as they were.', ready: true },
           { title: 'Safe as-needed doses', text: 'A daily maximum and a minimum gap, with a clear warning before you log one too many.', ready: true },
         ],
@@ -86,43 +92,44 @@ export const DOSESYNC = {
       {
         title: 'Stock and refills',
         text: 'Know what is in the drawer before it runs out.',
-        shots: [{ image: 'dosesync/drawer.webp', alt: "Medication drawer with stock counts, low-stock badges and the date each one runs out", caption: "Drawer: counts and “runs out around”" }],
+        shots: [{ image: 'dosememo/drawer.webp', alt: "Medication drawer with stock counts, low-stock badges and the date each one runs out", caption: "Drawer: counts and “runs out around”" }],
         features: [
           { title: 'Stock that counts itself', text: 'Every dose you take is subtracted, and undo puts it back.', ready: true },
           { title: 'Runs out around…', text: 'An estimated date for each medication, including courses that follow your cycle.', ready: true },
           { title: 'Low-stock reminder', text: 'A notification when a count reaches the level you chose.', ready: true },
           { title: 'Restock in one tap', text: 'Add a whole box at once. The amount is remembered, so the next refill is one tap.', ready: true },
+          { title: 'Expiry and prescription dates', text: 'A warning when a box expires before you finish it, or when the prescription ends before your stock does.', ready: true },
         ],
       },
       {
         title: 'Trips and appointments',
         text: 'Life does not stop for a treatment plan, so DoseMemo plans around it.',
         shots: [
-          { image: 'dosesync/trip.webp', alt: "Trip planner with Flying ticked twice and a packing list checked against the drawer", caption: "Plan a trip, including flights" },
-          { image: 'dosesync/appointment-form.webp', alt: "Appointment form with title, date, time, place and notes", caption: "Appointments with reminders" },
+          { image: 'dosememo/trip.webp', alt: "Trip planner with Flying ticked twice and a packing list checked against the drawer", caption: "Plan a trip, including flights" },
+          { image: 'dosememo/appointment-form.webp', alt: "Appointment form with title, date, time, place and notes", caption: "Appointments with reminders" },
         ],
         features: [
           { title: 'Plan a trip', text: 'How much of each medication to pack, and whether you have enough. Tick “flying” and the medication you take for flights is packed too.', ready: true },
           { title: 'Appointments', text: 'Doctor visits and tests on Today and in the calendar, with reminders the evening before and two hours before.', ready: true },
-          { title: 'Time zones', text: 'Abroad, keep taking doses at home time or move them to local time.', ready: true },
+          { title: 'Time zones', text: 'Abroad, keep taking doses at home time, move them to local time, or move them gradually, one hour a day.', ready: true },
         ],
       },
       {
         title: 'A record for you and your doctor',
         text: 'Facts instead of memory, without tracking anything else.',
-        shots: [{ image: 'dosesync/history.webp', alt: "History with 93% taken over 7 days, counted from first use, and a bar per medication", caption: "History and adherence" }],
+        shots: [{ image: 'dosememo/history.webp', alt: "History with 93% taken over 7 days, counted from first use, and a bar per medication", caption: "History and adherence" }],
         features: [
           { title: 'History', text: 'Taken, skipped and missed over 7 or 30 days, per medication and day by day.', ready: true },
-          { title: 'Record for your doctor', text: 'A one-page PDF of what you took and skipped.', ready: false },
+          { title: 'List for your doctor', text: 'Your current medications in words, the doses taken over the last four weeks and your stock, to show or send from your phone’s share menu.', ready: true },
         ],
       },
       {
         title: 'Comfortable for everyone',
         text: 'Large, clear and calm, whether you love modern apps or prefer words on every button.',
         shots: [
-          { image: 'dosesync/simple.webp', alt: "Today in the simple layout: larger text and labelled tabs at the bottom", caption: "Simple layout with larger text" },
-          { image: 'dosesync/dark.webp', alt: "Today in the dark Burgundy theme", caption: "Dark mode" },
-          { image: 'dosesync/tour.webp', alt: "Welcome tour slide: choose light or dark and the text size", caption: "A short welcome tour" },
+          { image: 'dosememo/simple.webp', alt: "Today in the simple layout: larger text and labelled tabs at the bottom", caption: "Simple layout with larger text" },
+          { image: 'dosememo/dark.webp', alt: "Today in the dark Burgundy theme", caption: "Dark mode" },
+          { image: 'dosememo/tour.webp', alt: "Welcome tour slide: choose light or dark and the text size", caption: "A short welcome tour" },
         ],
         features: [
           { title: 'Your look, your size', text: 'Five color themes or your own color, light and dark, text that follows your phone, and larger buttons.', ready: true },
@@ -135,8 +142,8 @@ export const DOSESYNC = {
         title: 'Private and secure',
         text: 'Health information belongs to you, so it never leaves your phone unless you send it.',
         shots: [
-          { image: 'dosesync/lock.webp', alt: "Lock screen with a large number pad and a link for a forgotten PIN", caption: "Optional PIN lock" },
-          { image: 'dosesync/security.webp', alt: "Settings: encrypted on this phone, PIN lock, fingerprint, and how to get back in after forgetting the PIN", caption: "Encryption and lock settings" },
+          { image: 'dosememo/lock.webp', alt: "Lock screen with a large number pad and a link for a forgotten PIN", caption: "Optional PIN lock" },
+          { image: 'dosememo/security.webp', alt: "Settings: encrypted on this phone, PIN lock, fingerprint, and how to get back in after forgetting the PIN", caption: "Encryption and lock settings" },
         ],
         features: [
           { title: 'Encrypted on your phone', text: 'An encrypted database, left out of cloud backups. No account, no ads, no tracking.', ready: true },
@@ -160,7 +167,7 @@ export const DOSESYNC = {
 
     // Shown under the title. Set live to true once the app is published.
     playStore: {
-      url: 'https://play.google.com/store/apps/details?id=com.dosesync.app',
+      url: 'https://play.google.com/store/apps/details?id=io.github.madalinaeleonorag.dosememo',
       live: false,
     },
 
@@ -263,29 +270,29 @@ export const DOSESYNC = {
   ],
 
   screens: [
-    { image: 'dosesync/calendar.webp', alt: "Month calendar with dose dots, predicted period days and an appointment marker", caption: "Calendar with cycle estimate and appointments" },
-    { image: 'dosesync/editor.webp', alt: "Medication editor with name, strength, dose, instructions and color", caption: "Medication editor" },
-    { image: 'dosesync/drawer.webp', alt: "Medication drawer with stock counts, low-stock badges and runs-out dates", caption: "Drawer: stock and “runs out around”" },
-    { image: 'dosesync/history.webp', alt: "History with 93% taken over 7 days and a bar per medication", caption: "History and adherence" },
-    { image: 'dosesync/trip.webp', alt: "Trip planner with Flying ticked twice and a packing list with stock checks", caption: "Trip planner with situations" },
-    { image: 'dosesync/dark.webp', alt: "Today view in the dark Burgundy theme", caption: "Dark mode" },
-    { image: 'dosesync/simple.webp', alt: "Today view in the simple layout with labelled tabs and larger text", caption: "Simple layout, larger text" },
+    { image: 'dosememo/calendar.webp', alt: "Month calendar with dose dots, predicted period days and an appointment marker", caption: "Calendar with cycle estimate and appointments" },
+    { image: 'dosememo/editor.webp', alt: "Medication editor with name, strength, dose, instructions and color", caption: "Medication editor" },
+    { image: 'dosememo/drawer.webp', alt: "Medication drawer with stock counts, low-stock badges and runs-out dates", caption: "Drawer: stock and “runs out around”" },
+    { image: 'dosememo/history.webp', alt: "History with 93% taken over 7 days and a bar per medication", caption: "History and adherence" },
+    { image: 'dosememo/trip.webp', alt: "Trip planner with Flying ticked twice and a packing list with stock checks", caption: "Trip planner with situations" },
+    { image: 'dosememo/dark.webp', alt: "Today view in the dark Burgundy theme", caption: "Dark mode" },
+    { image: 'dosememo/simple.webp', alt: "Today view in the simple layout with labelled tabs and larger text", caption: "Simple layout, larger text" },
   ] as CaseStudyImage[],
 
   // "More screens" carousel at the end of The App tab.
   gallery: [
-    { image: 'dosesync/today.webp', alt: "Today view with the next dose and an upcoming appointment", caption: "Today" },
-    { image: 'dosesync/appointments.webp', alt: "Today view scrolled to the appointments section", caption: "Appointments on Today" },
-    { image: 'dosesync/editor.webp', alt: "Medication editor: name, strength, dose and color", caption: "Adding a medication" },
-    { image: 'dosesync/settings.webp', alt: "Settings: layout, light or dark, text size and color themes", caption: "Appearance settings" },
-    { image: 'dosesync/about.webp', alt: "About screen: why the app exists and how to send an honest review", caption: "About and feedback" },
-    { image: 'dosesync/reasons.webp', alt: "Skip reasons list", caption: "Why a dose was skipped" },
-    { image: 'dosesync/calendar.webp', alt: "Month calendar with cycle estimate", caption: "Calendar" },
-    { image: 'dosesync/drawer.webp', alt: "Medication drawer", caption: "Drawer" },
-    { image: 'dosesync/history.webp', alt: "History and adherence", caption: "History" },
-    { image: 'dosesync/trip.webp', alt: "Trip planner", caption: "Trip planner" },
-    { image: 'dosesync/dark.webp', alt: "Dark mode", caption: "Dark mode" },
-    { image: 'dosesync/lock.webp', alt: "Lock screen", caption: "Lock screen" },
+    { image: 'dosememo/today.webp', alt: "Today view with the next dose and an upcoming appointment", caption: "Today" },
+    { image: 'dosememo/appointments.webp', alt: "Today view scrolled to the appointments section", caption: "Appointments on Today" },
+    { image: 'dosememo/editor.webp', alt: "Medication editor: name, strength, dose and color", caption: "Adding a medication" },
+    { image: 'dosememo/settings.webp', alt: "Settings: layout, light or dark, text size and color themes", caption: "Appearance settings" },
+    { image: 'dosememo/about.webp', alt: "About screen: why the app exists and how to send an honest review", caption: "About and feedback" },
+    { image: 'dosememo/reasons.webp', alt: "Skip reasons list", caption: "Why a dose was skipped" },
+    { image: 'dosememo/calendar.webp', alt: "Month calendar with cycle estimate", caption: "Calendar" },
+    { image: 'dosememo/drawer.webp', alt: "Medication drawer", caption: "Drawer" },
+    { image: 'dosememo/history.webp', alt: "History and adherence", caption: "History" },
+    { image: 'dosememo/trip.webp', alt: "Trip planner", caption: "Trip planner" },
+    { image: 'dosememo/dark.webp', alt: "Dark mode", caption: "Dark mode" },
+    { image: 'dosememo/lock.webp', alt: "Lock screen", caption: "Lock screen" },
   ] as CaseStudyImage[],
 
   roadmap: [
@@ -323,8 +330,9 @@ export const DOSESYNC = {
       title: 'For the doctor',
       status: 'Later',
       items: [
-        'One-page PDF record',
-        'Audit trail when a regimen changes',
+        'Medication list for doctor visits (done early, shared as text)',
+        'Plan changes that keep history (done early)',
+        'Automatic encrypted backups to a folder you choose',
         'Travel pack quantity calculator (done early, with situations such as flying)',
         'Home-screen widgets',
         'Optional cloud backup and caregiver sharing, after a privacy review',
@@ -420,7 +428,7 @@ type Recurrence =
       label: 'Built',
       text: 'A pure TypeScript rule engine tested against the reference regimen; Signals state; taken, skipped and missed doses; PRN safety checks; native reminders with Taken, Snooze and Skip actions; encrypted SQLite storage; PIN and biometric lock; pause, retroactive logging, supply estimate, adherence history, trip planner with per-trip situations, appointments with reminders; time zones; Romanian and English; light and dark themes with fixed status colors, contrast-tested, and text that scales with the phone. 106 unit tests.',
     },
-    { label: 'Not yet', text: 'The model is still one flat Medication rather than separate Regimens, and there is no PDF record yet. Next: the Google Play closed test.' },
+    { label: 'Not yet', text: 'A medication keeps its earlier plans with their dates rather than separate Regimen tables, and the summary for the doctor is shared as text, not a PDF. Next: the Google Play closed test.' },
   ],
 
   release: [

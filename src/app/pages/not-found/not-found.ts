@@ -13,7 +13,7 @@ import { RouterLink } from '@angular/router';
       <p>The link may be old, or the address may have a typo.</p>
       <div class="actions">
         <a class="btn btn-primary" routerLink="/">Go to the home page</a>
-        <a class="btn btn-secondary" routerLink="/projects/dosesync">See the DoseMemo case study</a>
+        <a class="btn btn-secondary" routerLink="/projects/dosememo">See the DoseMemo case study</a>
       </div>
     </section>
   `,

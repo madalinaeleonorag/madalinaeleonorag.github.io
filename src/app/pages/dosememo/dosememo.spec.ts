@@ -1,19 +1,19 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { provideRouter } from '@angular/router';
 
-import { DoseSync } from './dosesync';
+import { DoseMemo } from './dosememo';
 
-describe('DoseSync', () => {
-  let component: DoseSync;
-  let fixture: ComponentFixture<DoseSync>;
+describe('DoseMemo', () => {
+  let component: DoseMemo;
+  let fixture: ComponentFixture<DoseMemo>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [DoseSync],
+      imports: [DoseMemo],
       providers: [provideRouter([])],
     }).compileComponents();
 
-    fixture = TestBed.createComponent(DoseSync);
+    fixture = TestBed.createComponent(DoseMemo);
     component = fixture.componentInstance;
     await fixture.whenStable();
   });

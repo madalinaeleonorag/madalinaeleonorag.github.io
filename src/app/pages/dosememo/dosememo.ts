@@ -7,9 +7,9 @@ import { Tab, TabBar } from '../../components/tab-bar/tab-bar';
 import { Chip } from '../../components/chip/chip';
 import { Zoomable } from '../../components/image-viewer/zoomable';
 import { AssetPathPipe } from '../../pipes/asset-path-pipe';
-import { DOSESYNC } from '../../database/dosesync';
+import { DOSEMEMO } from '../../database/dosememo';
 
-// Fragments let each tab be shared directly, e.g. /projects/dosesync#architecture
+// Fragments let each tab be shared directly, e.g. /projects/dosememo#architecture
 const TABS: Tab[] = [
   { id: 'app', label: 'The App' },
   { id: 'product', label: 'Product' },
@@ -18,17 +18,17 @@ const TABS: Tab[] = [
 const TAB_FRAGMENTS = TABS.map((tab) => tab.id);
 
 @Component({
-  selector: 'app-dosesync',
+  selector: 'app-dosememo',
   changeDetection: ChangeDetectionStrategy.OnPush,
   imports: [TabBar, NgTemplateOutlet, Chip, AssetPathPipe, Zoomable, RouterLink],
-  templateUrl: './dosesync.html',
-  styleUrl: './dosesync.scss',
+  templateUrl: './dosememo.html',
+  styleUrl: './dosememo.scss',
 })
-export class DoseSync {
+export class DoseMemo {
   private router = inject(Router);
   private route = inject(ActivatedRoute);
 
-  readonly project = DOSESYNC;
+  readonly project = DOSEMEMO;
   readonly tabs = TABS;
 
   selectedTab = toSignal(

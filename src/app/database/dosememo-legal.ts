@@ -1,7 +1,7 @@
 export type Language = 'en' | 'ro';
 
-// Copy of DoseSync/src/app/legal/legal-documents.ts (privacy policy and terms), published for Google Play
-// (madalinaeleonorag.github.io/projects/dosesync/privacy and /terms). Keep both copies the same.
+// Copy of DoseMemo/src/app/legal/legal-documents.ts (privacy policy and terms), published for Google Play
+// (madalinaeleonorag.github.io/projects/dosememo/privacy and /terms). Keep both copies the same.
 // Drafted for review: have them checked by a lawyer before the Google Play release.
 
 export interface LegalSection {
@@ -18,7 +18,7 @@ export interface LegalDocument {
 export type LegalDocumentId = 'privacy' | 'terms';
 
 export const LEGAL_UPDATED = '2026-12-14';
-export const SOURCE_URL = 'https://github.com/madalinaeleonorag/DoseSync';
+export const SOURCE_URL = 'https://github.com/madalinaeleonorag/DoseMemo';
 export const COPYRIGHT = '© 2026 Mădălina-Eleonora Gheorghe';
 const CONTACT = 'madalinaeleonora.gheorghe@gmail.com';
 
@@ -43,7 +43,7 @@ const privacyEn: LegalDocument = {
     {
       heading: 'What the app keeps on your phone',
       paragraphs: [
-        'Medications and how to take them; the doses you take, skip or miss, with the reasons you choose; stock counts; menstrual cycle dates if you use them; appointments; and your settings.',
+        'Medications and how to take them, including earlier plans and your own notes; the doses you take, skip or miss, with the reasons you choose; stock counts, and box expiry and prescription dates if you add them; menstrual cycle dates if you use them; appointments; the times of your daily routine; and your settings.',
         'Much of this is health information, a special category of personal data under Article 9 of the GDPR. You create it, it stays on your device, and it is used only to show your plan, remind you and keep your history.',
         'If you set a PIN, only a scrambled form of it (a salted PBKDF2 hash) is stored, never the PIN itself.',
       ],
@@ -61,6 +61,7 @@ const privacyEn: LegalDocument = {
       paragraphs: [
         'Only when you choose to:',
         'Backup file. "Export backup" creates a file with all your DoseMemo information and lets you choose where to save or send it. The file is not encrypted, so keep it somewhere safe.',
+        'Medication list. "Prepare summary" shows a list of your current medications, the doses taken in the last four weeks and your stock, for a doctor visit. "Share" passes it as text to the app you pick in your phone’s share menu; nothing is sent unless you do.',
         'Feedback and contact. If you write to the developer from the About screen, or answer the short feedback form the app offers after 3, 7 and 30 days of use, your own email app sends the message. The form adds only your answers, the app version and the language; you can read and change everything before sending. The developer then receives your email address and what you wrote, uses them only to reply and to improve DoseMemo, and deletes them within two years, or sooner if you ask. The legal bases are answering your request (Article 6(1)(b) GDPR) and the legitimate interest of improving the app (Article 6(1)(f)). Please do not include health details you want to keep private; if you do, they are used only to answer you.',
         'Links. The About screen links to Google Play, LinkedIn, the developer’s website and, if shown, an optional donation page. They open outside DoseMemo and their own privacy policies apply. The website counts visits with GoatCounter, without cookies and without collecting personal data.',
       ],
@@ -119,7 +120,7 @@ const privacyRo: LegalDocument = {
     {
       heading: 'Ce păstrează aplicația pe telefon',
       paragraphs: [
-        'Medicamentele și modul de administrare; dozele luate, sărite sau ratate, cu motivele alese de tine; cantitățile din sertar; datele ciclului menstrual, dacă le folosești; programările; și setările tale.',
+        'Medicamentele și modul de administrare, inclusiv planurile anterioare și notițele tale; dozele luate, sărite sau ratate, cu motivele alese de tine; cantitățile din sertar și, dacă le adaugi, datele de expirare ale cutiilor și de valabilitate ale rețetelor; datele ciclului menstrual, dacă le folosești; programările; orele rutinei tale zilnice; și setările tale.',
         'Multe dintre acestea sunt date privind sănătatea, o categorie specială de date cu caracter personal conform articolului 9 din GDPR. Tu le creezi, ele rămân pe dispozitiv și sunt folosite doar pentru a-ți arăta planul, a-ți aminti și a păstra istoricul.',
         'Dacă setezi un PIN, se păstrează doar o formă codificată a lui (hash PBKDF2 cu sare), niciodată PIN-ul însuși.',
       ],
@@ -137,6 +138,7 @@ const privacyRo: LegalDocument = {
       paragraphs: [
         'Doar când alegi tu:',
         'Fișierul de copie. „Exportă copia” creează un fișier cu toate informațiile din DoseMemo și te lasă să alegi unde îl salvezi sau cui îl trimiți. Fișierul nu este criptat, așa că păstrează-l într-un loc sigur.',
+        'Lista de medicamente. „Pregătește rezumatul” arată o listă cu medicamentele tale de acum, dozele luate în ultimele patru săptămâni și stocul, pentru o vizită la medic. „Trimite” o dă ca text aplicației pe care o alegi din meniul de partajare al telefonului; nu se trimite nimic dacă nu faci asta.',
         'Păreri și contact. Dacă îi scrii dezvoltatorului din ecranul Despre sau răspunzi la formularul scurt de păreri pe care aplicația ți-l propune după 3, 7 și 30 de zile de folosire, mesajul este trimis de propria ta aplicație de e-mail. Formularul adaugă doar răspunsurile tale, versiunea aplicației și limba; poți citi și schimba totul înainte de trimitere. Dezvoltatorul primește adresa ta de e-mail și ce ai scris, le folosește doar pentru a-ți răspunde și a îmbunătăți DoseMemo și le șterge în cel mult doi ani sau mai devreme, dacă ceri. Temeiurile legale sunt răspunsul la solicitarea ta (articolul 6 alineatul (1) litera (b) din GDPR) și interesul legitim de a îmbunătăți aplicația (articolul 6 alineatul (1) litera (f)). Te rog să nu incluzi detalii de sănătate pe care vrei să le păstrezi private; dacă o faci, sunt folosite doar pentru a-ți răspunde.',
         'Linkuri. Ecranul Despre conține linkuri către Google Play, LinkedIn, site-ul dezvoltatorului și, dacă apare, o pagină opțională de donații. Acestea se deschid în afara DoseMemo și se aplică propriile lor politici de confidențialitate. Site-ul numără vizitele cu GoatCounter, fără cookie-uri și fără a colecta date personale.',
       ],

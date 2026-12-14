@@ -4,7 +4,7 @@ import { ImageViewer, ViewerImage } from '../../services/image-viewer';
 /**
  * Makes an image open full screen on click, tap or Enter.
  * Images with the same group name open as one set with previous / next, in page order.
- * Usage: <img appZoomable="dosesync" [zoomCaption]="caption" ... />
+ * Usage: <img appZoomable="dosememo" [zoomCaption]="caption" ... />
  */
 @Directive({
   selector: 'img[appZoomable]',

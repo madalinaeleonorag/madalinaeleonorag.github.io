@@ -1,5 +1,5 @@
 // Shape of a project case study page (/projects/:slug), used by the thesis projects.
-// The DoseSync page has its own, richer layout and data in database/dosesync.ts.
+// The DoseMemo page has its own, richer layout and data in database/dosememo.ts.
 
 export interface CaseStudyShot {
   /** Path under public/assets/, for example 'waffic/map.webp'. Empty renders a placeholder. */
