@@ -2,6 +2,9 @@
   "routes": {
     "/": {},
     "/404": {},
+    "/projects/dosememo": {},
+    "/projects/dosememo/privacy": {},
+    "/projects/dosememo/terms": {},
     "/projects/dosesync": {},
     "/projects/dosesync/privacy": {},
     "/projects/dosesync/terms": {},
