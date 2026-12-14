@@ -36,6 +36,9 @@
        "filter", "scaffolded" then fails. Turning ligatures off keeps the text
        searchable as plain ASCII. */
         font-variant-ligatures: none;
+        /* ATS: Chrome 159 kerns "Ty"/"Te" pairs into separate text runs, so "TypeScript"
+       extracts as "T ypeScript" and fails keyword search. No kerning, no split. */
+        font-kerning: none;
         -webkit-font-variant-ligatures: none;
         font-feature-settings:
           'liga' 0,
@@ -340,14 +343,11 @@
             inherited and improved.
           </li>
           <li>
-            Built the <strong>permission-import</strong> feature that makes configuring a new client
-            easier. Importing is destructive, so users were afraid to use it; it now shows exactly
-            what it will change before changing anything. Also built
-            <strong>delegated access</strong>,
-            <span class="nb">multi-factor-authentication</span> management, and the configuration
-            behind <strong>in-app notifications</strong>. Redesigned the notification widget the
-            lead started: a design per notification status, and important ones that cannot be
-            deleted.
+            Built <strong>delegated access</strong>,
+            <span class="nb">multi-factor-authentication</span> management, a permission import
+            that previews its changes, and the configuration behind
+            <strong>in-app notifications</strong>. Redesigned the notification widget the lead
+            started: a design per notification status, and important ones that cannot be deleted.
           </li>
           <li>
             Consolidating components copy-pasted across <strong>seven applications</strong> into one
@@ -361,9 +361,12 @@
             <strong
               >Rebuilt the last application left in the legacy codebase so it could finally be
               archived</strong
-            >, reconstructing unfinished behaviour from the original documentation. Co-maintain the
-            platform&rsquo;s <strong>TypeScript SDK</strong>, generated from
-            <strong>14 OpenAPI specifications</strong> into four published npm packages.
+            >, reconstructing unfinished behaviour from the original documentation. Carry two
+            products other teams started, a <strong>PDF template designer</strong> and a
+            <strong>configuration console</strong> across every environment, and am the main
+            developer of the content-management portal. Co-maintain the platform&rsquo;s
+            <strong>TypeScript SDK</strong>, generated from
+            <strong>19 OpenAPI specifications</strong> into four published npm packages.
           </li>
           <li>
             <strong>Recognised in a call across the whole services group</strong> for having been
@@ -371,13 +374,19 @@
             relies on.
           </li>
           <li>
+            <strong>Own the front-end release scope and backlog</strong> across the products: what
+            each release ships and when it is done, with blocked work turned into precise backend
+            tickets. Review the team&rsquo;s code across the stack (<strong>60+</strong> pull requests
+            since September), and built a status hub so managers and developers see every
+            product&rsquo;s real state.
+          </li>
+          <li>
             Extended the product design from our designer&rsquo;s first draft of header and sidenav
             placement: designed the screens it did not cover, then applied and refined the result
             across the estate, with accessibility written into each component (ARIA, keyboard,
             per-row table labels, focus restore). Ran the technical interview for
             <strong>two</strong> partner-vendor engineers joining the team, mentor engineers, and
-            <strong>automate the repetitive half of the delivery work I own with AI tooling</strong>
-            as a personal workflow.
+            <strong>automate the repetitive half of the delivery work I own with AI tooling</strong>.
           </li>
         </ul>
       </div>
@@ -465,11 +474,9 @@
           <li>
             Product-browsing and cart team on an AEM-driven e-commerce platform serving
             <strong>6</strong> grocery brands for <strong>Albertsons</strong> (Angular, TypeScript,
-            plain JavaScript), integrating with other teams&rsquo; applications through shared
-            browser storage. Built roughly <strong>90%</strong> of the coupon experience across
+            plain JavaScript). Built roughly <strong>90%</strong> of the coupon experience across
             search, product and mini-cart surfaces, with pricing and order totals recalculating in
-            real time, plus store-location logic driving stock, delivery pricing and pickup
-            availability. Everything shipped behind advertising-controlled
+            real time. Everything shipped behind advertising-controlled
             <strong>feature toggles</strong>, so most components ran as two live versions at once.
             ARIA, keyboard and screen-reader (VoiceOver) accessibility were client-mandated and
             tester-verified on every ticket.
@@ -481,8 +488,7 @@
             customer signature, on unreliable connections in customers&rsquo; homes. Also built the
             frontend for a company-wide document platform searching inside
             <strong>10,000+</strong> files, which <strong>I designed end to end</strong> with small
-            inputs from the lead, and hand-remediated dependency vulnerabilities in an ageing
-            device-compliance app. Three on-site trips to Munich.
+            inputs from the lead.
           </li>
           <li>
             Mentored juniors, onboarded new joiners into the wider IBM iX practice, and was the US
