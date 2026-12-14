@@ -1,6 +1,6 @@
 <article class="legal" [attr.lang]="language()">
   <header>
-    <span class="eyebrow">DoseSync</span>
+    <span class="eyebrow">DoseMemo</span>
     <h1>{{ document().title }}</h1>
     <div class="languages" role="group" aria-label="Language / Limba">
       <button type="button" lang="en" [attr.aria-pressed]="language() === 'en'" (click)="language.set('en')">English</button>
@@ -24,7 +24,7 @@
     <p>
       <a [routerLink]="otherDocument.path">{{ otherDocument.label }}</a>
       ·
-      <a routerLink="/projects/dosesync">DoseSync case study</a>
+      <a routerLink="/projects/dosesync">DoseMemo case study</a>
     </p>
   </footer>
 </article>

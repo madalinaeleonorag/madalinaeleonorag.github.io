@@ -69,11 +69,11 @@ export const routes: Routes = [
   {
     path: 'projects/dosesync',
     loadComponent: () => import('./pages/dosesync/dosesync').then((m) => m.DoseSync),
-    title: 'DoseSync: medication scheduling for complex treatment plans',
+    title: 'DoseMemo: medication scheduling for complex treatment plans',
     data: {
-      breadcrumb: 'DoseSync',
+      breadcrumb: 'DoseMemo',
       description:
-        'DoseSync is an offline-first, privacy-first medication app for treatment plans that a simple daily reminder cannot handle. Product case study and architecture.',
+        'DoseMemo is an offline-first, privacy-first medication app for treatment plans that a simple daily reminder cannot handle. Product case study and architecture.',
     },
   },
   {
@@ -104,22 +104,22 @@ export const routes: Routes = [
     path: 'projects/dosesync/privacy',
     loadComponent: () =>
       import('./pages/dosesync-legal/dosesync-legal').then((m) => m.DoseSyncLegal),
-    title: 'DoseSync privacy policy',
+    title: 'DoseMemo privacy policy',
     data: {
-      breadcrumb: 'DoseSync privacy policy',
+      breadcrumb: 'DoseMemo privacy policy',
       document: 'privacy',
-      description: 'Privacy policy of the DoseSync medication app.',
+      description: 'Privacy policy of the DoseMemo medication app.',
     },
   },
   {
     path: 'projects/dosesync/terms',
     loadComponent: () =>
       import('./pages/dosesync-legal/dosesync-legal').then((m) => m.DoseSyncLegal),
-    title: 'DoseSync terms of use',
+    title: 'DoseMemo terms of use',
     data: {
-      breadcrumb: 'DoseSync terms of use',
+      breadcrumb: 'DoseMemo terms of use',
       document: 'terms',
-      description: 'Terms of use of the DoseSync medication app.',
+      description: 'Terms of use of the DoseMemo medication app.',
     },
   },
   // `/404` is prerendered to 404/index.html and copied to 404.html (scripts/copy-404.mjs), which

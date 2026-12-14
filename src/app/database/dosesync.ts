@@ -1,4 +1,4 @@
-// Content for the DoseSync case study page.
+// Content for the DoseMemo case study page.
 // To replace a placeholder, put the image in public/assets/dosesync/ and set `image`
 // (for example `image: 'dosesync/today.webp'`). Empty `image` renders a placeholder box.
 
@@ -9,7 +9,9 @@ export interface CaseStudyImage {
 }
 
 export const DOSESYNC = {
-  title: 'DoseSync',
+  title: 'DoseMemo',
+  /** Renamed from DoseSync on 14 December 2026; the address and the package ID keep the old name. */
+  formerName: 'DoseSync',
   slogan: "Medication scheduling for treatment plans that don't fit a simple daily reminder.",
   tagline: 'Offline-first · Privacy-first · Android (iOS later)',
   status: 'MVP 0 and MVP 1 features running on my Android phone',
@@ -19,17 +21,17 @@ export const DOSESYNC = {
   // Screenshots use made-up demo medications, never real health data.
   hero: {
     image: 'dosesync/today.webp',
-    alt: 'DoseSync Today view: 5 of 6 doses done, the next dose with Taken and Skip buttons, and an upcoming appointment',
+    alt: 'DoseMemo Today view: 5 of 6 doses done, the next dose with Taken and Skip buttons, and an upcoming appointment',
     caption: 'Today: the next dose first, then upcoming appointments',
   } as CaseStudyImage,
 
-  // "The App" tab: written for people who might use DoseSync, not for recruiters
+  // "The App" tab: written for people who might use DoseMemo, not for recruiters
   app: {
     headline: 'Your medication plan, the way your doctor actually wrote it.',
     intro:
-      'Most reminder apps assume one pill, every day, at the same time. DoseSync handles the rest: pills only on certain days of the month, a supplement only in winter, a 10-day course that follows your cycle, or a medicine you take only when you need it. It reminds you on time, keeps count of what is left, and keeps a clear record for your doctor.',
+      'Most reminder apps assume one pill, every day, at the same time. DoseMemo handles the rest: pills only on certain days of the month, a supplement only in winter, a 10-day course that follows your cycle, or a medicine you take only when you need it. It reminds you on time, keeps count of what is left, and keeps a clear record for your doctor.',
     availability: 'In development · Android beta coming soon',
-    betaUrl: 'mailto:madalinaeleonora.gheorghe@gmail.com?subject=DoseSync%20beta',
+    betaUrl: 'mailto:madalinaeleonora.gheorghe@gmail.com?subject=DoseMemo%20beta',
 
     goodFit: [
       'You take several medicines or supplements on different schedules.',
@@ -41,14 +43,14 @@ export const DOSESYNC = {
     ],
     notYet: [
       'You need an iPhone app (Android comes first).',
-      'You want to track symptoms, mood or sleep. DoseSync only records what you took.',
+      'You want to track symptoms, mood or sleep. DoseMemo only records what you took.',
       'You need a family member to see your doses remotely (planned for later).',
     ],
 
     steps: [
       { title: 'Add your medicine', text: 'Name, dose, how many you have, and when to take it, in plain words.' },
       { title: 'Get a reminder', text: 'Your phone reminds you at the right time, even when the app is closed.' },
-      { title: 'Tap Taken', text: 'DoseSync logs the time and updates how many are left. Made a mistake? Undo it.' },
+      { title: 'Tap Taken', text: 'DoseMemo logs the time and updates how many are left. Made a mistake? Undo it.' },
     ],
 
     // "What it does", grouped so each category can show its own screenshots. The last group has no screenshots.
@@ -69,7 +71,7 @@ export const DOSESYNC = {
       },
       {
         title: 'Schedules that fit real treatment plans',
-        text: 'Most apps assume one pill a day. DoseSync follows the plan your doctor actually wrote.',
+        text: 'Most apps assume one pill a day. DoseMemo follows the plan your doctor actually wrote.',
         shots: [
           { image: 'dosesync/editor-when.webp', alt: "Medication editor: every day at 08:00, 14:00 and 23:00, counted as missed after 4 hours, with start and end dates", caption: "Several times a day, with a course length" },
           { image: 'dosesync/calendar.webp', alt: "Month calendar with dose dots, the next period estimate in pink and an appointment marker", caption: "Calendar with a cycle estimate" },
@@ -94,7 +96,7 @@ export const DOSESYNC = {
       },
       {
         title: 'Trips and appointments',
-        text: 'Life does not stop for a treatment plan, so DoseSync plans around it.',
+        text: 'Life does not stop for a treatment plan, so DoseMemo plans around it.',
         shots: [
           { image: 'dosesync/trip.webp', alt: "Trip planner with Flying ticked twice and a packing list checked against the drawer", caption: "Plan a trip, including flights" },
           { image: 'dosesync/appointment-form.webp', alt: "Appointment form with title, date, time, place and notes", caption: "Appointments with reminders" },
@@ -148,6 +150,7 @@ export const DOSESYNC = {
         shots: [],
         features: [
           { title: 'About and honest feedback', text: 'Why the app exists, and a one-tap way to send a review, good or bad.', ready: true },
+          { title: 'Feedback after 3, 7 and 30 days', text: 'A few short questions at each step, sent from your own email app, then a pointer to the Google Play review.', ready: true },
           { title: 'Color and shape for each medication', text: 'Recognise each one at a glance, next to its name.', ready: true },
           { title: 'Home-screen widgets', text: 'Next dose and cycle estimate without opening the app.', ready: false },
           { title: 'Interaction and timing warnings', text: 'A gentle warning when two medications should not be taken close together.', ready: false },
@@ -172,16 +175,16 @@ export const DOSESYNC = {
     faq: [
       { q: 'Is it free?', a: 'Yes. Core features will stay free, with no limit on the number of medicines.' },
       { q: 'Do I need an account?', a: 'No. Open the app and start adding your medicines.' },
-      { q: 'Will it tell me what dose to take?', a: 'No. DoseSync follows the plan you enter from your prescription. It does not give medical advice or change your treatment.' },
-      { q: 'What if I change phones?', a: 'Export your data to a file in Settings and restore it on the new phone. DoseSync is left out of Android backups on purpose, so your health data never goes to the cloud.' },
-      { q: 'What if I forget my PIN?', a: 'Open DoseSync with the PIN, pattern or password you use to unlock your phone, then choose a new PIN. On a phone without a screen lock, you answer which of your medicines you take.' },
+      { q: 'Will it tell me what dose to take?', a: 'No. DoseMemo follows the plan you enter from your prescription. It does not give medical advice or change your treatment.' },
+      { q: 'What if I change phones?', a: 'Export your data to a file in Settings and restore it on the new phone. DoseMemo is left out of Android backups on purpose, so your health data never goes to the cloud.' },
+      { q: 'What if I forget my PIN?', a: 'Open DoseMemo with the PIN, pattern or password you use to unlock your phone, then choose a new PIN. On a phone without a screen lock, you answer which of your medicines you take.' },
       { q: 'How can I try it?', a: 'A closed beta on Google Play is coming. Write to me and I will add you to the tester list.' },
     ],
   },
 
   // Product tab
   summary: [
-    'DoseSync is a free, privacy-first app for planning and logging medication and supplements. It started as a personal need: no app I tried could represent my own regimen without paywalls, item limits or rigid scheduling.',
+    'DoseMemo is a free, privacy-first app for planning and logging medication and supplements. It started as a personal need: no app I tried could represent my own regimen without paywalls, item limits or rigid scheduling.',
     'Its core is a schedule rule engine that can express what other apps handle badly: specific days of the month, seasonal windows, fixed-length courses, schedules anchored to a menstrual cycle, and as-needed (PRN) doses with safety limits.',
   ],
 
@@ -200,7 +203,7 @@ export const DOSESYNC = {
     },
     {
       title: 'Long-term patients and the people who support them',
-      text: 'A factual log of what was taken, when, and what was skipped gives patient and doctor a shared, objective basis for conversation. DoseSync records adherence, not symptoms.',
+      text: 'A factual log of what was taken, when, and what was skipped gives patient and doctor a shared, objective basis for conversation. DoseMemo records adherence, not symptoms.',
     },
   ],
 

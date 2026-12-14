@@ -37,6 +37,7 @@
     <h1 class="hdr-text">{{ project.title }}</h1>
     <p class="hero__slogan">{{ project.slogan }}</p>
     <p class="hero__tagline">{{ project.tagline }}</p>
+    <p class="hero__tagline">Formerly {{ project.formerName }}</p>
     <div class="store">
       @if (project.app.playStore.live) {
         <a class="store-badge" [href]="project.app.playStore.url" target="_blank" rel="noopener">
@@ -68,7 +69,7 @@
   (selectedChange)="selectTab($event)"
 />
 
-<!-- The App: for people who might use DoseSync -->
+<!-- The App: for people who might use DoseMemo -->
 @if (selectedTab() === 0) {
   <section role="tabpanel" id="panel-app" aria-labelledby="tab-app" tabindex="-1">
     <div class="tab-body">
@@ -122,7 +123,7 @@
       </section>
 
       <section class="block">
-        <h2>Is DoseSync right for you?</h2>
+        <h2>Is DoseMemo right for you?</h2>
         <div class="grid grid--2">
           <article class="card card--active">
             <h3>A good fit if</h3>
@@ -194,7 +195,7 @@
           #track
           tabindex="0"
           role="region"
-          aria-label="More DoseSync screens, scroll sideways"
+          aria-label="More DoseMemo screens, scroll sideways"
         >
           @for (screen of project.gallery; track screen.image + screen.caption) {
             <div class="gallery__item">
@@ -208,11 +209,11 @@
       </section>
 
       <section class="cta">
-        <h2>Want to try DoseSync?</h2>
+        <h2>Want to try DoseMemo?</h2>
         <p>Join the Android beta and help shape the app before it launches.</p>
         <a class="cta__button" [href]="project.app.betaUrl">Join the beta</a>
         <p class="disclaimer">
-          DoseSync is a reminder and logging tool. It does not diagnose, recommend doses or replace
+          DoseMemo is a reminder and logging tool. It does not diagnose, recommend doses or replace
           advice from your doctor or pharmacist.
         </p>
         <p class="legal-links">
@@ -318,7 +319,7 @@
             </article>
           }
         </div>
-        <h3 class="subheading">What DoseSync will not do</h3>
+        <h3 class="subheading">What DoseMemo will not do</h3>
         <ul class="list list--cross">
           @for (item of project.antiFeatures; track item) {
             <li>{{ item }}</li>
@@ -374,7 +375,7 @@
             <span>Manages and follows a treatment plan</span>
           </div>
           <div class="c4__device">
-            <span class="label">DoseSync mobile app · all data on the device</span>
+            <span class="label">DoseMemo mobile app · all data on the device</span>
             <div class="c4__box">
               <strong>Angular 21 + Ionic SPA</strong>
               <span>Today view, forms, Signals state. Rule engine runs here, fully offline.</span>
