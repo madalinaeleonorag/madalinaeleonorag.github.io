@@ -23,6 +23,7 @@ export const SIGNATURE_COLOR: ThemeColor = {
 
 /** Pantone Color of the Year, newest first. Add the new colour at the top each December. */
 export const PANTONE_COLORS: ThemeColor[] = [
+  { id: '2027', year: '2027', name: 'Aqua Splash', code: 'PANTONE 14-4812', hex: '#85CED1' },
   { id: '2026', year: '2026', name: 'Cloud Dancer', code: 'PANTONE 11-4201', hex: '#F0EFEB' },
   { id: '2025', year: '2025', name: 'Mocha Mousse', code: 'PANTONE 17-1230', hex: '#A47864' },
   { id: '2024', year: '2024', name: 'Peach Fuzz', code: 'PANTONE 13-1023', hex: '#FFBE98' },
