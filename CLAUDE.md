@@ -49,7 +49,7 @@ On Windows, run `npm test` from a path with an uppercase drive letter (`C:\...`)
 `/projects/dosememo` presents the app in three tabs: **The App** (for potential users, replaces a product landing page), **Product** (design case study) and **Architecture & Development**. Tabs can be linked directly with `#app`, `#product`, `#architecture`.
 
 - All content is in `src/app/database/dosememo.ts`. An empty `image` field renders a placeholder; real screenshots go in `public/assets/dosememo/`.
-- The source of truth is `../DoseMemo/docs/product-vision.md` plus the DoseMemo code. Keep the case study consistent with both, and keep the "Where the code is today" section honest about what is built vs. planned.
+- The source of truth is `../DoseSync/docs/product-vision.md` (local folder still named DoseSync) plus the DoseMemo code. Keep the case study consistent with both, and keep the "Where the code is today" section honest about what is built vs. planned.
 - The DoseMemo repo is private, so the page does not link to it.
 
 ## Thesis case studies
