@@ -21,8 +21,8 @@ export const DOSEMEMO = {
   // Screenshots use made-up demo medications, never real health data.
   hero: {
     image: 'dosememo/today.webp',
-    alt: 'DoseMemo Today view: 5 of 6 doses done, the next dose with Taken and Skip buttons, and an upcoming appointment',
-    caption: 'Today: the next dose first, then upcoming appointments',
+    alt: 'DoseMemo Today view: the date, a "Next: 13:00" line, this week, and the lunch doses with Taken and Skip and a low-stock badge',
+    caption: 'Today: what comes next, before any scrolling',
   } as CaseStudyImage,
 
   // "The App" tab: written for people who might use DoseMemo, not for recruiters
@@ -30,7 +30,7 @@ export const DOSEMEMO = {
     headline: 'Your medication plan, the way your doctor actually wrote it.',
     intro:
       'Most reminder apps assume one pill, every day, at the same time. DoseMemo handles the rest: pills only on certain days of the month, a supplement only in winter, a 10-day course that follows your cycle, or a medicine you take only when you need it. It reminds you on time, keeps count of what is left, and keeps a clear record for your doctor.',
-    availability: 'In development · Android beta coming soon',
+    availability: 'Ready · coming to Google Play (Android)',
     betaUrl: 'mailto:madalinaeleonora.gheorghe@gmail.com?subject=DoseMemo%20beta',
 
     goodFit: [
@@ -59,7 +59,8 @@ export const DOSEMEMO = {
         title: 'Your day at a glance',
         text: 'Open the app and see what to take now. One tap records it; skipping asks why, so you and your doctor know.',
         shots: [
-          { image: 'dosememo/today.webp', alt: "Today view: 5 of 6 doses done, the next dose with Taken and Skip, and an appointment in two days", caption: "Today: the next dose first" },
+          { image: 'dosememo/today.webp', alt: "Today view: “Next: 13:00 · Ferrous sulfate, Vitamin D3”, the week, and the lunch doses with “0 of 3 taken” and Mark all taken", caption: "Today: the next dose first" },
+          { image: 'dosememo/why.webp', alt: "“Why is this dose here?” sheet for Ferrous sulfate: every day at 13:00, 1 tablet, since 15 November, next dose tomorrow, kept 4 hours apart from Levothyroxine, runs out around 20 December", caption: "Tap a name: why this dose is here" },
           { image: 'dosememo/reasons.webp', alt: "A list asking why a dose is skipped: doctor’s advice, side effects, feeling unwell, ran out, away from home, other", caption: "Skipping asks for a reason" },
         ],
         features: [
@@ -75,8 +76,8 @@ export const DOSEMEMO = {
         title: 'Schedules that fit real treatment plans',
         text: 'Most apps assume one pill a day. DoseMemo follows the plan your doctor actually wrote.',
         shots: [
-          { image: 'dosememo/editor-when.webp', alt: "Medication editor: every day at 08:00, 14:00 and 23:00, counted as missed after 4 hours, with start and end dates", caption: "Several times a day, with a course length" },
-          { image: 'dosememo/calendar.webp', alt: "Month calendar with dose dots, the next period estimate in pink and an appointment marker", caption: "Calendar with a cycle estimate" },
+          { image: 'dosememo/editor-when.webp', alt: "Medication editor for a 7-day antibiotic course: the month preview marks 10 to 16 December and lists the next doses at 08:00, 14:00 and 20:00", caption: "A course three times a day, previewed" },
+          { image: 'dosememo/calendar.webp', alt: "Month calendar: a green, orange or red bar under each past day, predicted period days in pink and appointment markers, with a legend", caption: "The month in colour, with a cycle estimate" },
         ],
         features: [
           { title: 'Flexible schedules', text: 'Every day, chosen weekdays, days of the month, every few hours, days on and days off, seasonal, once, or only when needed.', ready: true },
@@ -88,6 +89,7 @@ export const DOSEMEMO = {
           { title: 'Courses you start yourself', text: 'Antibiotics, a flare-up, after a procedure: the medication waits until you tap “Start course today”, runs for its days, then waits for the next time.', ready: true },
           { title: 'Courses that follow your cycle', text: 'Mark day 1 of your period and a 10-day course starts from it. Periods can also be logged on their own. The next start is estimated, never assumed.', ready: true },
           { title: 'Pause without losing history', text: 'Stop a treatment for a while and resume it later. Past records stay as they were.', ready: true },
+          { title: 'Move this month’s course', text: 'Back from a trip and starting a days 1–10 course on the 9th? Move this month’s course to any day, with all its days or only the ones not taken yet. Next month goes back to the usual days, and the plan history shows the move.', ready: true },
           { title: 'Safe as-needed doses', text: 'A daily maximum and a minimum gap, with a clear warning before you log one too many.', ready: true },
           { title: 'Keep apart from other medications', text: 'Iron two hours away from calcium? Enter the gap your doctor or the leaflet gave you. Today shows “Wait until 14:30” and asks before you record a dose too soon. The app keeps your rules; it does not check interactions.', ready: true },
         ],
@@ -95,7 +97,7 @@ export const DOSEMEMO = {
       {
         title: 'Stock and refills',
         text: 'Know what is in the drawer before it runs out.',
-        shots: [{ image: 'dosememo/drawer.webp', alt: "Medication drawer with stock counts, low-stock badges and the date each one runs out", caption: "Drawer: counts and “runs out around”" }],
+        shots: [{ image: 'dosememo/drawer.webp', alt: "Medication drawer: Ferrous sulfate under “Refill soon” with Low, 1 refill left, 6 days left and a Restock button, then the stocked medications", caption: "Drawer: what runs out first, at the top" }],
         features: [
           { title: 'Stock that counts itself', text: 'Every dose you take is subtracted, and undo puts it back. Count off after a dropped pill? Tap the number and type what is really in the box; the dose history stays as it is.', ready: true },
           { title: 'Runs out around…', text: 'Days left and an estimated date for each medication, grouped into “Refill soon” and “Stocked”, the one that runs out first at the top, including courses that follow your cycle. A low-stock badge on Today opens the right medication.', ready: true },
@@ -108,8 +110,8 @@ export const DOSEMEMO = {
         title: 'Trips and appointments',
         text: 'Life does not stop for a treatment plan, so DoseMemo plans around it.',
         shots: [
-          { image: 'dosememo/trip.webp', alt: "Trip planner with Flying ticked twice and a packing list checked against the drawer", caption: "Plan a trip, including flights" },
-          { image: 'dosememo/appointment-form.webp', alt: "Appointment form with title, date, time, place and notes", caption: "Appointments with reminders" },
+          { image: 'dosememo/trip.webp', alt: "Trip planner: leaving and coming back dates, extra days, the destination time zone and situations such as Flying", caption: "Plan a trip, including flights" },
+          { image: 'dosememo/appointment-form.webp', alt: "Appointment form: Cardiology check-up on 16 December at 10:30, City Clinic, room 12, with a note", caption: "Appointments with reminders" },
         ],
         features: [
           { title: 'Plan a trip', text: 'How much of each medication to pack, and whether you have enough. Tick “flying” and the medication you take for flights is packed too.', ready: true },
@@ -120,7 +122,12 @@ export const DOSEMEMO = {
       {
         title: 'A record for you and your doctor',
         text: 'Facts instead of memory, without tracking anything else.',
-        shots: [{ image: 'dosememo/history.webp', alt: "History with 93% taken over 7 days, counted from first use, and a bar per medication", caption: "History and adherence" }],
+        shots: [
+          { image: 'dosememo/history.webp', alt: "History: a Patterns card (13:00 doses at weekends often missed), 94% taken over 7 days and a bar per medication", caption: "History, with patterns" },
+          { image: 'dosememo/correct.webp', alt: "Correcting a past dose from History: change the time it was taken, it was skipped, or remove the record", caption: "Correct a past record" },
+          { image: 'dosememo/summary.webp', alt: "Medication list for a doctor visit: each medication with its plan in words, doses taken in the last 4 weeks and stock, with Print or save as PDF and Share", caption: "A list for the doctor" },
+          { image: 'dosememo/emergency.webp', alt: "Emergency card page: a warning that the lock screen is visible to anyone, and the medications chosen for the card", caption: "Emergency card" },
+        ],
         features: [
           { title: 'History', text: 'Taken, skipped and missed over 7 or 30 days, per medication and day by day. A dose recorded wrong can be corrected there, with a question before anything changes.', ready: true },
           { title: 'The month in colour', text: 'The calendar marks each past day: green when every dose was taken, orange when some were, red when none were, with the same said in words.', ready: true },
@@ -133,9 +140,9 @@ export const DOSEMEMO = {
         title: 'Comfortable for everyone',
         text: 'Large, clear and calm, whether you love modern apps or prefer words on every button.',
         shots: [
-          { image: 'dosememo/simple.webp', alt: "Today with larger text and labelled tabs at the bottom", caption: "Labelled tabs, larger text" },
+          { image: 'dosememo/simple.webp', alt: "Today with larger text and larger buttons, and labelled tabs at the bottom", caption: "Labelled tabs, larger text" },
           { image: 'dosememo/dark.webp', alt: "Today in the dark Burgundy theme", caption: "Dark mode" },
-          { image: 'dosememo/tour.webp', alt: "Welcome tour slide: choose light or dark and the text size", caption: "A short welcome tour" },
+          { image: 'dosememo/tour.webp', alt: "First welcome slide: your data stays on the phone, the app gives no medical advice, and a choice of six languages", caption: "A short welcome tour" },
         ],
         features: [
           { title: 'Your look, your size', text: 'Five color themes or your own color, light and dark, text that follows your phone, and larger buttons.', ready: true },
@@ -149,7 +156,7 @@ export const DOSEMEMO = {
         text: 'Health information belongs to you, so it never leaves your phone unless you send it.',
         shots: [
           { image: 'dosememo/lock.webp', alt: "Lock screen with a large number pad and a link for a forgotten PIN", caption: "Optional PIN lock" },
-          { image: 'dosememo/security.webp', alt: "Settings: encrypted on this phone, PIN lock, fingerprint, and how to get back in after forgetting the PIN", caption: "Encryption and lock settings" },
+          { image: 'dosememo/backup.webp', alt: "Backup settings: export a backup, restore from a file, and the date of the last backup saved off the phone", caption: "Backups you keep yourself" },
         ],
         features: [
           { title: 'Encrypted on your phone', text: 'An encrypted database, left out of cloud backups. No account, no ads, no tracking.', ready: true },
@@ -192,8 +199,8 @@ export const DOSEMEMO = {
       { q: 'Do I need an account?', a: 'No. Open the app and start adding your medicines.' },
       { q: 'Will it tell me what dose to take?', a: 'No. DoseMemo follows the plan you enter from your prescription. It does not give medical advice or change your treatment.' },
       { q: 'What if I change phones?', a: 'Export your data to a file in Settings and restore it on the new phone. DoseMemo is left out of Android backups on purpose, so your health data never goes to the cloud.' },
-      { q: 'What if I forget my PIN?', a: 'Open DoseMemo with the PIN, pattern or password you use to unlock your phone, then choose a new PIN. On a phone without a screen lock, you answer which of your medicines you take.' },
-      { q: 'How can I try it?', a: 'DoseMemo is coming to Google Play. Write to me and I will tell you when it is out.' },
+      { q: 'What if I forget my PIN?', a: 'Open DoseMemo with the PIN, pattern or password you use to unlock your phone, then choose a new PIN. That is why the PIN can be turned on only on a phone with a screen lock.' },
+      { q: 'How can I try it?', a: 'DoseMemo is coming to Google Play, first as a short closed test. Write to me if you would like to be one of the testers, or to hear when it is out.' },
     ],
   },
 
@@ -262,6 +269,94 @@ export const DOSEMEMO = {
     },
   ],
 
+  // How the research was done, shown before the market analysis.
+  research: [
+    {
+      title: 'My own regimen as the test',
+      text: 'Eight real medications with daily, monthly, seasonal, cycle-based, course and as-needed plans became the reference table above. Every row had to work without special cases, and it is still the first unit test suite.',
+    },
+    {
+      title: 'Trying the existing apps',
+      text: 'I installed and used the popular medication apps with that regimen, noted where each one broke (calendar days, cycles, plans that change, paywalls) and grouped them into the three types below. They are not named on purpose.',
+    },
+    {
+      title: 'Android’s rules for reminders',
+      text: 'Exact alarms, notification permission on Android 13+, battery saving that delays alarms on some brands, and reminders lost after a restart. Each became a design input: a Reminder check page, re-planning on launch and restart, and buttons that work from the notification.',
+    },
+    {
+      title: 'Official sources and store rules',
+      text: 'The European Medicines Agency’s medicine list for name suggestions (bundled in the app, so nothing typed leaves the phone), GDPR for health data, and Google Play’s rules for health apps and new developer accounts, which shaped the release plan.',
+    },
+    {
+      title: 'Daily use since the first build',
+      text: 'I have used DoseMemo every day on my own phone since it could record a dose. Every change that came from that use is in a changelog with the reason for it, and a few of them are below.',
+    },
+  ],
+
+  // Decisions and why: taken from the app's changelog, which records the reason for every change.
+  decisions: [
+    {
+      decision: 'Data stays on the phone, with no account and no server',
+      why: 'Medication lists are health data. Without a server there is nothing to breach, sell or subpoena, and nobody has to sign up to start.',
+      tradeoff: 'No sync between devices and no caregiver sharing yet. Backups are files the user keeps.',
+    },
+    {
+      decision: 'A rule engine in plain TypeScript, separate from the screens',
+      why: 'The schedule is the riskiest part. Pure functions can be tested against the real regimen without a phone, and the reminders and the Today view use the same answers.',
+      tradeoff: 'More design work up front than a list of fixed times.',
+    },
+    {
+      decision: 'Plan changes keep the past',
+      why: 'When a dose changes from next Monday, earlier days must keep the plan they had, or History and the stock count would be rewritten.',
+      tradeoff: 'Each medication keeps a list of earlier plans with dates.',
+    },
+    {
+      decision: 'One layout with labelled tabs',
+      why: 'Two navigation systems doubled the screens to build and test, and tabs with words are easier to scan, especially for older users and with large text.',
+      tradeoff: 'The compact layout some people liked was removed.',
+    },
+    {
+      decision: 'A calm Today: the next dose first, the streak off',
+      why: 'A line under the date answers “what now?” before any scrolling. A broken streak can feel like failing, so the streak and the progress circle are optional and off by default.',
+      tradeoff: 'Less “gamification”, on purpose.',
+    },
+    {
+      decision: 'No recovery question for a forgotten PIN',
+      why: 'The people most likely to know someone’s medications are the ones a PIN keeps out. The phone’s own screen lock is the way back in instead, so the PIN needs one.',
+      tradeoff: 'Phones without a screen lock cannot use the PIN.',
+    },
+    {
+      decision: 'Keep-apart rules from the user, not interaction checks',
+      why: 'Without an official, sourced interaction database, warnings would be guesses. DoseMemo keeps the gaps the doctor or leaflet gave and never suggests its own.',
+      tradeoff: 'People enter the rules themselves.',
+    },
+    {
+      decision: 'Patterns as plain facts, without AI',
+      why: '“14:00 doses at weekends: 5 of 11 missed” helps people fit the plan to real life. It is worked out on the phone and gives no advice.',
+      tradeoff: 'No “smart” suggestions.',
+    },
+    {
+      decision: 'Free, with no ads and no in-app purchases',
+      why: 'The gaps found in the research were paywalls and data deals. Google Play does not let a free app become paid later, which fits.',
+      tradeoff: 'Costs are the author’s; donations may come later.',
+    },
+    {
+      decision: 'Renamed from DoseSync to DoseMemo',
+      why: 'A name that says what the app does (it remembers doses) and a final package ID before the first upload, which can never change afterwards. Saved data moves to the new names by itself.',
+      tradeoff: 'Trademark checks are postponed until the app has users.',
+    },
+  ],
+
+  // Going live: the steps to Google Play and where each one stands.
+  launch: [
+    { step: 'Built and used daily', status: 'Done', text: 'Used every day on my own Android phone since November 2026, with my real plan. Declared ready for production on 14 December 2026.' },
+    { step: 'Release build', status: 'Done', text: 'Signed Android App Bundle, app icon, store graphics, privacy policy and terms published on this site. Builds run by hand in GitHub Actions.' },
+    { step: 'Play Console', status: 'Next', text: 'Developer account, store listing in English and Romanian, the data safety form (“no data collected”) and the health apps declaration.' },
+    { step: 'Closed test', status: 'Next', text: 'Google requires new personal accounts to keep 12 testers opted in for 14 days. I will invite 20 to 25 people (friends, former colleagues, privacy and chronic-illness communities) so that 12 stay; they only need to install the app and keep it.' },
+    { step: 'Production access', status: 'Later', text: 'Apply after the 14 days, answering “what did you learn?” from the changelog. Testers keep the same app and get updates.' },
+    { step: 'Public on Google Play', status: 'Later', text: 'Then home-screen widgets, iOS, and, after a privacy review, optional cloud backup and caregiver sharing.' },
+  ],
+
   principles: [
     { title: 'Predictable and calm', text: 'Large buttons, one clear next action, instructions shown next to the dose.' },
     { title: "The user's data belongs to the user", text: 'Local-only in the first release. No account, no tracking, no selling of data.' },
@@ -278,26 +373,29 @@ export const DOSEMEMO = {
   ],
 
   screens: [
-    { image: 'dosememo/calendar.webp', alt: "Month calendar with dose dots, predicted period days and an appointment marker", caption: "Calendar with cycle estimate and appointments" },
-    { image: 'dosememo/editor.webp', alt: "Medication editor with name, strength, dose, instructions and color", caption: "Medication editor" },
-    { image: 'dosememo/drawer.webp', alt: "Medication drawer with stock counts, low-stock badges and runs-out dates", caption: "Drawer: stock and “runs out around”" },
-    { image: 'dosememo/history.webp', alt: "History with 93% taken over 7 days and a bar per medication", caption: "History and adherence" },
-    { image: 'dosememo/trip.webp', alt: "Trip planner with Flying ticked twice and a packing list with stock checks", caption: "Trip planner with situations" },
+    { image: 'dosememo/today.webp', alt: "Today view: the next doses grouped by time of day", caption: "Today: one clear next step" },
+    { image: 'dosememo/calendar.webp', alt: "Month calendar with green, orange and red day marks, predicted period days and appointments", caption: "Calendar: the month at a glance" },
+    { image: 'dosememo/editor.webp', alt: "Medication editor with name, strength, amount per dose, notes and quick notes", caption: "Medication editor" },
+    { image: 'dosememo/drawer.webp', alt: "Medication drawer grouped into Refill soon and Stocked", caption: "Drawer: stock and “runs out around”" },
+    { image: 'dosememo/history.webp', alt: "History with a Patterns card and a bar per medication", caption: "History and patterns" },
+    { image: 'dosememo/trip.webp', alt: "Trip planner with dates, time zone and situations", caption: "Trip planner" },
     { image: 'dosememo/dark.webp', alt: "Today view in the dark Burgundy theme", caption: "Dark mode" },
     { image: 'dosememo/simple.webp', alt: "Today view with labelled tabs and larger text", caption: "Labelled tabs, larger text" },
   ] as CaseStudyImage[],
 
   // "More screens" carousel at the end of The App tab.
   gallery: [
-    { image: 'dosememo/today.webp', alt: "Today view with the next dose and an upcoming appointment", caption: "Today" },
-    { image: 'dosememo/appointments.webp', alt: "Today view scrolled to the appointments section", caption: "Appointments on Today" },
-    { image: 'dosememo/editor.webp', alt: "Medication editor: name, strength, dose and color", caption: "Adding a medication" },
-    { image: 'dosememo/settings.webp', alt: "Settings: light or dark, text size and color themes", caption: "Appearance settings" },
+    { image: 'dosememo/today.webp', alt: "Today view with the next doses", caption: "Today" },
+    { image: 'dosememo/appointments.webp', alt: "Today view scrolled to the as-needed medications and the upcoming appointments", caption: "As needed and appointments on Today" },
+    { image: 'dosememo/why.webp', alt: "Why is this dose here? sheet", caption: "Why this dose" },
+    { image: 'dosememo/editor.webp', alt: "Medication editor: name, strength, amount and notes", caption: "Adding a medication" },
+    { image: 'dosememo/settings.webp', alt: "Settings as a list of seven categories", caption: "Settings in seven categories" },
     { image: 'dosememo/about.webp', alt: "About screen: why the app exists and how to send an honest review", caption: "About and feedback" },
     { image: 'dosememo/reasons.webp', alt: "Skip reasons list", caption: "Why a dose was skipped" },
-    { image: 'dosememo/calendar.webp', alt: "Month calendar with cycle estimate", caption: "Calendar" },
+    { image: 'dosememo/calendar.webp', alt: "Month calendar with coloured day marks and a cycle estimate", caption: "Calendar" },
     { image: 'dosememo/drawer.webp', alt: "Medication drawer", caption: "Drawer" },
-    { image: 'dosememo/history.webp', alt: "History and adherence", caption: "History" },
+    { image: 'dosememo/correct.webp', alt: "Correcting a past record in History", caption: "Correcting History" },
+    { image: 'dosememo/summary.webp', alt: "Medication list for a doctor visit", caption: "List for the doctor" },
     { image: 'dosememo/trip.webp', alt: "Trip planner", caption: "Trip planner" },
     { image: 'dosememo/dark.webp', alt: "Dark mode", caption: "Dark mode" },
     { image: 'dosememo/lock.webp', alt: "Lock screen", caption: "Lock screen" },
@@ -338,7 +436,7 @@ export const DOSEMEMO = {
       title: 'For the doctor',
       status: 'Later',
       items: [
-        'Medication list for doctor visits (done early, shared as text)',
+        'Medication list for doctor visits (done early, shared as text or printed as a PDF)',
         'Plan changes that keep history (done early)',
         'Automatic daily copies on the phone, sealed with an Android Keystore key (done early)',
         'Travel pack quantity calculator (done early, with situations such as flying)',
@@ -434,9 +532,9 @@ type Recurrence =
   currentState: [
     {
       label: 'Built',
-      text: 'A pure TypeScript rule engine tested against the reference regimen; Signals state; taken, skipped and missed doses; PRN safety checks and keep-apart rules between medications; native reminders with Taken, Snooze and Skip actions; encrypted SQLite storage; PIN and biometric lock; pause, retroactive logging, supply estimate, adherence history, trip planner with per-trip situations, appointments with reminders; time zones; six languages; light and dark themes with fixed status colors, contrast-tested, and text that scales with the phone; a reminder check, automatic daily backups and medicine name suggestions from the EMA list; an emergency card image drawn on the phone; history corrections and a restore preview. 263 unit tests.',
+      text: 'A pure TypeScript rule engine tested against the reference regimen; Signals state; taken, skipped and missed doses; PRN safety checks and keep-apart rules between medications; native reminders with Taken, Snooze and Skip actions; encrypted SQLite storage; PIN and biometric lock; pause, retroactive logging, supply estimate, adherence history, trip planner with per-trip situations, appointments with reminders; time zones; six languages; light and dark themes with fixed status colors, contrast-tested, and text that scales with the phone; a reminder check, automatic daily backups and medicine name suggestions from the EMA list; an emergency card image drawn on the phone; history corrections, a restore preview and moving a monthly course for one month. 269 unit tests.',
     },
-    { label: 'Not yet', text: 'A medication keeps its earlier plans with their dates rather than separate Regimen tables, and the summary for the doctor is shared as text, not a PDF. Next: publishing on Google Play.' },
+    { label: 'Not yet', text: 'A medication keeps its earlier plans with their dates rather than separate Regimen tables, the period length is not in backups yet, and there are no home-screen widgets. Next: publishing on Google Play.' },
   ],
 
   release: [

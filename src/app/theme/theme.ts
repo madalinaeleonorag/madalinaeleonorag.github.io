@@ -7,8 +7,15 @@ import { buildTheme } from './palette';
 const THEME_ID_KEY = 'theme-id';
 const THEME_CSS_KEY = 'theme-css';
 
+/** The Pantone Color of the Year for `now`'s year, or the newest one before it; the signature colour if none. */
+export function activeYearColor(now: Date = new Date()): ThemeColor {
+  const year = now.getFullYear();
+  return PANTONE_COLORS.find((color) => Number(color.year) <= year) ?? SIGNATURE_COLOR;
+}
+
 /**
- * The visitor's theme colour. The signature colour is the stylesheet default (styles.scss);
+ * The visitor's theme colour. Without a choice it is the Pantone colour of the current year, so it changes
+ * by itself each January. The signature colour is the stylesheet default (styles.scss);
  * any other colour is applied as custom properties on <html>, and remembered. index.html
  * re-applies the remembered properties before the first paint, so there is no flash.
  */
@@ -18,7 +25,7 @@ export class Theme {
   private readonly isBrowser = isPlatformBrowser(inject(PLATFORM_ID));
 
   readonly colors: ThemeColor[] = [SIGNATURE_COLOR, ...PANTONE_COLORS];
-  readonly selectedId = signal(SIGNATURE_COLOR.id);
+  readonly selectedId = signal(activeYearColor().id);
   readonly selected = computed(
     () => this.colors.find((color) => color.id === this.selectedId()) ?? SIGNATURE_COLOR,
   );
@@ -26,15 +33,23 @@ export class Theme {
   constructor() {
     if (this.isBrowser) {
       const saved = this.read(THEME_ID_KEY);
+      // Rebuild instead of trusting the saved CSS: it may come from an older palette.ts
+      // (missing or outdated tokens) or an earlier year, which index.html has just applied.
       if (saved && this.colors.some((color) => color.id === saved)) {
-        // Rebuild instead of trusting the saved CSS: it may come from an older palette.ts
-        // (missing or outdated tokens), which index.html has just applied.
-        this.select(saved);
+        this.apply(saved, true);
+      } else {
+        this.apply(activeYearColor().id, false);
       }
     }
   }
 
+  /** The visitor's own choice, remembered (the signature colour too, so it is not replaced by the year's colour). */
   select(id: string) {
+    this.apply(id, true);
+  }
+
+  /** `remember`: a choice made by the visitor. Otherwise only the CSS is kept, so the next visit paints it at once. */
+  private apply(id: string, remember: boolean) {
     const color = this.colors.find((item) => item.id === id);
     if (!color || !this.isBrowser) {
       return;
@@ -43,14 +58,14 @@ export class Theme {
     const root = this.document.documentElement;
     if (color.id === SIGNATURE_COLOR.id) {
       root.removeAttribute('style');
-      this.write(THEME_ID_KEY, null);
+      this.write(THEME_ID_KEY, remember ? color.id : null);
       this.write(THEME_CSS_KEY, null);
     } else {
       const css = Object.entries(buildTheme(color.hex, color.secondHex))
         .map(([property, value]) => `${property}:${value}`)
         .join(';');
       root.setAttribute('style', css);
-      this.write(THEME_ID_KEY, color.id);
+      this.write(THEME_ID_KEY, remember ? color.id : null);
       this.write(THEME_CSS_KEY, css);
     }
     const background = getComputedStyle(root).getPropertyValue('--md-sys-color-background').trim();
