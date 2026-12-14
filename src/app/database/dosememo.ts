@@ -433,7 +433,7 @@ type Recurrence =
   currentState: [
     {
       label: 'Built',
-      text: 'A pure TypeScript rule engine tested against the reference regimen; Signals state; taken, skipped and missed doses; PRN safety checks and keep-apart rules between medications; native reminders with Taken, Snooze and Skip actions; encrypted SQLite storage; PIN and biometric lock; pause, retroactive logging, supply estimate, adherence history, trip planner with per-trip situations, appointments with reminders; time zones; six languages; light and dark themes with fixed status colors, contrast-tested, and text that scales with the phone; a reminder check, automatic daily backups and medicine name suggestions from the EMA list; an emergency card image drawn on the phone. 246 unit tests.',
+      text: 'A pure TypeScript rule engine tested against the reference regimen; Signals state; taken, skipped and missed doses; PRN safety checks and keep-apart rules between medications; native reminders with Taken, Snooze and Skip actions; encrypted SQLite storage; PIN and biometric lock; pause, retroactive logging, supply estimate, adherence history, trip planner with per-trip situations, appointments with reminders; time zones; six languages; light and dark themes with fixed status colors, contrast-tested, and text that scales with the phone; a reminder check, automatic daily backups and medicine name suggestions from the EMA list; an emergency card image drawn on the phone. 247 unit tests.',
     },
     { label: 'Not yet', text: 'A medication keeps its earlier plans with their dates rather than separate Regimen tables, and the summary for the doctor is shared as text, not a PDF. Next: publishing on Google Play.' },
   ],
