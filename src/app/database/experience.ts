@@ -61,6 +61,22 @@ export const WORK_EXPERIENCE: IWorkExperience[] = [
           'Came into an unfamiliar architecture, took over modules other people had left unfinished, and ended up the person the code belongs to. Recognised in a call across the whole services group for having been through every one of the projects and improved them, and named one of the people it relies on.',
       },
       {
+  id: 'ssnc-product-leadership',
+  title: 'Product ownership & technical leadership',
+  startDate: 'Sep 2026',
+  endDate: 'Present',
+  techStack: ['Release Planning', 'Backlog Refinement', 'Acceptance Criteria', 'Code Review', 'Jira', 'GitHub', 'Stakeholder Communication', 'Mentoring'],
+  summary:
+    'Alongside the code, I decide what the front-end products ship and when, and keep the team’s work moving across all of them.',
+  descriptionPoints: [
+    '<b>Set the scope of the January release</b> across the front-end products: what each one ships, the cut-off and the scope freeze, and the fix version on every tested ticket.',
+    '<b>Wrote the rules the team works by.</b> A tested ticket waits for QA sign-off, nothing is Done until it reaches production, and the release branch is cut at the cut-off instead of following every merge.',
+    '<b>Turned blocked front-end work into precise backend asks</b>: about twenty tickets, each naming the missing endpoint, the contract gap or the bug, so the backend could act on them without a meeting.',
+    '<b>Kept the boards true across the products</b>: stale epics archived, stories re-parented, duplicates closed, work handed out across the team, and a written handover before leave.',
+    '<b>Review the team’s pull requests across the stack</b>, the lead’s and the backend services’ included: more than 60 since September.',
+  ],
+},
+      {
         id: 'ssnc-component-kit',
         title: 'Shared component kit, layout library & Material 3 theming',
         startDate: 'Nov 2025',
@@ -101,6 +117,20 @@ export const WORK_EXPERIENCE: IWorkExperience[] = [
         stakeholderImpact:
           'Turned "our components have drifted" from a recurring complaint into a measured case with a costed migration path, and got a whole-application interface change agreed by building one working example instead of arguing for it.',
       },
+      {
+  id: 'ssnc-platform-hub',
+  title: 'Platform status hub',
+  startDate: 'Nov 2026',
+  endDate: 'Present',
+  techStack: ['Angular 21', 'TypeScript', 'Signals', 'Sass', 'GitHub Actions', 'Jira', 'UX Design'],
+  summary:
+    'An internal site I came up with, designed and built in a week, so managers and developers can see the real state of every product in one place instead of piecing it together from boards, repositories and environments.',
+  descriptionPoints: [
+    '<b>One page per product</b>: status and what is blocked and why, environments checked live from the browser, the release calendar, and a deploy guide for each product.',
+    '<b>Designed for two audiences</b>: managers read where each product stands; developers find how to build, test and release it.',
+    '<b>Deploys itself on every merge</b>, behind pull-request checks with a dry-run deploy.',
+  ],
+},
       {
         id: 'ssnc-reference-data',
         title: 'Reference-data & content administration applications',
@@ -174,13 +204,10 @@ export const WORK_EXPERIENCE: IWorkExperience[] = [
           '<b>Reworked the editor itself</b>: a resizable side panel, X and Y editable in PDF points, zoom allowed while fields are placed by recalculating their screen positions instead of locking zoom, keyboard placement from the field list, a guard against leaving with unsaved changes, and the editor controls hidden when the PDF fails to load, so nothing can be saved over a blank page.',
           '<b>A stylesheet over budget did not need splitting.</b> The ticket proposed breaking the component into children; the real cause was CSS left behind by a feature removed months before. Removing it took the file from 4.65 kB to 2.22 kB, with no split.',
           '<b>Brought its container, deploy workflows and lint rules into line with the permissions platform</b>, gated every screen on a chosen product and management company, and in November 2026 moved every call onto the generated SDK client in place of four hand-written services.',
+'<b>Generation at scale</b>: one filled PDF per row of an uploaded CSV, a generation history, and validation that stops a template being published with fields it cannot fill. Added a taxonomy admin screen, and server-side filtering and sorting for the template library.',        
         ],
       },
       {
-        // Added 6 Nov 2026. The lead wrote the design spec and PR #1 (shell + configuration
-        // list, 26–27 Oct); every commit after that is hers (110 of 115). Replaces an internal
-        // console someone else wrote. ⛔ Not deployed to any shared environment yet: no
-        // 'live', 'in use', 'delivered'. ⛔ The repository and product names are internal.
         id: 'ssnc-configuration-console',
         title: 'Platform configuration console',
         startDate: 'Oct 2026',
@@ -204,7 +231,7 @@ export const WORK_EXPERIENCE: IWorkExperience[] = [
           '<b>Comparing environments</b>, with a show-only-differences view that knows which key names are environment-specific, plus the bulk tools the old console had: export, bulk edit or upload, copy from another environment, and key search.',
           '<b>An overview and keyboard use</b>, now in review: counts and an application-by-environment table on the home page, ⌘K to open any configuration, ⌘↵ to save, double-click a value to edit it.',
           '<b>Found the history feature broken on the backend before building on it.</b> Older properties returned a server error, because rows loaded by migration had no audit records; newer ones returned a 200 carrying truncated, invalid JSON from a serialisation cycle. Took history out of the interface until the backend can serve it, and filed twelve backend tickets covering these bugs and the gaps the console needs closed.',
-        ],
+        '<b>Bulk tools</b>: upload YAML and XML property files in one go, and search a key across every configuration.',],
       },
       {
         id: 'ssnc-configuration-panel',
@@ -238,7 +265,7 @@ export const WORK_EXPERIENCE: IWorkExperience[] = [
           '<b>Data-transformation configuration: the first feature at the company, built with the lead</b> (Nov 2025). Set up a new micro-frontend from nothing and built the configuration of how a client’s data is transformed on its way through the platform. The extensions it needed later went to another developer, by which point I was in full-time development on the permissions platform.',
           '<b>Built the frontend of the notifications configuration micro-frontend</b> (Jun 2026 onwards): creating a notification type, and the event that fires it. Since added events created from an external email provider’s template, per-channel delivery counts on each sent notification’s status, and the event catalogue sorted newest first.',
           'The notification widget itself sits in the applications rather than in the panel. <b>The lead started it; I refactored and redesigned it</b>: a different design for each notification status, its own redirect target so opening one goes straight to the thing it is about, and an animation as a new one arrives. Each notification carries a read and a delete action, except an important one, which renders differently and cannot be deleted.',
-        ],
+        '<b>Brought the configuration console inside the panel</b>, built the management of recommended-action sets (grouping, ordering and switching them on and off), and added a template picker for the external email provider.',],
       },
       {
         id: 'ssnc-typescript-sdk',
@@ -259,8 +286,8 @@ export const WORK_EXPERIENCE: IWorkExperience[] = [
           'The typed client every application in the estate talks to the backend through, generated from OpenAPI specifications. The lead built it; I co-maintain it and run it day to day. Everyone builds against it, so when it stops, everyone stops.',
         descriptionPoints: [
           // 6 Nov 2026: 14 → 18, counted in openapi-specs/ on master.
-          '<b>Keep it releasing on every merge</b> rather than on someone remembering: 18 OpenAPI specifications become four published packages, so no consumer waits on a manual publish.',
-          '<b>Added specifications and clients as new backend surface arrived</b>, including delegated access, device registration and the document designer’s service, and refreshed the permissions, reporting and next-best-action specifications from the live services as they changed, keeping generated types consistent across every application that depends on them.',
+          '<b>Keep it releasing on every merge</b> rather than on someone remembering: 19 OpenAPI specifications become four published packages, so no consumer waits on a manual publish.',
+          '<b>Added specifications and clients as new backend surface arrived</b>, including delegated access, device registration and the document designer’s service, audit service and refreshed the permissions, reporting and next-best-action specifications from the live services as they changed, keeping generated types consistent across every application that depends on them.',
         ],
       },
       {
@@ -276,7 +303,7 @@ export const WORK_EXPERIENCE: IWorkExperience[] = [
         descriptionPoints: [
           '<b>Product design.</b> Our designer produced a first draft for one application, covering where the header and sidenav should sit. I took it from there: designed the screens the draft did not cover, applied the language across every other application in the estate, and refined the original as the products grew.',
           '<b>Accessibility, as I build.</b> ARIA attributes, keyboard interaction, per-row labels on data tables so a screen reader announces which row an action belongs to, and focus management and restore in dialogs, written with the component rather than retrofitted. What a consuming application still has to do itself is documented per component, so the next person cannot miss it.',
-        ],
+        '<b>An estate-wide quality pass</b> in November across about ten applications: the engineering scorecard’s findings fixed (one application from 59 to about 91 out of 100), every data-table row operable from the keyboard, every subscription tied to a lifetime, and a Content-Security-Policy on the permissions platform.',],
       },
       {
         id: 'ssnc-mentoring-practice',
