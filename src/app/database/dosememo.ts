@@ -31,7 +31,6 @@ export const DOSEMEMO = {
     intro:
       'Most reminder apps assume one pill, every day, at the same time. DoseMemo handles the rest: pills only on certain days of the month, a supplement only in winter, a 10-day course that follows your cycle, or a medicine you take only when you need it. It reminds you on time, keeps count of what is left, and keeps a clear record for your doctor.',
     availability: 'Ready · coming to Google Play (Android)',
-    betaUrl: 'mailto:madalinaeleonora.gheorghe@gmail.com?subject=DoseMemo%20beta',
 
     goodFit: [
       'You take several medicines or supplements on different schedules.',
@@ -53,131 +52,178 @@ export const DOSEMEMO = {
       { title: 'Tap Taken', text: 'DoseMemo logs the time and updates how many are left. Made a mistake? Undo it.' },
     ],
 
-    // "What it does", grouped so each category can show its own screenshots. The last group has no screenshots.
+    // "What it does": at most 3 features per group, each group with its own screenshots.
     featureGroups: [
       {
-        title: 'Your day at a glance',
-        text: 'Open the app and see what to take now. One tap records it; skipping asks why, so you and your doctor know.',
+        title: "Your day at a glance",
+        text: "Open the app and see what to take now.",
         shots: [
           { image: 'dosememo/today.webp', alt: "Today view: “Next: 13:00 · Ferrous sulfate, Vitamin D3”, the week, and the lunch doses with “0 of 3 taken” and Mark all taken", caption: "Today: the next dose first" },
-          { image: 'dosememo/why.webp', alt: "“Why is this dose here?” sheet for Ferrous sulfate: every day at 13:00, 1 tablet, since 15 November, next dose tomorrow, kept 4 hours apart from Levothyroxine, runs out around 20 December", caption: "Tap a name: why this dose is here" },
+          { image: 'dosememo/why.webp', alt: "“Why is this dose here?” sheet for Ferrous sulfate: every day at 13:00, 1 tablet, next dose tomorrow, kept 4 hours apart from Levothyroxine, runs out around 20 December", caption: "Tap a name to see why" },
+        ],
+        features: [
+          { title: "What comes next", text: "The next dose is under the date, before any scrolling. Doses are grouped by time of day, with one tap to mark a whole group." },
+          { title: "Why this dose?", text: "Tap a name for the plan in words, the next dose and when the box runs out." },
+          { title: "Catch up after a break", text: "Were you away for a day? Answer all the open doses in one list, at the times you really took them." },
+        ],
+      },
+      {
+        title: "Taken, skipped or later",
+        text: "Real days do not always follow the plan, so the record can say what really happened.",
+        shots: [
           { image: 'dosememo/reasons.webp', alt: "A list asking why a dose is skipped: doctor’s advice, side effects, feeling unwell, ran out, away from home, other", caption: "Skipping asks for a reason" },
+          { image: 'dosememo/appointments.webp', alt: "Today view with the evening doses, “Shift today’s remaining doses” and the upcoming appointments", caption: "Move the rest of the day" },
         ],
         features: [
-          { title: 'Today at a glance', text: 'The date, then what comes next (“Next: 14:00 · two medications”) before any scrolling. Doses grouped by morning, lunch, evening and night, each with “1 of 4 taken” and one tap to mark them all. Tap a name to see why the dose is there: the plan in words, the next dose and when the box runs out.', ready: true },
-          { title: 'Taken, or skipped with a reason', text: 'Record a dose in one tap, or say why you skipped it. Undo is always there for five seconds.', ready: true },
-          { title: 'Taken earlier…', text: 'Forgot to tap? Record the dose at the time you actually took it.', ready: true },
-          { title: 'While you were away', text: 'After a night out or a hospital stay, answer all the doses you missed in one list, or mark them taken at their times.', ready: true },
-          { title: 'Your own notes', text: 'With food, empty stomach, swallow whole, keep in the fridge: shown on the dose and in the reminder.', ready: true },
-          { title: 'Reminders that work from the notification', text: 'Taken, Snooze and Skip right from the reminder, with names hidden on the lock screen if you like. An unanswered reminder stays on screen until you answer, and can ring again every 5 minutes.', ready: true },
+          { title: "One tap, with undo", text: "Record a dose now or at the time you took it. A mistake can be undone." },
+          { title: "Skipped, with a reason", text: "Side effects, ran out, doctor’s advice: useful to know at the next visit." },
+          { title: "Move today’s doses", text: "A late start or a fasting blood test? Move the remaining doses one to three hours later, reminders included." },
         ],
       },
       {
-        title: 'Schedules that fit real treatment plans',
-        text: 'Most apps assume one pill a day. DoseMemo follows the plan your doctor actually wrote.',
+        title: "Reminders you can answer",
+        text: "They arrive even when the app is closed.",
         shots: [
-          { image: 'dosememo/editor-when.webp', alt: "Medication editor for a 7-day antibiotic course: the month preview marks 10 to 16 December and lists the next doses at 08:00, 14:00 and 20:00", caption: "A course three times a day, previewed" },
-          { image: 'dosememo/calendar.webp', alt: "Month calendar: a green, orange or red bar under each past day, predicted period days in pink and appointment markers, with a legend", caption: "The month in colour, with a cycle estimate" },
+          { image: 'dosememo/reminders.webp', alt: "Last slide of the welcome tour: reminders with Taken, Snooze and Skip", caption: "Taken, Snooze or Skip" },
         ],
         features: [
-          { title: 'Flexible schedules', text: 'Every day, chosen weekdays, days of the month, every few hours, days on and days off, seasonal, once, or only when needed.', ready: true },
-          { title: 'Amounts that change', text: 'Half a tablet on some days and a whole one on others, or a dose that steps down over weeks. Stock counts each day’s amount, in tablets, capsules, ml, drops, puffs, injections or sachets, halves and quarters included.', ready: true },
-          { title: 'Plan changes that keep the past', text: 'Change a dose or time from today or from a chosen date. Earlier days keep the plan they had, and a short timeline shows what changed when.', ready: true },
-          { title: 'Name suggestions', text: 'Type two letters and pick the medicine from the European Medicines Agency list, with its active substance. The list is inside the app, so nothing you type leaves the phone.', ready: true },
-          { title: 'Live preview', text: 'While you set up a medication, a month view marks the dose days and lists the next five doses.', ready: true },
-          { title: 'Times that follow your routine', text: 'Tie a dose to waking up or a meal, such as 30 minutes before breakfast, with later weekend times and a “running late this morning?” button. A late start or a fasting blood test? Move all of today’s remaining doses one to three hours later, reminders included.', ready: true },
-          { title: 'Courses you start yourself', text: 'Antibiotics, a flare-up, after a procedure: the medication waits until you tap “Start course today”, runs for its days, then waits for the next time.', ready: true },
-          { title: 'Courses that follow your cycle', text: 'Mark day 1 of your period and a 10-day course starts from it. Periods can also be logged on their own. The next start is estimated, never assumed.', ready: true },
-          { title: 'Pause without losing history', text: 'Stop a treatment for a while and resume it later. Past records stay as they were.', ready: true },
-          { title: 'Move this month’s course', text: 'Back from a trip and starting a days 1–10 course on the 9th? Move this month’s course to any day, with all its days or only the ones not taken yet. Next month goes back to the usual days, and the plan history shows the move.', ready: true },
-          { title: 'Safe as-needed doses', text: 'A daily maximum and a minimum gap, with a clear warning before you log one too many.', ready: true },
-          { title: 'Keep apart from other medications', text: 'Iron two hours away from calcium? Enter the gap your doctor or the leaflet gave you. Today shows “Wait until 14:30” and asks before you record a dose too soon. The app keeps your rules; it does not check interactions.', ready: true },
+          { title: "Answer from the notification", text: "Taken, Snooze and Skip work without opening the app. Medication names can be hidden on the lock screen." },
+          { title: "It waits for you", text: "An unanswered reminder stays on screen and, if you like, rings again every 5 minutes." },
+          { title: "Reminder check", text: "One page finds the Android settings that can delay reminders and helps you fix each one." },
         ],
       },
       {
-        title: 'Stock and refills',
-        text: 'Know what is in the drawer before it runs out.',
-        shots: [{ image: 'dosememo/drawer.webp', alt: "Medication drawer: Ferrous sulfate under “Refill soon” with Low, 1 refill left, 6 days left and a Restock button, then the stocked medications", caption: "Drawer: what runs out first, at the top" }],
-        features: [
-          { title: 'Stock that counts itself', text: 'Every dose you take is subtracted, and undo puts it back. Count off after a dropped pill? Tap the number and type what is really in the box; the dose history stays as it is.', ready: true },
-          { title: 'Runs out around…', text: 'Days left and an estimated date for each medication, grouped into “Refill soon” and “Stocked”, the one that runs out first at the top, including courses that follow your cycle. A low-stock badge on Today opens the right medication.', ready: true },
-          { title: 'Low-stock reminder', text: 'A notification when a count reaches the level you chose.', ready: true },
-          { title: 'Restock in one tap', text: 'Add a whole box at once. The amount is remembered, so the next refill is one tap.', ready: true },
-          { title: 'Expiry and prescription dates', text: 'A warning when a box expires before you finish it, or when the prescription ends before your stock does. Track the refills left on a prescription, and the low-stock warning says when the next box needs a new one.', ready: true },
-        ],
-      },
-      {
-        title: 'Trips and appointments',
-        text: 'Life does not stop for a treatment plan, so DoseMemo plans around it.',
+        title: "Schedules that fit real treatment plans",
+        text: "Most apps assume one pill a day. DoseMemo follows the plan your doctor wrote.",
         shots: [
-          { image: 'dosememo/trip.webp', alt: "Trip planner: leaving and coming back dates, extra days, the destination time zone and situations such as Flying", caption: "Plan a trip, including flights" },
+          { image: 'dosememo/editor.webp', alt: "Medication editor with name, strength, amount per dose, notes and quick notes such as With food", caption: "Adding a medication" },
+          { image: 'dosememo/editor-when.webp', alt: "Month preview for a 7-day antibiotic course: 10 to 16 December are marked and the next doses are listed", caption: "Live preview of the plan" },
+        ],
+        features: [
+          { title: "Flexible schedules", text: "Every day, weekdays, days of the month, every few hours, days on and off, seasonal, once or only when needed." },
+          { title: "Amounts that change", text: "Half a tablet on some days, a whole one on others, or a dose that steps down over weeks." },
+          { title: "Easy to set up", text: "Name suggestions from the European Medicines Agency list, searched on the phone, and a month preview before you save." },
+        ],
+      },
+      {
+        title: "Plans that change",
+        text: "A new dose, a trip or a break should not rewrite what already happened.",
+        shots: [
+          { image: 'dosememo/move-course.webp', alt: "Editor of a monthly medication: pause it between two dates, or move this month’s course to another day", caption: "Pause, or move this month’s course" },
+        ],
+        features: [
+          { title: "The past stays as it was", text: "Change a dose from today or from a chosen date. A timeline shows what changed and when." },
+          { title: "Pause and move", text: "Pause a treatment, or start this month’s course on another day. Next month returns to the usual days." },
+          { title: "Times that follow your routine", text: "Tie a dose to waking up or a meal, such as 30 minutes before breakfast." },
+        ],
+      },
+      {
+        title: "Courses and your cycle",
+        text: "For treatments that do not follow the calendar.",
+        shots: [
+          { image: 'dosememo/calendar.webp', alt: "Month calendar: a green, orange or red bar under each past day, predicted period days in pink and appointment markers, with a legend", caption: "The month in colour" },
+        ],
+        features: [
+          { title: "Courses that follow your cycle", text: "Mark day 1 of your period and the course starts from it. The next start is an estimate, never assumed." },
+          { title: "Courses you start yourself", text: "Antibiotics or a flare-up: tap “Start course today” and it runs for its days." },
+          { title: "The month in colour", text: "Green when every dose was taken, orange when some were, red when none were, explained in words too." },
+        ],
+      },
+      {
+        title: "Safe as-needed doses",
+        text: "Clear limits before you tap, using the rules your doctor or the leaflet gave you.",
+        shots: [
+          { image: 'dosememo/as-needed.webp', alt: "As-needed medications on Today: Ibuprofen with at most 3 a day, 6 hours apart, marked Ready, and Dimenhydrinate for flying", caption: "Ready, or wait until later" },
+        ],
+        features: [
+          { title: "Daily maximum and minimum gap", text: "“Ready · 1 of 3 today”, or when the next dose is possible. It asks before you log one too many." },
+          { title: "Keep two medications apart", text: "Iron two hours away from calcium? Today shows “Wait until 14:30”. DoseMemo keeps your rules; it does not check interactions." },
+          { title: "Your own notes", text: "With food, empty stomach, swallow whole, keep in the fridge: shown on the dose and in the reminder." },
+        ],
+      },
+      {
+        title: "Stock and refills",
+        text: "Know what is in the drawer before it runs out.",
+        shots: [
+          { image: 'dosememo/drawer.webp', alt: "Medication drawer: Ferrous sulfate under “Refill soon” with Low, 1 refill left, 6 days left and a Restock button", caption: "What runs out first, at the top" },
+        ],
+        features: [
+          { title: "Stock that counts itself", text: "Every dose is subtracted and undo puts it back. Dropped a pill? Type what is really in the box." },
+          { title: "Runs out around…", text: "Days left and a date for each medication, with a notification when the count gets low." },
+          { title: "Refills and expiry", text: "Restock a whole box in one tap, track refills left, and see when a box or prescription expires too soon." },
+        ],
+      },
+      {
+        title: "Trips and appointments",
+        text: "Life does not stop for a treatment plan, so DoseMemo plans around it.",
+        shots: [
+          { image: 'dosememo/trip.webp', alt: "Trip planner: leaving and coming back dates, extra days, the destination time zone and situations such as Flying", caption: "Plan a trip" },
           { image: 'dosememo/appointment-form.webp', alt: "Appointment form: Cardiology check-up on 16 December at 10:30, City Clinic, room 12, with a note", caption: "Appointments with reminders" },
         ],
         features: [
-          { title: 'Plan a trip', text: 'How much of each medication to pack, and whether you have enough. Tick “flying” and the medication you take for flights is packed too.', ready: true },
-          { title: 'Appointments', text: 'Doctor visits and tests on Today and in the calendar, with reminders the evening before and two hours before.', ready: true },
-          { title: 'Time zones', text: 'Abroad, keep taking doses at home time, move them to local time, or move them gradually, one hour a day. Choose it when you plan the trip and the app does not need to ask when you land.', ready: true },
+          { title: "What to pack", text: "How much of each medication to take with you, and whether you have enough, flights included." },
+          { title: "Time zones", text: "Keep home time, switch to local time, or move gradually, one hour a day." },
+          { title: "Appointments", text: "Doctor visits and tests, with reminders the evening before and two hours before." },
         ],
       },
       {
-        title: 'A record for you and your doctor',
-        text: 'Facts instead of memory, without tracking anything else.',
+        title: "Your history",
+        text: "Facts instead of memory, without tracking anything else.",
         shots: [
           { image: 'dosememo/history.webp', alt: "History: a Patterns card (13:00 doses at weekends often missed), 94% taken over 7 days and a bar per medication", caption: "History, with patterns" },
-          { image: 'dosememo/correct.webp', alt: "Correcting a past dose from History: change the time it was taken, it was skipped, or remove the record", caption: "Correct a past record" },
-          { image: 'dosememo/summary.webp', alt: "Medication list for a doctor visit: each medication with its plan in words, doses taken in the last 4 weeks and stock, with Print or save as PDF and Share", caption: "A list for the doctor" },
-          { image: 'dosememo/emergency.webp', alt: "Emergency card page: a warning that the lock screen is visible to anyone, and the medications chosen for the card", caption: "Emergency card" },
+          { image: 'dosememo/correct.webp', alt: "Correcting a past dose: change the time it was taken, it was skipped, or remove the record", caption: "Correct a past record" },
         ],
         features: [
-          { title: 'History', text: 'Taken, skipped and missed over 7 or 30 days, per medication and day by day. A dose recorded wrong can be corrected there, with a question before anything changes.', ready: true },
-          { title: 'The month in colour', text: 'The calendar marks each past day: green when every dose was taken, orange when some were, red when none were, with the same said in words.', ready: true },
-          { title: 'Patterns, without AI', text: 'After two weeks, plain facts from your own record, such as “14:00 doses at weekends: 5 of 11 missed”. Worked out on the phone, with no judgment and no advice.', ready: true },
-          { title: 'List for your doctor', text: 'Your current and paused medications in words, your stock and, if you like, the doses taken over the last four weeks. Print it, save it as a PDF, or send it from your phone’s share menu.', ready: true },
-          { title: 'Emergency card', text: 'An image for your lock screen or wallet with only the medications you choose, and your name or allergies if you like, so paramedics can read it without unlocking your phone. Made on the phone; it leaves only when you save or share it.', ready: true },
+          { title: "Taken, skipped and missed", text: "Over 7 or 30 days, per medication and day by day." },
+          { title: "Patterns, without AI", text: "Plain facts such as “14:00 doses at weekends: 5 of 11 missed”. No judgment and no advice." },
+          { title: "Corrections", text: "Fix a dose that was recorded wrong. The stock follows the change." },
         ],
       },
       {
-        title: 'Comfortable for everyone',
-        text: 'Large, clear and calm, whether you love modern apps or prefer words on every button.',
+        title: "For your doctor and emergencies",
+        text: "The right information on paper or on the lock screen, only when you share it.",
         shots: [
-          { image: 'dosememo/simple.webp', alt: "Today with larger text and larger buttons, and labelled tabs at the bottom", caption: "Labelled tabs, larger text" },
-          { image: 'dosememo/dark.webp', alt: "Today in the dark Burgundy theme", caption: "Dark mode" },
-          { image: 'dosememo/tour.webp', alt: "First welcome slide: your data stays on the phone, the app gives no medical advice, and a choice of six languages", caption: "A short welcome tour" },
+          { image: 'dosememo/summary.webp', alt: "Medication list for a doctor visit: each medication with its plan in words, doses taken in the last 4 weeks and stock", caption: "A list for the doctor" },
+          { image: 'dosememo/emergency.webp', alt: "Emergency card page: a warning that anyone can read the lock screen, and the medications chosen for the card", caption: "Emergency card" },
         ],
         features: [
-          { title: 'Your look, your size', text: 'Five color themes or your own color, light and dark, text that follows your phone, and larger buttons.', ready: true },
-          { title: 'Labelled tabs', text: 'One layout for everyone: tabs with words at the bottom (Today, Calendar, Drawer, History, Settings) and words on the main buttons, easy to scan at any text size. Settings is a short list of categories, and Today stays calm: the progress circle and the streak are optional.', ready: true },
-          { title: 'Six languages', text: 'Romanian, English, French, German, Italian and Spanish across the whole app, including reminders. It starts in your phone’s language.', ready: true },
-          { title: 'Welcome tour', text: 'Three slides on first launch (private, flexible, reminders), then a short tip the first time each screen opens.', ready: true },
+          { title: "List for your doctor", text: "Your medications in words and, if you like, the doses taken in the last four weeks. Print it, save it as a PDF or share it." },
+          { title: "Emergency card", text: "An image for your lock screen or wallet, with only the medications you choose, readable without unlocking the phone." },
         ],
       },
       {
-        title: 'Private and secure',
-        text: 'Health information belongs to you, so it never leaves your phone unless you send it.',
+        title: "Comfortable for everyone",
+        text: "Large, clear and calm, with words on every main button.",
+        shots: [
+          { image: 'dosememo/simple.webp', alt: "Today with larger text and larger buttons, and labelled tabs at the bottom", caption: "Larger text and buttons" },
+          { image: 'dosememo/dark.webp', alt: "Today in the dark Burgundy theme", caption: "Dark mode" },
+          { image: 'dosememo/tour.webp', alt: "First welcome slide: your data stays on the phone, the app gives no medical advice, and a choice of six languages", caption: "Six languages" },
+        ],
+        features: [
+          { title: "Your look, your size", text: "Color themes or your own color, light and dark, and text that follows your phone’s size." },
+          { title: "Easy to find your way", text: "Labelled tabs at the bottom, a short welcome tour and a color and shape for each medication." },
+          { title: "Six languages", text: "Romanian, English, French, German, Italian and Spanish, reminders included." },
+        ],
+      },
+      {
+        title: "Private and secure",
+        text: "Health information belongs to you, so it never leaves your phone unless you send it.",
         shots: [
           { image: 'dosememo/lock.webp', alt: "Lock screen with a large number pad and a link for a forgotten PIN", caption: "Optional PIN lock" },
           { image: 'dosememo/backup.webp', alt: "Backup settings: export a backup, restore from a file, and the date of the last backup saved off the phone", caption: "Backups you keep yourself" },
         ],
         features: [
-          { title: 'Encrypted on your phone', text: 'An encrypted database, left out of cloud backups. No account, no ads, no tracking.', ready: true },
-          { title: 'PIN and fingerprint lock', text: 'Optional, for phones with a screen lock. Forgot the PIN? The phone’s own screen lock lets you back in.', ready: true },
-          { title: 'Reminder check', text: 'One list of the Android settings that can delay reminders (notifications, exact times, battery saving), each with a button to fix it.', ready: true },
-          { title: 'Backups you control', text: 'Save everything to a file, protected with a password if you like, and restore it on a new phone, after seeing its date and what it holds. Automatic daily copies stay on the phone, and once a month Today reminds you to keep one somewhere else.', ready: true },
-          { title: 'A copy every day', text: 'One automatic copy a day stays on the phone, locked with your screen lock, so a mistake can be undone.', ready: true },
+          { title: "Encrypted on your phone", text: "An encrypted database, left out of cloud backups. No account, no ads, no tracking." },
+          { title: "PIN and fingerprint lock", text: "Optional. If you forget the PIN, the phone’s own screen lock lets you back in." },
+          { title: "Backups you control", text: "Save everything to a file, with a password if you like. A daily copy also stays on the phone." },
         ],
       },
-      {
-        title: 'Others',
-        text: '',
-        shots: [],
-        features: [
-          { title: 'About and honest feedback', text: 'Why the app exists, and a one-tap way to send a review, good or bad.', ready: true },
-          { title: 'Feedback any time', text: 'A few short questions after 3 and 10 days, a short form every few months, and one in Settings whenever you like. Sent from your own email app, with optional technical details (phone model, reminder settings, never medication data) shown before sending.', ready: true },
-          { title: 'Color and shape for each medication', text: 'Recognise each one at a glance, next to its name.', ready: true },
-          { title: 'Home-screen widgets', text: 'Next dose and cycle estimate without opening the app. Planned for a later update.', ready: false },
-          { title: 'Interaction and timing warnings', text: 'A gentle warning when two medications should not be taken close together.', ready: false },
-        ],
-      },
+    ],
+
+    comingNext: [
+      { title: 'Home-screen widgets', text: 'The next dose and the cycle estimate without opening the app.' },
+      { title: 'Timing warnings from leaflets', text: 'When two medications should not be taken close together, with the official source shown.' },
+      { title: 'iPhone', text: 'After the Android release.' },
     ],
 
     // Shown under the title. Set live to true once the app is published.
@@ -200,7 +246,7 @@ export const DOSEMEMO = {
       { q: 'Will it tell me what dose to take?', a: 'No. DoseMemo follows the plan you enter from your prescription. It does not give medical advice or change your treatment.' },
       { q: 'What if I change phones?', a: 'Export your data to a file in Settings and restore it on the new phone. DoseMemo is left out of Android backups on purpose, so your health data never goes to the cloud.' },
       { q: 'What if I forget my PIN?', a: 'Open DoseMemo with the PIN, pattern or password you use to unlock your phone, then choose a new PIN. That is why the PIN can be turned on only on a phone with a screen lock.' },
-      { q: 'How can I try it?', a: 'DoseMemo is coming to Google Play, first as a short closed test. Write to me if you would like to be one of the testers, or to hear when it is out.' },
+      { q: 'How can I try it?', a: 'DoseMemo will install from Google Play like any other app. The Google Play button on this page becomes a link as soon as it is out.' },
     ],
   },
 

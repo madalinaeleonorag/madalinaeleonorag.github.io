@@ -31,6 +31,24 @@
   </svg>
 </ng-template>
 
+<ng-template #storeBadge>
+  @if (project.app.playStore.live) {
+    <a class="store-badge" [href]="project.app.playStore.url" target="_blank" rel="noopener">
+      <ng-container *ngTemplateOutlet="playIcon" />
+      <span><small>Get it on</small><strong>Google Play</strong></span>
+    </a>
+  } @else {
+    <span
+      class="store-badge store-badge--soon"
+      role="img"
+      aria-label="Coming soon to Google Play"
+    >
+      <ng-container *ngTemplateOutlet="playIcon" />
+      <span><small>Coming soon to</small><strong>Google Play</strong></span>
+    </span>
+  }
+</ng-template>
+
 <header class="hero">
   <div class="hero__text">
     <span class="eyebrow">{{ project.app.availability }}</span>
@@ -39,22 +57,7 @@
     <p class="hero__tagline">{{ project.tagline }}</p>
     <p class="hero__tagline">Formerly {{ project.formerName }}</p>
     <div class="store">
-      @if (project.app.playStore.live) {
-        <a class="store-badge" [href]="project.app.playStore.url" target="_blank" rel="noopener">
-          <ng-container *ngTemplateOutlet="playIcon" />
-          <span><small>Get it on</small><strong>Google Play</strong></span>
-        </a>
-      } @else {
-        <span
-          class="store-badge store-badge--soon"
-          role="img"
-          aria-label="Coming soon to Google Play"
-        >
-          <ng-container *ngTemplateOutlet="playIcon" />
-          <span><small>Coming soon to</small><strong>Google Play</strong></span>
-        </span>
-        <a class="store-beta" [href]="project.app.betaUrl">Join the beta</a>
-      }
+      <ng-container *ngTemplateOutlet="storeBadge" />
     </div>
   </div>
   <div class="hero__visual" style="view-transition-name: project-dosememo">
@@ -81,45 +84,47 @@
       <section class="block">
         <h2>What it does</h2>
         @for (group of project.app.featureGroups; track group.title; let odd = $odd) {
-          <article
-            class="feature-group"
-            [class.feature-group--reverse]="odd"
-            [class.feature-group--plain]="!group.shots.length"
-          >
+          <article class="feature-group" [class.feature-group--reverse]="odd">
             <div class="feature-group__text">
               <h3>{{ group.title }}</h3>
-              @if (group.text) {
-                <p>{{ group.text }}</p>
-              }
+              <p>{{ group.text }}</p>
               <ul class="feature-list">
                 @for (feature of group.features; track feature.title) {
                   <li>
-                    <span class="badge" [class.badge--soon]="!feature.ready">{{
-                      feature.ready ? 'Available' : 'Coming soon'
-                    }}</span>
                     <strong>{{ feature.title }}</strong>
                     <span>{{ feature.text }}</span>
                   </li>
                 }
               </ul>
             </div>
-            @if (group.shots.length) {
-              <div
-                class="feature-group__shots"
-                [class.feature-group__shots--many]="group.shots.length > 2"
-              >
-                @for (screen of group.shots; track screen.image) {
-                  <ng-container
-                    *ngTemplateOutlet="
-                      shot;
-                      context: { $implicit: screen, group: 'dosememo-features' }
-                    "
-                  />
-                }
-              </div>
-            }
+            <div
+              class="feature-group__shots"
+              [class.feature-group__shots--one]="group.shots.length === 1"
+              [class.feature-group__shots--many]="group.shots.length > 2"
+            >
+              @for (screen of group.shots; track screen.image) {
+                <ng-container
+                  *ngTemplateOutlet="
+                    shot;
+                    context: { $implicit: screen, group: 'dosememo-features' }
+                  "
+                />
+              }
+            </div>
           </article>
         }
+      </section>
+
+      <section class="block">
+        <h2>Coming next</h2>
+        <div class="grid grid--3">
+          @for (item of project.app.comingNext; track item.title) {
+            <article class="card">
+              <h3>{{ item.title }}</h3>
+              <p>{{ item.text }}</p>
+            </article>
+          }
+        </div>
       </section>
 
       <section class="block">
@@ -209,9 +214,9 @@
       </section>
 
       <section class="cta">
-        <h2>Want to try DoseMemo?</h2>
-        <p>Join the Android beta and help shape the app before it launches.</p>
-        <a class="cta__button" [href]="project.app.betaUrl">Join the beta</a>
+        <h2>Get DoseMemo</h2>
+        <p>Free on Android, with no account and no ads.</p>
+        <ng-container *ngTemplateOutlet="storeBadge" />
         <p class="disclaimer">
           DoseMemo is a reminder and logging tool. It does not diagnose, recommend doses or replace
           advice from your doctor or pharmacist.

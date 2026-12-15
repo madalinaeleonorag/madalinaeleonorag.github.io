@@ -473,6 +473,10 @@ table {
   justify-content: center;
   gap: var(--space-md);
 
+  &--one {
+    grid-template-columns: minmax(0, 240px);
+  }
+
   &--many {
     grid-template-columns: repeat(3, minmax(0, 200px));
   }

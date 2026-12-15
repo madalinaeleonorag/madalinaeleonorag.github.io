@@ -2,22 +2,6 @@
 @use '../../../styles/case-study';
 
 
-.badge {
-  align-self: flex-start;
-  padding: 0.1rem 0.6rem;
-  border-radius: 999px;
-  font-size: 0.75rem;
-  font-weight: 600;
-  background: var(--md-sys-color-primary-container);
-  color: var(--md-sys-color-on-primary-container);
-
-  &--soon {
-    background: transparent;
-    color: var(--md-sys-color-on-surface-variant);
-    border: 1px solid var(--md-sys-color-outline-variant);
-  }
-}
-
 .faq {
   display: flex;
   flex-direction: column;
@@ -52,18 +36,6 @@
   border-radius: var(--border-radius);
   background: var(--surface-glow);
   border: 1px solid rgb(var(--brand-rgb) / 0.38);
-
-  &__button {
-    padding: 0.75rem 1.5rem;
-    border-radius: var(--radius-full);
-    font-weight: 600;
-    background: var(--md-sys-color-primary-container);
-    color: var(--md-sys-color-on-primary-container);
-
-    &:hover {
-      color: var(--md-sys-color-on-primary-container);
-    }
-  }
 
   .disclaimer {
     font-size: 0.8rem;
@@ -147,11 +119,6 @@
   width: 24px;
   height: 26px;
   flex: 0 0 auto;
-}
-
-.store-beta {
-  color: var(--md-sys-color-primary);
-  font-weight: 700;
 }
 
 .legal-links a {
