@@ -1,0 +1,22 @@
+<h1 class="page-title">Projects &amp; case studies</h1>
+<p class="page-intro">
+  Product work, my two thesis projects and hackathon prototypes. The case studies cover the problem,
+  the decisions and the architecture.
+</p>
+
+@for (group of groups; track group.id) {
+  <section class="group" [attr.aria-labelledby]="'group-' + group.id">
+    <h2 class="group__title" [id]="'group-' + group.id">{{ group.label }}</h2>
+    <app-project-list [projects]="group.projects" />
+  </section>
+}
+
+<a
+  class="btn btn-secondary"
+  href="https://github.com/madalinaeleonorag"
+  target="_blank"
+  rel="noopener noreferrer"
+  (click)="trackOutbound('https://github.com/madalinaeleonorag')"
+>
+  Explore the sandbox on GitHub (30+ repos) ↗
+</a>

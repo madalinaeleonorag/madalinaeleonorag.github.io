@@ -1,28 +1,27 @@
-import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { ChangeDetectionStrategy, Component } from '@angular/core';
 import { RouterLink } from '@angular/router';
-import { Chip } from '../../../components/chip/chip';
-import { Zoomable } from '../../../components/image-viewer/zoomable';
-import { FEATURED_PROJECTS } from '../../../database/projects';
-import { AssetPathPipe } from '../../../pipes/asset-path-pipe';
-import { Analytics } from '../../../services/analytics';
+import { ProjectList } from '../../../components/project-list/project-list';
+import { PROJECTS } from '../../../database/projects';
 
-/**
- * Project cards. A project with a case study gives its image the view-transition-name
- * `project-<id>`; the case study hero uses the same name, so the image moves into place
- * when the case study opens.
- */
+/** The featured projects only; the full list is on /projects. */
 @Component({
   selector: 'app-home-projects',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [RouterLink, Chip, Zoomable, AssetPathPipe],
-  templateUrl: './home-projects.html',
-  styleUrl: './home-projects.scss',
+  imports: [RouterLink, ProjectList],
+  template: `
+    <app-project-list [projects]="featured" />
+    <a class="btn btn-secondary" routerLink="/projects">See all projects and case studies →</a>
+  `,
+  styles: `
+    :host {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: var(--space-lg);
+      width: 100%;
+    }
+  `,
 })
 export class HomeProjects {
-  readonly projects = FEATURED_PROJECTS;
-  private readonly analytics = inject(Analytics);
-
-  trackOutbound(url: string) {
-    this.analytics.trackEvent('outbound-link', url);
-  }
+  readonly featured = PROJECTS.filter((project) => project.featured);
 }

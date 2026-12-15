@@ -58,9 +58,7 @@
   </ul>
 
   <div class="hero__actions">
-    <a class="btn btn-primary" href="#projects" (click)="scrollTo('projects', $event)">
-      See my case studies
-    </a>
+    <a class="btn btn-primary" routerLink="/projects">See my case studies</a>
     <a
       class="btn btn-secondary"
       href="/Madalina-Eleonora-Gheorghe-CV.pdf"
@@ -127,12 +125,12 @@
 <section id="projects" class="page-section" aria-labelledby="projects-title">
   <header class="section-header">
     <h2 id="projects-title">Projects &amp; Case Studies</h2>
-    <p>A product case study in progress, my two thesis projects and hackathon prototypes.</p>
+    <p>The product I am working on now, with the rest of my projects one click away.</p>
   </header>
   @defer (on viewport; hydrate on viewport) {
     <app-home-projects />
   } @placeholder {
-    <div class="section-placeholder" style="min-height: 1600px"></div>
+    <div class="section-placeholder" style="min-height: 560px"></div>
   }
 </section>
 

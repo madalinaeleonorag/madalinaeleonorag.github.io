@@ -52,6 +52,12 @@ export class Seo {
     this.meta.updateTag({ name: 'twitter:description', content: description });
     // The not-found page is served at any URL, so it gets no canonical.
     this.setCanonical(route.data['noindex'] ? null : url);
+
+    // The structured data in index.html names the current employer. A page that must not be
+    // tied to a company sets `data: { noEmployer: true }` and is served without it.
+    if (route.data['noEmployer']) {
+      this.document.head.querySelector('script[type="application/ld+json"]')?.remove();
+    }
   }
 
   private setCanonical(url: string | null) {

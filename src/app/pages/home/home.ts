@@ -6,6 +6,7 @@ import {
   inject,
   signal,
 } from '@angular/core';
+import { RouterLink } from '@angular/router';
 import { Chip } from '../../components/chip/chip';
 import { SvgIcon } from '../../components/svg-icon/svg-icon';
 import { SOCIAL_LINKS } from '../../database/social-links';
@@ -24,7 +25,7 @@ import { HomeReviews } from './sections/home-reviews';
 @Component({
   selector: 'app-home',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [SvgIcon, Chip, HomeExperience, HomeCredentials, HomeProjects, HomeReviews],
+  imports: [RouterLink, SvgIcon, Chip, HomeExperience, HomeCredentials, HomeProjects, HomeReviews],
   templateUrl: './home.html',
   styleUrl: './home.scss',
 })

@@ -1,0 +1,51 @@
+<header class="hero">
+  <div class="hero__text">
+    <span class="eyebrow">{{ project.eyebrow }}</span>
+    <h1 class="hdr-text">{{ project.title }}</h1>
+    <p class="hero__slogan">{{ project.slogan }}</p>
+    <p class="hero__tagline">{{ project.tagline }}</p>
+  </div>
+</header>
+
+<div class="tab-body">
+  <section class="block">
+    <h2>The problem</h2>
+    @for (paragraph of project.problem; track $index) {
+      <p>{{ paragraph }}</p>
+    }
+  </section>
+
+  <section class="block">
+    <h2>What it shows</h2>
+    <div class="grid grid--2">
+      @for (page of project.pages; track page.title) {
+        <article class="card">
+          <h3>{{ page.title }}</h3>
+          <p>{{ page.text }}</p>
+        </article>
+      }
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>How it stays up to date</h2>
+    <p>{{ project.freshness }}</p>
+  </section>
+
+  <section class="block">
+    <h2>Who it helps</h2>
+    <div class="grid grid--3">
+      @for (group of project.audience; track group.title) {
+        <article class="card">
+          <h3>{{ group.title }}</h3>
+          <p>{{ group.text }}</p>
+        </article>
+      }
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>What comes next</h2>
+    <p>{{ project.next }}</p>
+  </section>
+</div>

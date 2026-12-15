@@ -1,0 +1,28 @@
+:host {
+  display: block;
+  width: min(100%, 1200px + 2 * var(--page-gutter));
+  margin: 0 auto var(--space-xl);
+  padding: 0 var(--page-gutter);
+}
+
+.page-title {
+  margin: 0 0 var(--space-sm);
+  font-size: var(--font-h2);
+  color: var(--md-sys-color-primary);
+}
+
+.page-intro {
+  margin: 0 0 var(--space-lg);
+  color: var(--md-sys-color-on-surface-variant);
+}
+
+.group {
+  margin-bottom: var(--space-xl);
+}
+
+.group__title {
+  margin: 0 0 var(--space-md);
+  font-size: clamp(1.25rem, 2vw, 1.5rem);
+  text-align: left;
+  color: var(--md-sys-color-on-surface);
+}

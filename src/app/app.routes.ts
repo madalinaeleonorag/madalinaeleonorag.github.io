@@ -67,13 +67,36 @@ export const routes: Routes = [
     },
   },
   {
+    path: 'projects',
+    loadComponent: () => import('./pages/projects/projects').then((m) => m.Projects),
+    title: 'Projects & Case Studies | Mădălina-Eleonora Gheorghe',
+    data: {
+      breadcrumb: 'Projects',
+      description:
+        'Product case studies, thesis projects and hackathon prototypes by Mădălina-Eleonora Gheorghe: the problems, decisions and architecture.',
+    },
+  },
+  {
     path: 'projects/dosememo',
     loadComponent: () => import('./pages/dosememo/dosememo').then((m) => m.DoseMemo),
     title: 'DoseMemo: medication scheduling for complex treatment plans',
     data: {
       breadcrumb: 'DoseMemo',
+      breadcrumbParent: { label: 'Projects', link: '/projects' },
       description:
         'DoseMemo is an offline-first, privacy-first medication app for treatment plans that a simple daily reminder cannot handle. Product case study and architecture.',
+    },
+  },
+  {
+    path: 'projects/platform-hub',
+    loadComponent: () => import('./pages/platform-hub/platform-hub').then((m) => m.PlatformHub),
+    title: 'Platform Hub: one place to follow 18 projects',
+    data: {
+      breadcrumb: 'Platform Hub',
+      noEmployer: true,
+      breadcrumbParent: { label: 'Projects', link: '/projects' },
+      description:
+        'Platform Hub is a status hub for following many projects at once: releases, tickets, pull requests, environments and blockers in one place.',
     },
   },
   // Addresses from before the rename (14 December 2026) keep working.
@@ -87,6 +110,7 @@ export const routes: Routes = [
     title: 'Waffic: weather and traffic in one web app | Bachelor’s thesis',
     data: {
       breadcrumb: 'Waffic',
+      breadcrumbParent: { label: 'Projects', link: '/projects' },
       caseStudy: 'waffic',
       description:
         'Waffic, my bachelor’s thesis (2018): a Vue.js web app showing a driving route with live weather at the start and destination.',
@@ -99,6 +123,7 @@ export const routes: Routes = [
     title: 'UniversityRating: university reviews with AI moderation | Master’s thesis',
     data: {
       breadcrumb: 'UniversityRating',
+      breadcrumbParent: { label: 'Projects', link: '/projects' },
       caseStudy: 'university-rating',
       description:
         'UniversityRating, my master’s thesis (2020): an Angular platform for comparing Romanian universities, with reviews moderated by sentiment analysis.',

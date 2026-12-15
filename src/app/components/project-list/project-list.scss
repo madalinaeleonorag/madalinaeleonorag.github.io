@@ -1,19 +1,15 @@
-@use '../../../../styles/breakpoints' as *;
+@use '../../../styles/breakpoints' as *;
 
 :host {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: var(--space-lg);
+  display: block;
   width: 100%;
+  max-width: 1200px;
 }
 
 .projects-stack {
   display: flex;
   flex-direction: column;
   gap: clamp(2rem, 5vw, 4rem);
-  max-width: 1200px;
-  width: 100%;
 }
 
 .project-card {
@@ -51,17 +47,6 @@
     object-fit: cover;
     object-position: top center;
     transition: transform var(--transition-slow) var(--ease-out);
-  }
-
-  &__placeholder {
-    display: grid;
-    place-items: center;
-    height: 100%;
-    color: var(--md-sys-color-on-surface-variant);
-    font-size: 0.9rem;
-    background:
-      radial-gradient(circle at 30% 20%, rgb(var(--tint-rgb) / 0.45), transparent 55%),
-      var(--md-sys-color-surface-container-high);
   }
 }
 

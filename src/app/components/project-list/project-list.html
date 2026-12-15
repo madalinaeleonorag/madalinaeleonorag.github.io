@@ -1,11 +1,11 @@
 <div class="projects-stack">
-  @for (project of projects; track project.id) {
+  @for (project of projects(); track project.id) {
     <article class="glass-card project-card" [attr.aria-labelledby]="'project-' + project.id">
-      <div
-        class="project-visual"
-        [style.view-transition-name]="project.caseStudyUrl ? 'project-' + project.id : null"
-      >
-        @if (project.imageUrl) {
+      @if (project.imageUrl) {
+        <div
+          class="project-visual"
+          [style.view-transition-name]="project.caseStudyUrl ? 'project-' + project.id : null"
+        >
           <img
             [src]="project.imageUrl | assetPath"
             [alt]="project.title + ' preview'"
@@ -14,10 +14,8 @@
             loading="lazy"
             decoding="async"
           />
-        } @else {
-          <div class="project-visual__placeholder">Preview coming soon</div>
-        }
-      </div>
+        </div>
+      }
 
       <div class="project-content">
         <p class="project-type">{{ project.type }}</p>
@@ -63,13 +61,3 @@
     </article>
   }
 </div>
-
-<a
-  class="btn btn-secondary"
-  href="https://github.com/madalinaeleonorag"
-  target="_blank"
-  rel="noopener noreferrer"
-  (click)="trackOutbound('https://github.com/madalinaeleonorag')"
->
-  Explore the sandbox on GitHub (30+ repos) ↗
-</a>

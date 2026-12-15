@@ -16,10 +16,10 @@ On Windows, run `npm test` from a path with an uppercase drive letter (`C:\...`)
 
 ## Structure
 
-- `src/app/pages/`: `home` (single long page; its sections below the fold are components in `home/sections/`, loaded with `@defer (on viewport; hydrate on viewport)` so their code and data stay out of the first bundle), `work-experience` (overview of the roles; each role has its own page, `work-experience/job`, at `/work-experience/<company slug>` with previous and next links. `work-experience/jobs.ts` prepares the data; route resolvers set the page title, description and breadcrumb, and `app.routes.server.ts` prerenders one page per role), `reviews`, `dosememo` (case study), `project-case-study` (thesis projects), `not-found`.
+- `src/app/pages/`: `home` (single long page; its sections below the fold are components in `home/sections/`, loaded with `@defer (on viewport; hydrate on viewport)` so their code and data stay out of the first bundle), `work-experience` (overview of the roles; each role has its own page, `work-experience/job`, at `/work-experience/<company slug>` with previous and next links. `work-experience/jobs.ts` prepares the data; route resolvers set the page title, description and breadcrumb, and `app.routes.server.ts` prerenders one page per role), `reviews`, `projects` (all projects at `/projects`, in sections by `group`; the home page shows only those with `featured: true` in `database/projects.ts`), `dosememo` (case study), `platform-hub` (short case study), `project-case-study` (thesis projects), `not-found`.
 - `src/app/database/`: all content as typed TypeScript data. Change text here, not in templates.
 - `src/app/interfaces/`: types for that content.
-- `src/app/components/`: `chip`, `review-card`, `svg-icon` (inline UI icons; company logos are files in `public/assets/logos/`, mapped by name in `svg-icon.ts`), `tab-bar` (accessible tabs for the case studies), `image-viewer`.
+- `src/app/components/`: `chip`, `review-card`, `project-list` (project cards, on home and `/projects`), `svg-icon` (inline UI icons; company logos are files in `public/assets/logos/`, mapped by name in `svg-icon.ts`), `tab-bar` (accessible tabs for the case studies), `image-viewer`.
 - Routes in `src/app/app.routes.ts`; every subpage sets `data: { breadcrumb: '...' }` for the back-link bar in `app.html`, and `data: { description: '...' }`, which `services/seo.ts` turns into the description, canonical and social tags of the prerendered page. A page can also set `data.breadcrumbParent: { label, link }` for a middle level. Add new pages to `public/sitemap.xml` (including a new role).
 - Images go in `public/assets/` and are referenced with the `assetPath` pipe (`'name.webp'` → `/assets/name.webp`). Keep them close to their largest display size (about 1200 px wide for screenshots, 600 px for logos).
 - In-page links on the home page call `scrollTo()` instead of relying on `href="#id"`: with `<base href="/">` a bare `#id` resolves to `/#id`.
@@ -52,6 +52,10 @@ On Windows, run `npm test` from a path with an uppercase drive letter (`C:\...`)
 - The source of truth is `../DoseSync/docs/product-vision.md` (local folder still named DoseSync) plus the DoseMemo code. Keep the case study consistent with both, and keep the "Where the code is today" section honest about what is built vs. planned. The Product tab also has `research`, `decisions` (with why and trade-off) and `launch` (steps to Google Play: move each `status` along as it happens).
 - Screenshots use invented medications (never the author's own), in English, light Sage unless the shot shows a theme.
 - The DoseMemo repo is private, so the page does not link to it.
+
+## Platform Hub case study
+
+`/projects/platform-hub` is a short page without tabs, told as a general idea that is not tied to a company; content in `src/app/database/platform-hub.ts`. Never add company, product, client, colleague or environment names, or real screenshots; `noEmployer` on its route also drops the structured data that names the employer. It is text only for now, by choice: do not add images until asked. The personal version is the separate repo `../status-hub`.
 
 ## Thesis case studies
 

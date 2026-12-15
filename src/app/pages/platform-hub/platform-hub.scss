@@ -1,0 +1,6 @@
+@use '../../../styles/case-study';
+
+// Text only: the hero has no image column.
+.hero {
+  grid-template-columns: minmax(0, 46rem);
+}
