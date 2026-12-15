@@ -3,13 +3,13 @@ import { RouterLink } from '@angular/router';
 import { ProjectList } from '../../../components/project-list/project-list';
 import { PROJECTS } from '../../../database/projects';
 
-/** The featured projects only; the full list is on /projects. */
+/** The first three projects in the list; all of them are on /projects. */
 @Component({
   selector: 'app-home-projects',
   changeDetection: ChangeDetectionStrategy.OnPush,
   imports: [RouterLink, ProjectList],
   template: `
-    <app-project-list [projects]="featured" />
+    <app-project-list [projects]="projects" />
     <a class="btn btn-secondary" routerLink="/projects">See all projects and case studies →</a>
   `,
   styles: `
@@ -23,5 +23,5 @@ import { PROJECTS } from '../../../database/projects';
   `,
 })
 export class HomeProjects {
-  readonly featured = PROJECTS.filter((project) => project.featured);
+  readonly projects = PROJECTS.slice(0, 3);
 }

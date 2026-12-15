@@ -16,12 +16,10 @@ describe('Projects', () => {
     expect(titles(fixture.nativeElement).sort()).toEqual(PROJECTS.map((p) => p.title).sort());
   });
 
-  it('shows only featured projects on the home page, with a link to the full list', async () => {
+  it('shows the first three projects on the home page, with a link to the full list', async () => {
     const fixture = TestBed.createComponent(HomeProjects);
     await fixture.whenStable();
-    const featured = PROJECTS.filter((p) => p.featured).map((p) => p.title);
-    expect(featured.length).toBeGreaterThan(0);
-    expect(titles(fixture.nativeElement)).toEqual(featured);
+    expect(titles(fixture.nativeElement)).toEqual(PROJECTS.slice(0, 3).map((p) => p.title));
     expect(fixture.nativeElement.querySelector('a[href="/projects"]')).not.toBeNull();
   });
 });
