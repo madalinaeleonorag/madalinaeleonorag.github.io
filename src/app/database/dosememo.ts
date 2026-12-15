@@ -88,7 +88,7 @@ export const DOSEMEMO = {
         ],
         features: [
           { title: "Answer from the notification", text: "Taken, Snooze and Skip work without opening the app. Medication names can be hidden on the lock screen." },
-          { title: "It waits for you", text: "An unanswered reminder stays on screen and, if you like, rings again every 5 minutes." },
+          { title: "It waits for you", text: "Doses at the same time come as one group with one sound. An unanswered one stays on screen and, if you like, rings again every 5 minutes." },
           { title: "Reminder check", text: "One page finds the Android settings that can delay reminders and helps you fix each one." },
         ],
       },
@@ -122,9 +122,10 @@ export const DOSEMEMO = {
         text: "For treatments that do not follow the calendar.",
         shots: [
           { image: 'dosememo/calendar.webp', alt: "Month calendar: a green, orange or red bar under each past day, predicted period days in pink and appointment markers, with a legend", caption: "The month in colour" },
+          { image: 'dosememo/periods.webp', alt: "Period dates page: four logged starts with their cycle lengths, each with Edit and Remove, and an average cycle of 29 days", caption: "Correct a logged date" },
         ],
         features: [
-          { title: "Courses that follow your cycle", text: "Mark day 1 of your period and the course starts from it. The next start is an estimate, never assumed." },
+          { title: "Courses that follow your cycle", text: "Mark day 1 of your period and the course starts from it. The next start is an estimate, and logged dates can be corrected on their own page." },
           { title: "Courses you start yourself", text: "Antibiotics or a flare-up: tap “Start course today” and it runs for its days." },
           { title: "The month in colour", text: "Green when every dose was taken, orange when some were, red when none were, explained in words too." },
         ],
@@ -146,11 +147,12 @@ export const DOSEMEMO = {
         text: "Know what is in the drawer before it runs out.",
         shots: [
           { image: 'dosememo/drawer.webp', alt: "Medication drawer: Ferrous sulfate under “Refill soon” with Low, 1 refill left, 6 days left and a Restock button", caption: "What runs out first, at the top" },
+          { image: 'dosememo/boxes.webp', alt: "Ferrous sulfate in two boxes: 6 tablets in use, expiring in March 2027, and 30 expiring in June 2028, with the Restock form open", caption: "Two boxes, two expiry dates" },
         ],
         features: [
           { title: "Stock that counts itself", text: "Every dose is subtracted and undo puts it back. Dropped a pill? Type what is really in the box." },
           { title: "Runs out around…", text: "Days left and a date for each medication, with a notification when the count gets low." },
-          { title: "Refills and expiry", text: "Restock a whole box in one tap, track refills left, and see when a box or prescription expires too soon." },
+          { title: "Refills and expiry", text: "Keep several boxes, each with its own expiry date: the one that expires first is used first. Track refills, and see when a box or prescription ends too soon." },
         ],
       },
       {
@@ -578,7 +580,7 @@ type Recurrence =
   currentState: [
     {
       label: 'Built',
-      text: 'A pure TypeScript rule engine tested against the reference regimen; Signals state; taken, skipped and missed doses; PRN safety checks and keep-apart rules between medications; native reminders with Taken, Snooze and Skip actions; encrypted SQLite storage; PIN and biometric lock; pause, retroactive logging, supply estimate, adherence history, trip planner with per-trip situations, appointments with reminders; time zones; six languages; light and dark themes with fixed status colors, contrast-tested, and text that scales with the phone; a reminder check, automatic daily backups and medicine name suggestions from the EMA list; an emergency card image drawn on the phone; history corrections, a restore preview and moving a monthly course for one month. 269 unit tests.',
+      text: 'A pure TypeScript rule engine tested against the reference regimen; Signals state; taken, skipped and missed doses; PRN safety checks and keep-apart rules between medications; native reminders with Taken, Snooze and Skip actions; encrypted SQLite storage; PIN and biometric lock; pause, retroactive logging, supply estimate, adherence history, trip planner with per-trip situations, appointments with reminders; time zones; six languages; light and dark themes with fixed status colors, contrast-tested, and text that scales with the phone; a reminder check, automatic daily backups and medicine name suggestions from the EMA list; an emergency card image drawn on the phone; history corrections, a restore preview and moving a monthly course for one month; several boxes per medication with their own expiry dates, grouped notifications for doses at the same time, and a page to correct period dates. 284 unit tests.',
     },
     { label: 'Not yet', text: 'A medication keeps its earlier plans with their dates rather than separate Regimen tables, the period length is not in backups yet, and there are no home-screen widgets. Next: publishing on Google Play.' },
   ],
