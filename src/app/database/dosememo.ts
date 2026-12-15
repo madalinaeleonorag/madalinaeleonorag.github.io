@@ -273,11 +273,11 @@ export const DOSEMEMO = {
   research: [
     {
       title: 'My own regimen as the test',
-      text: 'Eight real medications with daily, monthly, seasonal, cycle-based, course and as-needed plans became the reference table above. Every row had to work without special cases, and it is still the first unit test suite.',
+      text: 'Eight real medications with daily, monthly, seasonal, cycle-based, course and as-needed plans became the table above. Every row had to work without special cases, and it is still the first unit test suite.',
     },
     {
-      title: 'Trying the existing apps',
-      text: 'I installed and used the popular medication apps with that regimen, noted where each one broke (calendar days, cycles, plans that change, paywalls) and grouped them into the three types below. They are not named on purpose.',
+      title: 'Reviewing the existing apps',
+      text: 'I compared existing medication apps against that regimen, looked at where they fall short (calendar days, cycles, plans that change, paywalls) and grouped them into the three types below. They are not named on purpose.',
     },
     {
       title: 'Android’s rules for reminders',
@@ -289,15 +289,15 @@ export const DOSEMEMO = {
     },
     {
       title: 'Daily use since the first build',
-      text: 'I have used DoseMemo every day on my own phone since it could record a dose. Every change that came from that use is in a changelog with the reason for it, and a few of them are below.',
+      text: 'I have used DoseMemo every day on my own phone since the first build. The changes that came from that use are in a changelog, most with the reason for them, and several are among the decisions below.',
     },
   ],
 
-  // Decisions and why: taken from the app's changelog, which records the reason for every change.
+  // Decisions and why: taken from the app's product vision, release notes and changelog.
   decisions: [
     {
       decision: 'Data stays on the phone, with no account and no server',
-      why: 'Medication lists are health data. Without a server there is nothing to breach, sell or subpoena, and nobody has to sign up to start.',
+      why: 'Medication lists are health data. Without a server there is no central copy to leak or sell, and nobody has to sign up to start.',
       tradeoff: 'No sync between devices and no caregiver sharing yet. Backups are files the user keeps.',
     },
     {
@@ -313,7 +313,7 @@ export const DOSEMEMO = {
     {
       decision: 'One layout with labelled tabs',
       why: 'Two navigation systems doubled the screens to build and test, and tabs with words are easier to scan, especially for older users and with large text.',
-      tradeoff: 'The compact layout some people liked was removed.',
+      tradeoff: 'The more compact layout is gone, so the tabs always take some space.',
     },
     {
       decision: 'A calm Today: the next dose first, the streak off',
@@ -343,7 +343,7 @@ export const DOSEMEMO = {
     {
       decision: 'Renamed from DoseSync to DoseMemo',
       why: 'A name that says what the app does (it remembers doses) and a final package ID before the first upload, which can never change afterwards. Saved data moves to the new names by itself.',
-      tradeoff: 'Trademark checks are postponed until the app has users.',
+      tradeoff: 'Brand and trademark work is postponed until after the first release.',
     },
   ],
 

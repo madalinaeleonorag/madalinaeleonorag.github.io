@@ -291,6 +291,19 @@
       </section>
 
       <section class="block">
+        <h2>Research</h2>
+        <p>What I looked at before and while building, and what each source changed in the app.</p>
+        <div class="grid grid--2">
+          @for (item of project.research; track item.title) {
+            <article class="card">
+              <h3>{{ item.title }}</h3>
+              <p>{{ item.text }}</p>
+            </article>
+          }
+        </div>
+      </section>
+
+      <section class="block">
         <h2>Market analysis</h2>
         <p>
           I reviewed many existing apps. They fall into three groups, each with a different gap.
@@ -328,10 +341,40 @@
       </section>
 
       <section class="block">
+        <h2>Decisions and why</h2>
+        <p>The choices that shaped DoseMemo, the reason for each one, and what it costs.</p>
+        <div class="grid grid--2">
+          @for (item of project.decisions; track item.decision) {
+            <article class="card">
+              <h3>{{ item.decision }}</h3>
+              <p class="label">Why</p>
+              <p>{{ item.why }}</p>
+              <p class="label">Trade-off</p>
+              <p>{{ item.tradeoff }}</p>
+            </article>
+          }
+        </div>
+      </section>
+
+      <section class="block">
         <h2>Key screens</h2>
         <div class="screens">
           @for (screen of project.screens; track screen.caption) {
             <ng-container *ngTemplateOutlet="shot; context: { $implicit: screen }" />
+          }
+        </div>
+      </section>
+
+      <section class="block">
+        <h2>Going live</h2>
+        <p>The path to Google Play, and where each step stands.</p>
+        <div class="grid grid--3">
+          @for (item of project.launch; track item.step) {
+            <article class="card" [class.card--active]="item.status === 'Next'">
+              <span class="label">{{ item.status }}</span>
+              <h3>{{ item.step }}</h3>
+              <p>{{ item.text }}</p>
+            </article>
           }
         </div>
       </section>
