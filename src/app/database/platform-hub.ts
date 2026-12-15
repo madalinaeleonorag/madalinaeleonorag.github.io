@@ -62,5 +62,28 @@ export const PLATFORM_HUB = {
       text: 'They get the state of the environments without the rest of the project detail.',
     },
   ],
-  next: 'I am building the personal version from scratch, and it is at an early stage: a local dashboard that checks whether my apps are reachable and brings their GitHub and Jira status together.',
+  next: 'I am building the personal version from scratch. This is the plan, and the state of each part.',
+  principles: [
+    {
+      title: 'Live where possible',
+      text: 'Uptime, tickets and code come straight from their source. Only status notes, blockers and guides are written by hand, and each shows its date.',
+    },
+    {
+      title: 'Say when something is unknown',
+      text: 'A missing token, a failed request or an environment that does not exist yet is shown as exactly that, never as zero or as healthy.',
+    },
+    {
+      title: 'Local and private',
+      text: 'It runs on my computer only. Projects, releases and guides are plain files, so every change can be reviewed.',
+    },
+  ],
+  // Move each state along as it happens; the source is docs/roadmap.md in the status-hub repo.
+  roadmap: [
+    { part: 'Live checks for apps, GitHub and Jira', state: 'First version built' },
+    { part: 'Projects, with a demo mode on invented data', state: 'Planned' },
+    { part: 'Home and Estate', state: 'Planned' },
+    { part: 'Project page and Environments', state: 'Planned' },
+    { part: 'Releases and Guides', state: 'Planned' },
+    { part: 'Search, keyboard access and small screens', state: 'Planned' },
+  ],
 };
