@@ -1,5 +1,6 @@
 // Short case study, told as a general idea that is not tied to any company. Never add company,
-// product, client, colleague or environment names, or real screenshots. Text only for now.
+// product, client, colleague or environment names, or screenshots of the
+// internal tool. Screenshots come from the demo mode of ../status-hub.
 
 export const PLATFORM_HUB = {
   eyebrow: 'Product idea · Status hub',
@@ -62,7 +63,47 @@ export const PLATFORM_HUB = {
       text: 'They get the state of the environments without the rest of the project detail.',
     },
   ],
-  next: 'I am building the personal version from scratch. This is the plan, and the state of each part.',
+  personal: [
+    'The personal version is a new app, built from scratch. It keeps the core of the idea: projects, environments, code, tickets, releases and guides. It runs on my computer only.',
+    'The screenshots come from its demo mode, with invented projects and simulated checks.',
+  ],
+  hero: {
+    image: 'platform-hub/home.webp',
+    alt: 'Home page: the current release with its phases, the next days off, what needs attention, and a card per project',
+    caption: 'Home in the personal version, with invented projects',
+  },
+  screens: [
+    {
+      image: 'platform-hub/estate.webp',
+      alt: 'Table with a row per project: tickets, environments and status, with one row opened to show two blockers',
+      caption: 'Estate: every project in one table. The open row shows what blocks it.',
+    },
+    {
+      image: 'platform-hub/environments.webp',
+      alt: 'Environments filtered to show only problems: a test environment with a slow API, with the recent checks of each link',
+      caption: 'Environments, filtered to problems only. Each link shows its recent checks.',
+    },
+    {
+      image: 'platform-hub/tickets.webp',
+      alt: 'Tickets of a project in three columns: to do, in progress and testing; tickets without a person are marked',
+      caption: 'Tickets of one project. The ones nobody is testing stand out.',
+    },
+    {
+      image: 'platform-hub/releases.webp',
+      alt: 'Month calendar with release phases as bars and days off marked',
+      caption: 'The release calendar, with days off.',
+    },
+    {
+      image: 'platform-hub/search.webp',
+      alt: 'Search window over the page, with releases and guides in the results',
+      caption: 'Search covers projects, tickets, releases and guides, from the keyboard.',
+    },
+    {
+      image: 'platform-hub/home-light.webp',
+      alt: 'The home page in the light theme',
+      caption: 'The light theme.',
+    },
+  ],
   principles: [
     {
       title: 'Live where possible',
@@ -77,13 +118,49 @@ export const PLATFORM_HUB = {
       text: 'It runs on my computer only. Projects, releases and guides are plain files, so every change can be reviewed.',
     },
   ],
+  decisions: [
+    {
+      title: 'Unknown is never zero',
+      why: 'If Jira does not answer, "0 tickets" would look like good news. The hub says that Jira is not connected, or shows the error.',
+      tradeOff: 'Some cards show a message instead of neat numbers.',
+    },
+    {
+      title: 'An environment that does not exist yet is not an error',
+      why: 'New projects start without environments. Showing them in red would hide the ones that are really down.',
+      tradeOff: 'One more state to explain, so each state has a sign and a word, not only a colour.',
+    },
+    {
+      title: 'Status notes are written by hand and show their age',
+      why: 'Numbers do not say why something is late. After 14 days a note is marked as old, so nobody trusts it by mistake.',
+      tradeOff: 'Someone still has to write one sentence per project.',
+    },
+    {
+      title: 'A demo mode that uses the same app',
+      why: 'I can show and test the hub without real projects, accounts or a network connection.',
+      tradeOff: 'The demo data has to be kept in step with the app.',
+    },
+  ],
+  architecture: {
+    intro:
+      'A small server checks every source on its own timer and pushes each change to the page, so one slow or broken source does not hold back the others.',
+    techStack: ['Angular 21', 'Signals', 'TypeScript', 'Node.js', 'Server-Sent Events', 'GitHub GraphQL API', 'Jira REST API'],
+    layers: [
+      { name: 'Content', text: 'Projects, releases, guides and notes as JSON and Markdown files. Mistakes are listed together, each with its place, when the server starts.' },
+      { name: 'Sources', text: 'HTTP checks, GitHub and Jira. The demo implements the same interface with invented data.' },
+      { name: 'Hub', text: 'Keeps the current state of every project and can recheck a single environment.' },
+      { name: 'Local API', text: 'Sends live updates. It answers only pages opened on the same computer, because the app has no login.' },
+      { name: 'Web app', text: 'Shows the latest state. It connects only while its tab is visible, because a browser allows six connections to one address and more open tabs would freeze it.' },
+    ],
+  },
   // Move each state along as it happens; the source is docs/roadmap.md in the status-hub repo.
   roadmap: [
-    { part: 'Live checks for apps, GitHub and Jira', state: 'First version built' },
-    { part: 'Projects, with a demo mode on invented data', state: 'Planned' },
-    { part: 'Home and Estate', state: 'Planned' },
-    { part: 'Project page and Environments', state: 'Planned' },
-    { part: 'Releases and Guides', state: 'Planned' },
-    { part: 'Search, keyboard access and small screens', state: 'Planned' },
+    { part: 'Home, Estate, project pages and Environments', state: 'Built' },
+    { part: 'Releases, calendar and Guides', state: 'Built' },
+    { part: 'Search, two themes, phone layout', state: 'Built' },
+    { part: 'Link checks', state: 'Built, tried on my own projects' },
+    { part: 'GitHub', state: 'Built, query checked on my own repositories' },
+    { part: 'Jira', state: 'Built, not yet tried with a real account' },
+    { part: 'Use by more people: hosting and sign-in', state: 'Not started' },
+    { part: 'Quality scorecard and imported user guides', state: 'Only in the internal tool' },
   ],
 };

@@ -1,9 +1,29 @@
+<ng-template #shot let-item let-priority="priority">
+  <figure class="shot">
+    <img
+      [src]="item.image | assetPath"
+      [alt]="item.alt"
+      appZoomable="platform-hub"
+      [zoomCaption]="item.caption"
+      width="1200"
+      height="750"
+      [attr.loading]="priority ? 'eager' : 'lazy'"
+      [attr.fetchpriority]="priority ? 'high' : null"
+      decoding="async"
+    />
+    <figcaption>{{ item.caption }}</figcaption>
+  </figure>
+</ng-template>
+
 <header class="hero">
   <div class="hero__text">
     <span class="eyebrow">{{ project.eyebrow }}</span>
     <h1 class="hdr-text">{{ project.title }}</h1>
     <p class="hero__slogan">{{ project.slogan }}</p>
     <p class="hero__tagline">{{ project.tagline }}</p>
+  </div>
+  <div class="hero__visual" style="view-transition-name: project-platform-hub">
+    <ng-container *ngTemplateOutlet="shot; context: { $implicit: project.hero, priority: true }" />
   </div>
 </header>
 
@@ -16,7 +36,8 @@
   </section>
 
   <section class="block">
-    <h2>What it shows</h2>
+    <h2>The full idea</h2>
+    <p>These are the pages of the internal tool.</p>
     <div class="grid grid--2">
       @for (page of project.pages; track page.title) {
         <article class="card">
@@ -25,10 +46,7 @@
         </article>
       }
     </div>
-  </section>
-
-  <section class="block">
-    <h2>How it stays up to date</h2>
+    <h3 class="subheading">How it stays up to date</h3>
     <p>{{ project.freshness }}</p>
   </section>
 
@@ -45,8 +63,64 @@
   </section>
 
   <section class="block">
-    <h2>What comes next</h2>
-    <p>{{ project.next }}</p>
+    <h2>The personal version</h2>
+    @for (paragraph of project.personal; track $index) {
+      <p>{{ paragraph }}</p>
+    }
+    <div class="grid grid--2">
+      @for (screen of project.screens; track screen.image) {
+        <ng-container *ngTemplateOutlet="shot; context: { $implicit: screen }" />
+      }
+    </div>
+    <p class="hint">Tap any screen to open it full size.</p>
+  </section>
+
+  <section class="block">
+    <h2>Principles</h2>
+    <div class="grid grid--3">
+      @for (principle of project.principles; track principle.title) {
+        <article class="card">
+          <h3>{{ principle.title }}</h3>
+          <p>{{ principle.text }}</p>
+        </article>
+      }
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>Decisions</h2>
+    <div class="grid grid--2">
+      @for (decision of project.decisions; track decision.title) {
+        <article class="card">
+          <h3>{{ decision.title }}</h3>
+          <p>{{ decision.why }}</p>
+          <span class="label">Trade-off</span>
+          <p>{{ decision.tradeOff }}</p>
+        </article>
+      }
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>How it is built</h2>
+    <p>{{ project.architecture.intro }}</p>
+    <div class="chips-wrapper">
+      @for (tech of project.architecture.techStack; track tech) {
+        <app-chip [label]="tech" />
+      }
+    </div>
+    <div class="layers">
+      @for (layer of project.architecture.layers; track layer.name) {
+        <div class="layer">
+          <strong>{{ layer.name }}</strong>
+          <span>{{ layer.text }}</span>
+        </div>
+      }
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>Where it is today</h2>
     <div class="table-wrap">
       <table>
         <thead>
@@ -64,15 +138,6 @@
           }
         </tbody>
       </table>
-    </div>
-    <h3 class="subheading">Principles</h3>
-    <div class="grid grid--3">
-      @for (principle of project.principles; track principle.title) {
-        <article class="card">
-          <h4>{{ principle.title }}</h4>
-          <p>{{ principle.text }}</p>
-        </article>
-      }
     </div>
   </section>
 </div>

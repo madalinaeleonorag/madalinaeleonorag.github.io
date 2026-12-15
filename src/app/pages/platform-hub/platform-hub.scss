@@ -1,6 +1,19 @@
+@use '../../../styles/breakpoints' as *;
 @use '../../../styles/case-study';
 
-// Text only: the hero has no image column.
+// A desktop app: wide screenshots instead of phone frames.
+.shot img {
+  height: auto;
+  aspect-ratio: 16 / 10;
+  border-radius: var(--radius-md);
+}
+
 .hero {
-  grid-template-columns: minmax(0, 46rem);
+  @media (min-width: $breakpoint-md) {
+    grid-template-columns: 1fr 1.3fr;
+  }
+
+  &__visual .shot {
+    max-width: none;
+  }
 }

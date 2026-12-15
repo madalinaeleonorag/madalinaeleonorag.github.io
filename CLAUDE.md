@@ -55,7 +55,7 @@ On Windows, run `npm test` from a path with an uppercase drive letter (`C:\...`)
 
 ## Platform Hub case study
 
-`/projects/platform-hub` is a short page without tabs, told as a general idea that is not tied to a company; content in `src/app/database/platform-hub.ts`. Never add company, product, client, colleague or environment names, or real screenshots; `noEmployer` on its route also drops the structured data that names the employer. It is text only for now, by choice: do not add images until asked. The personal version is the separate repo `../status-hub`.
+`/projects/platform-hub` is a short page without tabs, told as a general idea that is not tied to a company; content in `src/app/database/platform-hub.ts`. Never add company, product, client, colleague or environment names, or screenshots of the internal tool; `noEmployer` on its route also drops the structured data that names the employer. Screenshots come from the demo mode of `../status-hub` (`npm run demo`), 1200 x 750, in `public/assets/platform-hub/`. Keep the table "Where it is today" honest and in step with `../status-hub/docs/roadmap.md`. The personal version is the separate repo `../status-hub`.
 
 ## Thesis case studies
 
