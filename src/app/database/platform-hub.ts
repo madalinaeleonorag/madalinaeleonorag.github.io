@@ -94,6 +94,16 @@ export const PLATFORM_HUB = {
       caption: 'The release calendar, with days off.',
     },
     {
+      image: 'platform-hub/edit-status.webp',
+      alt: 'Form for editing a project: name, state, a short status and one blocker per line',
+      caption: 'Editing a project. The questions are in plain words, so it does not take a developer.',
+    },
+    {
+      image: 'platform-hub/edit-environments.webp',
+      alt: 'Form with the environments of a project and the address of the app, the API, its docs and its health check in each',
+      caption: 'Environments are added, renamed and removed in the same form.',
+    },
+    {
       image: 'platform-hub/search.webp',
       alt: 'Search window over the page, with releases and guides in the results',
       caption: 'Search covers projects, tickets, releases and guides, from the keyboard.',
@@ -115,7 +125,7 @@ export const PLATFORM_HUB = {
     },
     {
       title: 'Local and private',
-      text: 'It runs on my computer only. Projects, releases and guides are plain files, so every change can be reviewed.',
+      text: 'It runs on my computer only. Projects, releases and guides are saved as plain files, so every change can be reviewed.',
     },
   ],
   decisions: [
@@ -135,6 +145,16 @@ export const PLATFORM_HUB = {
       tradeOff: 'Someone still has to write one sentence per project.',
     },
     {
+      title: 'Two people cannot overwrite each other',
+      why: 'A manager and a developer may edit the same project at once. The second one to save is told that it has changed.',
+      tradeOff: 'The second person has to look at the new version and repeat the change.',
+    },
+    {
+      title: 'Forms instead of files',
+      why: 'Projects were first added by editing a file. The people who know the status best are often not developers.',
+      tradeOff: 'Every field needs its own check and an explanation that anyone can understand.',
+    },
+    {
       title: 'A demo mode that uses the same app',
       why: 'I can show and test the hub without real projects, accounts or a network connection.',
       tradeOff: 'The demo data has to be kept in step with the app.',
@@ -147,6 +167,7 @@ export const PLATFORM_HUB = {
     layers: [
       { name: 'Content', text: 'Projects, releases, guides and notes as JSON and Markdown files. Mistakes are listed together, each with its place, when the server starts.' },
       { name: 'Sources', text: 'HTTP checks, GitHub and Jira. The demo implements the same interface with invented data.' },
+      { name: 'Editor', text: 'Checks what is typed in the forms, explains mistakes next to the field, and saves.' },
       { name: 'Hub', text: 'Keeps the current state of every project and can recheck a single environment.' },
       { name: 'Local API', text: 'Sends live updates. It answers only pages opened on the same computer, because the app has no login.' },
       { name: 'Web app', text: 'Shows the latest state. It connects only while its tab is visible, because a browser allows six connections to one address and more open tabs would freeze it.' },
@@ -157,6 +178,8 @@ export const PLATFORM_HUB = {
     { part: 'Home, Estate, project pages and Environments', state: 'Built' },
     { part: 'Releases, calendar and Guides', state: 'Built' },
     { part: 'Search, two themes, phone layout', state: 'Built' },
+    { part: 'Forms for projects and environments', state: 'Built, tried with demo projects' },
+    { part: 'Forms for releases, guides and notes', state: 'Planned' },
     { part: 'Link checks', state: 'Built, tried on my own projects' },
     { part: 'GitHub', state: 'Built, query checked on my own repositories' },
     { part: 'Jira', state: 'Built, not yet tried with a real account' },
