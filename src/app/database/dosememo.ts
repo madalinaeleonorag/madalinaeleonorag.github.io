@@ -330,7 +330,7 @@ export const DOSEMEMO = {
     },
     {
       title: 'Android’s rules for reminders',
-      text: 'Exact alarms, notification permission on Android 13+, battery saving that delays alarms on some brands, and reminders lost after a restart. Each became a design input: a Reminder check page, re-planning on launch and restart, and buttons that work from the notification.',
+      text: 'Exact alarms, notification permission on Android 13+, battery saving that delays alarms on some brands, and reminders lost after a restart, including a dose that comes due before the phone is first unlocked. Each became a design input: a Reminder check page, re-planning on launch and restart, and buttons that work from the notification.',
     },
     {
       title: 'Official sources and store rules',
@@ -596,7 +596,7 @@ type Recurrence =
   currentState: [
     {
       label: 'Built',
-      text: 'A pure TypeScript rule engine tested against the reference regimen; Signals state; taken, skipped and missed doses; PRN safety checks and keep-apart rules between medications; native reminders with Taken, Snooze and Skip actions; encrypted SQLite storage; PIN and biometric lock; pause, retroactive logging, supply estimate, adherence history, trip planner with per-trip situations, appointments with reminders; time zones; six languages; light and dark themes with fixed status colors, contrast-tested, and text that scales with the phone; a reminder check, automatic daily backups and medicine name suggestions from the EMA list; an emergency card image drawn on the phone; history corrections, a restore preview and moving a monthly course for one month; several boxes per medication with their own expiry dates, grouped notifications for doses at the same time, a page to correct period dates, and an editor with optional parts folded. 297 unit tests and 76 end-to-end browser checks, including clock changes, short months, protected and damaged backups, time zones and a name for every control for screen readers.',
+      text: 'A pure TypeScript rule engine tested against the reference regimen; Signals state; taken, skipped and missed doses; PRN safety checks and keep-apart rules between medications; native reminders with Taken, Snooze and Skip actions; encrypted SQLite storage; PIN and biometric lock; pause, retroactive logging, supply estimate, adherence history, trip planner with per-trip situations, appointments with reminders; time zones; six languages; light and dark themes with fixed status colors, contrast-tested, and text that scales with the phone; a reminder check, automatic daily backups and medicine name suggestions from the EMA list; an emergency card image drawn on the phone; history corrections, a restore preview and moving a monthly course for one month; several boxes per medication with their own expiry dates, grouped notifications for doses at the same time, a page to correct period dates, and an editor with optional parts folded. 300 unit tests and 76 end-to-end browser checks, including clock changes, short months, protected and damaged backups, time zones and a name for every control for screen readers.',
     },
     { label: 'Not yet', text: 'A medication keeps its earlier plans with their dates rather than separate Regimen tables, a full TalkBack check on a phone is still to do, and there are no home-screen widgets. Next: publishing on Google Play.' },
   ],
@@ -611,6 +611,7 @@ type Recurrence =
   betaGoals: [
     'Used every day on my own phone since the first build, with my real medication plan and history.',
     'Reminders checked on a Pixel and on an Android emulator: notification buttons with the app closed, exact alarms, battery saving and restarts.',
+    'The signed release version tested with the phone locked and restarted. It showed that a dose due before the first unlock was never announced; now it rings right after unlocking, and doses already answered stay silent.',
     'Every change that came from that use is written down in a changelog, with the reason for it.',
     'After launch: the in-app feedback (after 3 and 10 days, every few months, and any time from Settings), sent by the user’s own email app.',
   ],
