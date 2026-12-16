@@ -51,8 +51,8 @@ export const KNOWNSTATE = {
     'Environments, code and tickets are checked on a timer, and an environment can be checked again on click. Status notes, releases and guides are written by people, and each status note shows its date, so an old one is easy to spot.',
   audience: [
     {
-      title: 'Me',
-      text: 'I develop on most of these projects. I never write summaries on request any more, only the short notes for the hub, and I used it to put the Jira boards in order: closing tickets or passing them on.',
+      title: 'Whoever looks after the projects',
+      text: 'They keep one short note per project up to date, instead of writing a summary every time someone asks.',
     },
     {
       title: 'Leads and managers',
