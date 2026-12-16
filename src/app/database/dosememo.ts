@@ -126,7 +126,7 @@ export const DOSEMEMO = {
           { image: 'dosememo/periods.webp', alt: "Period dates page: four logged starts with their cycle lengths, each with Edit and Remove, and an average cycle of 29 days", caption: "Correct a logged date" },
         ],
         features: [
-          { title: "Courses that follow your cycle", text: "Mark day 1 of your period and the course starts from it. The next start is an estimate, and logged dates can be corrected on their own page." },
+          { title: "Courses that follow your cycle", text: "On day 1 of your period, tap “Start course this day”. Nothing starts on its own: the next period is only an estimate, and logged dates can be corrected on their own page." },
           { title: "Courses you start yourself", text: "Antibiotics or a flare-up: tap “Start course today” and it runs for its days." },
           { title: "The month in colour", text: "Green when every dose was taken, orange when some were, red when none were, explained in words too." },
         ],
@@ -579,7 +579,7 @@ type Recurrence =
   notifications: [
     'Scheduled through the OS alarm mechanism, so reminders fire when the app is closed.',
     'Android 13+ needs runtime notification permission; Android 12+ restricts exact alarms.',
-    'Some manufacturers suppress alarms to save battery, so onboarding includes an exemption guide.',
+    'Some manufacturers suppress alarms to save battery, so a Reminder check page finds those settings and links to each fix.',
     'Reminders do not survive a reboot or time zone change on their own, so the app re-plans on boot, launch and time zone change.',
     'Actions are idempotent: tapping Taken twice records one dose and decrements stock once.',
     'Users can hide medication names on the lock screen.',
@@ -596,7 +596,7 @@ type Recurrence =
   currentState: [
     {
       label: 'Built',
-      text: 'A pure TypeScript rule engine tested against the reference regimen; Signals state; taken, skipped and missed doses; PRN safety checks and keep-apart rules between medications; native reminders with Taken, Snooze and Skip actions; encrypted SQLite storage; PIN and biometric lock; pause, retroactive logging, supply estimate, adherence history, trip planner with per-trip situations, appointments with reminders; time zones; six languages; light and dark themes with fixed status colors, contrast-tested, and text that scales with the phone; a reminder check, automatic daily backups and medicine name suggestions from the EMA list; an emergency card image drawn on the phone; history corrections, a restore preview and moving a monthly course for one month; several boxes per medication with their own expiry dates, grouped notifications for doses at the same time, a page to correct period dates, and an editor with optional parts folded. 296 unit tests and 58 end-to-end browser checks, including clock changes, short months, damaged backups and a name for every control for screen readers.',
+      text: 'A pure TypeScript rule engine tested against the reference regimen; Signals state; taken, skipped and missed doses; PRN safety checks and keep-apart rules between medications; native reminders with Taken, Snooze and Skip actions; encrypted SQLite storage; PIN and biometric lock; pause, retroactive logging, supply estimate, adherence history, trip planner with per-trip situations, appointments with reminders; time zones; six languages; light and dark themes with fixed status colors, contrast-tested, and text that scales with the phone; a reminder check, automatic daily backups and medicine name suggestions from the EMA list; an emergency card image drawn on the phone; history corrections, a restore preview and moving a monthly course for one month; several boxes per medication with their own expiry dates, grouped notifications for doses at the same time, a page to correct period dates, and an editor with optional parts folded. 297 unit tests and 76 end-to-end browser checks, including clock changes, short months, protected and damaged backups, time zones and a name for every control for screen readers.',
     },
     { label: 'Not yet', text: 'A medication keeps its earlier plans with their dates rather than separate Regimen tables, a full TalkBack check on a phone is still to do, and there are no home-screen widgets. Next: publishing on Google Play.' },
   ],
@@ -610,7 +610,7 @@ type Recurrence =
 
   betaGoals: [
     'Used every day on my own phone since the first build, with my real medication plan and history.',
-    'Reminders checked on a Pixel: notification buttons, exact alarms, battery saving and restarts.',
+    'Reminders checked on a Pixel and on an Android emulator: notification buttons with the app closed, exact alarms, battery saving and restarts.',
     'Every change that came from that use is written down in a changelog, with the reason for it.',
     'After launch: the in-app feedback (after 3 and 10 days, every few months, and any time from Settings), sent by the user’s own email app.',
   ],
