@@ -88,18 +88,19 @@ export const routes: Routes = [
     },
   },
   {
-    path: 'projects/platform-hub',
-    loadComponent: () => import('./pages/platform-hub/platform-hub').then((m) => m.PlatformHub),
-    title: 'Platform Hub: one place to follow 18 projects',
+    path: 'projects/knownstate',
+    loadComponent: () => import('./pages/knownstate/knownstate').then((m) => m.Knownstate),
+    title: 'Knownstate: one place to follow 18 projects',
     data: {
-      breadcrumb: 'Platform Hub',
+      breadcrumb: 'Knownstate',
       noEmployer: true,
       breadcrumbParent: { label: 'Projects', link: '/projects' },
       description:
-        'Platform Hub is a status hub for following many projects at once: releases, tickets, pull requests, environments and blockers in one place.',
+        'Knownstate is a status hub for following many projects at once: releases, tickets, pull requests, environments and blockers in one place.',
     },
   },
-  // Addresses from before the rename (14 December 2026) keep working.
+  // Addresses from before the renames (14 and 16 December 2026) keep working.
+  { path: 'projects/platform-hub', redirectTo: '/projects/knownstate', pathMatch: 'full' },
   { path: 'projects/dosesync', redirectTo: '/projects/dosememo', pathMatch: 'full' },
   { path: 'projects/dosesync/privacy', redirectTo: '/projects/dosememo/privacy', pathMatch: 'full' },
   { path: 'projects/dosesync/terms', redirectTo: '/projects/dosememo/terms', pathMatch: 'full' },

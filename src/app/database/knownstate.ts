@@ -2,9 +2,9 @@
 // product, client, colleague or environment names, or screenshots of the
 // internal tool. Screenshots come from the demo mode of ../status-hub.
 
-export const PLATFORM_HUB = {
+export const KNOWNSTATE = {
   eyebrow: 'Product idea · Status hub',
-  title: 'Platform Hub',
+  title: 'Knownstate',
   slogan: '18 projects, one place to see where each of them stands.',
   tagline:
     'A status hub for anyone who manages many projects with overlapping releases. I use the idea for my personal projects, and it has also been turned into an internal company tool.',
@@ -16,39 +16,39 @@ export const PLATFORM_HUB = {
   pages: [
     {
       title: 'Home',
-      text: 'The current release stage and upcoming public holidays, then a card per project with its tickets, pull requests, environments and a short note on what changed. Shared libraries and projects owned by other teams have their own lists.',
+      text: 'Starts with what needs attention: which projects are blocked or have an environment down, and why. Then the current release with the days left in its phase, the next days off, and a card per project.',
     },
     {
-      title: 'Estate',
-      text: 'Every project in one table: tickets to do, in progress and in testing, the state of each environment, and where the project stands. Opening a row shows its blockers and links to Jira and the project page. Testing has its own column because, with few testers, that is where tickets piled up.',
+      title: 'Projects',
+      text: 'Every project in one table: tickets to do, in progress and in testing, the state of each environment, and where the project stands. Opening a row shows its blockers. Testing has its own column, because that is where tickets pile up when there are few testers.',
     },
     {
       title: 'Project details',
-      text: 'Everything about one project: status, pull requests, links for each environment, tickets, release notes, quality scorecard, backend details, release steps and my team notes. User guides written by a non-technical colleague sit next to technical guides taken from each repository.',
+      text: 'Everything about one project: status and blockers, pull requests and builds, the links of each environment, tickets, release notes, and notes for the team.',
     },
     {
       title: 'Environments',
-      text: 'For DevOps and backend colleagues who only need to know what is up in each environment, with direct links to the source.',
+      text: 'What is up, slow or down in each environment, with direct links and a button to check again. One filter leaves only the problems.',
     },
     {
       title: 'Releases',
-      text: 'The active release, the next two and the past ones. Each release opens its notes per application: what is new, which bugs were fixed, the Jira ticket for each change and a link to every ticket in that version. A calendar shows the release periods and the days off in each country involved, and a table gives the exact dates.',
+      text: 'Past, current and next releases, with notes per project. A calendar shows the phases and the days off in each country, and a table gives the exact dates.',
     },
     {
       title: 'Guides',
-      text: 'How we work, in one place: useful links, the UI rules I wrote (colour palettes, spacing, flows for specific situations), application architecture, the front-end PR review rules I proposed and the lead approved without changes, how we build, test and release, and which environment calls which. A list of front-end follow-ups by person helps people who forget they have tasks assigned.',
+      text: 'How the team works, written once and easy to find, next to the projects it is about.',
     },
     {
-      title: 'User guides',
-      text: 'The non-technical documentation, with search and a card per project that shows what is new or recently updated.',
+      title: 'Forms',
+      text: 'Projects and environments are added and changed in forms with plain questions, so a manager can do it without a developer.',
     },
     {
       title: 'Search and look',
-      text: 'One search covers the whole hub. The design is futuristic, in a hacker style, with a dark and a light mode.',
+      text: 'One search covers projects, tickets, releases and guides. The design borrows from terminals and code editors, with a dark and a light theme.',
     },
   ],
   freshness:
-    'Some of the information is refreshed by scheduled GitHub Actions and some is checked live, on click, so the hub is generally up to date. The short status notes are the exception: the hub has no built-in AI, so I prepare them with AI and add them myself. The Obsidian vault is gone: knowledge now lives either in the hub or in the repository of each project, where the rule is to update it with every change.',
+    'Environments, code and tickets are checked on a timer, and an environment can be checked again on click. Status notes, releases and guides are written by people, and each status note shows its date, so an old one is easy to spot.',
   audience: [
     {
       title: 'Me',
@@ -68,48 +68,48 @@ export const PLATFORM_HUB = {
     'The screenshots come from its demo mode, with invented projects and simulated checks.',
   ],
   hero: {
-    image: 'platform-hub/home.webp',
-    alt: 'Home page: the current release with its phases, the next days off, what needs attention, and a card per project',
+    image: 'knownstate/home.webp',
+    alt: 'Home page: how many projects are blocked and environments are down, which projects to look at first and why, the current release, and a card per project',
     caption: 'Home in the personal version, with invented projects',
   },
   screens: [
     {
-      image: 'platform-hub/estate.webp',
+      image: 'knownstate/projects.webp',
       alt: 'Table with a row per project: tickets, environments and status, with one row opened to show two blockers',
-      caption: 'Estate: every project in one table. The open row shows what blocks it.',
+      caption: 'Projects: every project in one table. The open row shows what blocks it.',
     },
     {
-      image: 'platform-hub/environments.webp',
+      image: 'knownstate/environments.webp',
       alt: 'Environments filtered to show only problems: a test environment with a slow API, with the recent checks of each link',
       caption: 'Environments, filtered to problems only. Each link shows its recent checks.',
     },
     {
-      image: 'platform-hub/tickets.webp',
+      image: 'knownstate/tickets.webp',
       alt: 'Tickets of a project in three columns: to do, in progress and testing; tickets without a person are marked',
       caption: 'Tickets of one project. The ones nobody is testing stand out.',
     },
     {
-      image: 'platform-hub/releases.webp',
+      image: 'knownstate/releases.webp',
       alt: 'Month calendar with release phases as bars and days off marked',
       caption: 'The release calendar, with days off.',
     },
     {
-      image: 'platform-hub/edit-status.webp',
+      image: 'knownstate/edit-status.webp',
       alt: 'Form for editing a project: name, state, a short status and one blocker per line',
       caption: 'Editing a project. The questions are in plain words, so it does not take a developer.',
     },
     {
-      image: 'platform-hub/edit-environments.webp',
+      image: 'knownstate/edit-environments.webp',
       alt: 'Form with the environments of a project and the address of the app, the API, its docs and its health check in each',
       caption: 'Environments are added, renamed and removed in the same form.',
     },
     {
-      image: 'platform-hub/search.webp',
+      image: 'knownstate/search.webp',
       alt: 'Search window over the page, with releases and guides in the results',
       caption: 'Search covers projects, tickets, releases and guides, from the keyboard.',
     },
     {
-      image: 'platform-hub/home-light.webp',
+      image: 'knownstate/home-light.webp',
       alt: 'The home page in the light theme',
       caption: 'The light theme.',
     },
@@ -129,6 +129,11 @@ export const PLATFORM_HUB = {
     },
   ],
   decisions: [
+    {
+      title: 'Home starts with problems, not with a list',
+      why: 'People open a status page to find out what is wrong. The first thing they see is which project needs them, and the reason.',
+      tradeOff: 'On a quiet day the top of the page has little to say.',
+    },
     {
       title: 'Unknown is never zero',
       why: 'If Jira does not answer, "0 tickets" would look like good news. The hub says that Jira is not connected, or shows the error.',
@@ -175,7 +180,7 @@ export const PLATFORM_HUB = {
   },
   // Move each state along as it happens; the source is docs/roadmap.md in the status-hub repo.
   roadmap: [
-    { part: 'Home, Estate, project pages and Environments', state: 'Built' },
+    { part: 'Home, Projects, project pages and Environments', state: 'Built' },
     { part: 'Releases, calendar and Guides', state: 'Built' },
     { part: 'Search, two themes, phone layout', state: 'Built' },
     { part: 'Forms for projects and environments', state: 'Built, tried with demo projects' },
@@ -184,6 +189,5 @@ export const PLATFORM_HUB = {
     { part: 'GitHub', state: 'Built, query checked on my own repositories' },
     { part: 'Jira', state: 'Built, not yet tried with a real account' },
     { part: 'Use by more people: hosting and sign-in', state: 'Not started' },
-    { part: 'Quality scorecard and imported user guides', state: 'Only in the internal tool' },
   ],
 };

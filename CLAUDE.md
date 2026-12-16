@@ -16,7 +16,7 @@ On Windows, run `npm test` from a path with an uppercase drive letter (`C:\...`)
 
 ## Structure
 
-- `src/app/pages/`: `home` (single long page; its sections below the fold are components in `home/sections/`, loaded with `@defer (on viewport; hydrate on viewport)` so their code and data stay out of the first bundle), `work-experience` (overview of the roles; each role has its own page, `work-experience/job`, at `/work-experience/<company slug>` with previous and next links. `work-experience/jobs.ts` prepares the data; route resolvers set the page title, description and breadcrumb, and `app.routes.server.ts` prerenders one page per role), `reviews`, `projects` (all projects at `/projects`, in sections by `group`; the home page shows the first three in `database/projects.ts`), `dosememo` (case study), `platform-hub` (short case study), `project-case-study` (thesis projects), `not-found`.
+- `src/app/pages/`: `home` (single long page; its sections below the fold are components in `home/sections/`, loaded with `@defer (on viewport; hydrate on viewport)` so their code and data stay out of the first bundle), `work-experience` (overview of the roles; each role has its own page, `work-experience/job`, at `/work-experience/<company slug>` with previous and next links. `work-experience/jobs.ts` prepares the data; route resolvers set the page title, description and breadcrumb, and `app.routes.server.ts` prerenders one page per role), `reviews`, `projects` (all projects at `/projects`, in sections by `group`; the home page shows the first three in `database/projects.ts`), `dosememo` (case study), `knownstate` (short case study), `project-case-study` (thesis projects), `not-found`.
 - `src/app/database/`: all content as typed TypeScript data. Change text here, not in templates.
 - `src/app/interfaces/`: types for that content.
 - `src/app/components/`: `chip`, `review-card`, `project-list` (project cards, on home and `/projects`), `svg-icon` (inline UI icons; company logos are files in `public/assets/logos/`, mapped by name in `svg-icon.ts`), `tab-bar` (accessible tabs for the case studies), `image-viewer`.
@@ -53,9 +53,9 @@ On Windows, run `npm test` from a path with an uppercase drive letter (`C:\...`)
 - Screenshots use invented medications (never the author's own), in English, light Sage unless the shot shows a theme.
 - The DoseMemo repo is private, so the page does not link to it.
 
-## Platform Hub case study
+## Knownstate case study
 
-`/projects/platform-hub` is a short page without tabs, told as a general idea that is not tied to a company; content in `src/app/database/platform-hub.ts`. Never add company, product, client, colleague or environment names, or screenshots of the internal tool; `noEmployer` on its route also drops the structured data that names the employer. Screenshots come from the demo mode of `../status-hub` (`npm run demo`), 1200 x 750, in `public/assets/platform-hub/`. Keep the table "Where it is today" honest and in step with `../status-hub/docs/roadmap.md`. The personal version is the separate repo `../status-hub`.
+(Called Platform Hub until 16 December 2026; `/projects/platform-hub` redirects.) `/projects/knownstate` is a short page without tabs, told as a general idea that is not tied to a company; content in `src/app/database/knownstate.ts`. Never add company, product, client, colleague or environment names, or screenshots of the internal tool; `noEmployer` on its route also drops the structured data that names the employer. Screenshots come from the demo mode of `../status-hub` (`npm run demo`), 1200 x 750, in `public/assets/knownstate/`. Keep the table "Where it is today" honest and in step with `../status-hub/docs/roadmap.md`. The personal version is the separate repo `../status-hub`.
 
 ## Thesis case studies
 

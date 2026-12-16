@@ -21,15 +21,15 @@ export const PROJECTS: Project[] = [
     caseStudyUrl: '/projects/dosememo',
   },
   {
-    id: 'platform-hub',
-    title: 'Platform Hub',
+    id: 'knownstate',
+    title: 'Knownstate',
     type: 'Product Idea · Status Hub',
     group: 'product',
     description:
       'One place to see where 18 parallel projects stand: releases, tickets, pull requests, environments and blockers. It replaced an Obsidian vault and the summaries I wrote whenever someone asked about a project, and lets leads and managers follow the same work.',
     techStack: ['Product Thinking', 'Angular 21', 'Signals', 'Node.js', 'GitHub and Jira APIs'],
-    imageUrl: 'platform-hub/home.webp',
-    caseStudyUrl: '/projects/platform-hub',
+    imageUrl: 'knownstate/home.webp',
+    caseStudyUrl: '/projects/knownstate',
   },
   {
     id: 'university-rating',

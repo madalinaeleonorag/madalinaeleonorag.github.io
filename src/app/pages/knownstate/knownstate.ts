@@ -2,17 +2,17 @@ import { NgTemplateOutlet } from '@angular/common';
 import { ChangeDetectionStrategy, Component } from '@angular/core';
 import { Chip } from '../../components/chip/chip';
 import { Zoomable } from '../../components/image-viewer/zoomable';
-import { PLATFORM_HUB } from '../../database/platform-hub';
+import { KNOWNSTATE } from '../../database/knownstate';
 import { AssetPathPipe } from '../../pipes/asset-path-pipe';
 
 /** Single-page case study, without tabs. */
 @Component({
-  selector: 'app-platform-hub',
+  selector: 'app-knownstate',
   changeDetection: ChangeDetectionStrategy.OnPush,
   imports: [NgTemplateOutlet, Chip, Zoomable, AssetPathPipe],
-  templateUrl: './platform-hub.html',
-  styleUrl: './platform-hub.scss',
+  templateUrl: './knownstate.html',
+  styleUrl: './knownstate.scss',
 })
-export class PlatformHub {
-  readonly project = PLATFORM_HUB;
+export class Knownstate {
+  readonly project = KNOWNSTATE;
 }

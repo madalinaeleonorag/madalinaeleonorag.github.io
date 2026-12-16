@@ -3,7 +3,7 @@
     <img
       [src]="item.image | assetPath"
       [alt]="item.alt"
-      appZoomable="platform-hub"
+      appZoomable="knownstate"
       [zoomCaption]="item.caption"
       width="1200"
       height="750"
@@ -22,7 +22,7 @@
     <p class="hero__slogan">{{ project.slogan }}</p>
     <p class="hero__tagline">{{ project.tagline }}</p>
   </div>
-  <div class="hero__visual" style="view-transition-name: project-platform-hub">
+  <div class="hero__visual" style="view-transition-name: project-knownstate">
     <ng-container *ngTemplateOutlet="shot; context: { $implicit: project.hero, priority: true }" />
   </div>
 </header>
@@ -36,8 +36,7 @@
   </section>
 
   <section class="block">
-    <h2>The full idea</h2>
-    <p>These are the pages of the internal tool.</p>
+    <h2>What it does</h2>
     <div class="grid grid--2">
       @for (page of project.pages; track page.title) {
         <article class="card">
