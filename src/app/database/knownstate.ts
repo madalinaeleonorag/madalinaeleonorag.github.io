@@ -28,7 +28,7 @@ export const KNOWNSTATE = {
     },
     {
       title: 'Project details',
-      text: 'Everything about one project: status and blockers, pull requests and builds, the links of each environment, tickets, release notes, notes for the team, and a history of who changed what.',
+      text: 'Everything about one project: status and blockers, pull requests and builds, the links of each environment, tickets with filters and what is left for each version, release notes, notes for the team, and a history of who changed what.',
     },
     {
       title: 'Environments',
@@ -98,8 +98,8 @@ export const KNOWNSTATE = {
     },
     {
       image: 'knownstate/tickets.webp',
-      alt: 'Tickets of a project in three columns: to do, in progress and testing; tickets without a person are marked',
-      caption: 'Tickets of one project. The ones nobody is testing stand out.',
+      alt: 'What is left in each version of a project, then its tickets in columns: to do, in progress and testing; blocked tickets come first and are marked',
+      caption: 'Tickets of one project: what is left for each version, and what is blocked.',
     },
     {
       image: 'knownstate/releases.webp',
@@ -210,8 +210,9 @@ export const KNOWNSTATE = {
     { part: 'Search, two themes, phone layout', state: 'Built' },
     { part: 'Forms for projects, releases, days off, guides and notes', state: 'Built, tried with demo projects' },
     { part: 'Link checks', state: 'Built, tried on my own projects' },
-    { part: 'GitHub', state: 'Built, query checked on my own repositories' },
-    { part: 'Jira, and import of projects', state: 'Built, not yet tried with a real account' },
+    { part: 'GitHub', state: 'Built, tried on my own repositories' },
+    { part: 'Jira', state: 'Built, tried on my own Jira site with test tickets' },
+    { part: 'Import of projects', state: 'Built, tried with invented accounts' },
     { part: 'Sign-in, roles and history', state: 'Built, sign-in tried only with a test provider' },
     { part: 'Weekly summary to Slack or Teams', state: 'Built, not yet sent to a real channel' },
     { part: 'Container that a company can install', state: 'Written, not yet built or installed' },
