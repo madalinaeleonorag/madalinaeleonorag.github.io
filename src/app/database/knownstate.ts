@@ -16,19 +16,23 @@ export const KNOWNSTATE = {
   pages: [
     {
       title: 'Home',
-      text: 'Starts with what needs attention: which projects are blocked or have an environment down, and why. Then the current release with the days left in its phase, the next days off, and a card per project.',
+      text: 'Starts with the projects that need someone, the most serious first, with the reason and the person who has it. Next to them, the coming dates of every release. Healthy projects take one line each.',
+    },
+    {
+      title: 'This week',
+      text: 'What needs help, what changed and what comes next, ready to copy into a message or to be sent to a Slack or Teams channel. It is put together from recorded changes, so every line can be traced back.',
     },
     {
       title: 'Projects',
-      text: 'Every project in one table: tickets to do, in progress and in testing, the state of each environment, and where the project stands. Opening a row shows its blockers. Testing has its own column, because that is where tickets pile up when there are few testers.',
+      text: 'Every project in one table: owner, tickets to do, in progress and in testing, the state of each environment, and where the project stands. Opening a row shows its blockers. Testing has its own column, because that is where tickets pile up when there are few testers.',
     },
     {
       title: 'Project details',
-      text: 'Everything about one project: status and blockers, pull requests and builds, the links of each environment, tickets, release notes, and notes for the team.',
+      text: 'Everything about one project: status and blockers, pull requests and builds, the links of each environment, tickets, release notes, notes for the team, and a history of who changed what.',
     },
     {
       title: 'Environments',
-      text: 'What is up, slow or down in each environment, with direct links and a button to check again. One filter leaves only the problems.',
+      text: 'What is up, slow or down in each environment, which version is deployed there, direct links and a button to check again. One filter leaves only the problems.',
     },
     {
       title: 'Releases',
@@ -39,8 +43,12 @@ export const KNOWNSTATE = {
       text: 'How the team works, written once and easy to find, next to the projects it is about.',
     },
     {
-      title: 'Forms',
-      text: 'Projects and environments are added and changed in forms with plain questions, so a manager can do it without a developer.',
+      title: 'Forms and import',
+      text: 'Projects, releases, days off and guides are changed in forms with plain questions. Many projects can be added at once, from the Jira projects and repositories that the connected accounts can see.',
+    },
+    {
+      title: 'Settings',
+      text: 'Connects GitHub and Jira, and tests each account before saving it. Also the weekly summary, the addresses that may be checked, and the role of each person.',
     },
     {
       title: 'Search and look',
@@ -64,23 +72,28 @@ export const KNOWNSTATE = {
     },
   ],
   personal: [
-    'The personal version is a new app, built from scratch. It keeps the core of the idea: projects, environments, code, tickets, releases and guides. It runs on my computer only.',
+    'The personal version is a new app, built from scratch. It keeps the core of the idea: projects, environments, code, tickets, releases and guides. It runs on my computer, and I am preparing it so that a company can install its own copy. The first companies I have in mind are software agencies, which run many client projects at once.',
     'The screenshots come from its demo mode, with invented projects and simulated checks.',
   ],
   hero: {
     image: 'knownstate/home.webp',
-    alt: 'Home page: how many projects are blocked and environments are down, which projects to look at first and why, the current release, and a card per project',
+    alt: 'Home page: how many projects are blocked and environments are down, which projects to look at first, why and who has them, and the next dates of every release',
     caption: 'Home in the personal version, with invented projects',
   },
   screens: [
     {
+      image: 'knownstate/week.webp',
+      alt: 'This week: what needs help, known issues, what was solved, new problems, status changes, finished tickets and the next dates',
+      caption: 'This week: the report that managers ask for, built from what was recorded.',
+    },
+    {
       image: 'knownstate/projects.webp',
-      alt: 'Table with a row per project: tickets, environments and status, with one row opened to show two blockers',
+      alt: 'Table with a row per project: owner, tickets, environments and status, with one row opened to show its blockers',
       caption: 'Projects: every project in one table. The open row shows what blocks it.',
     },
     {
       image: 'knownstate/environments.webp',
-      alt: 'Environments filtered to show only problems: a test environment with a slow API, with the recent checks of each link',
+      alt: 'Environments filtered to show only problems: a test environment with a slow API, with the deployed version and the recent checks of each link',
       caption: 'Environments, filtered to problems only. Each link shows its recent checks.',
     },
     {
@@ -95,7 +108,7 @@ export const KNOWNSTATE = {
     },
     {
       image: 'knownstate/edit-status.webp',
-      alt: 'Form for editing a project: name, state, a short status and one blocker per line',
+      alt: 'Form for editing a project: name, state, owner, technical contact and a short status',
       caption: 'Editing a project. The questions are in plain words, so it does not take a developer.',
     },
     {
@@ -105,7 +118,7 @@ export const KNOWNSTATE = {
     },
     {
       image: 'knownstate/search.webp',
-      alt: 'Search window over the page, with releases and guides in the results',
+      alt: 'Search window over the page, with releases, guides and projects in the results',
       caption: 'Search covers projects, tickets, releases and guides, from the keyboard.',
     },
     {
@@ -124,14 +137,14 @@ export const KNOWNSTATE = {
       text: 'A missing token, a failed request or an environment that does not exist yet is shown as exactly that, never as zero or as healthy.',
     },
     {
-      title: 'Local and private',
-      text: 'It runs on my computer only. Projects, releases and guides are saved as plain files, so every change can be reviewed.',
+      title: 'Private',
+      text: 'It runs where the data already is: on one computer, or on a company\'s own server. Without sign-in it answers only its own computer. Access to Jira and GitHub is read-only, and the tokens are stored encrypted.',
     },
   ],
   decisions: [
     {
       title: 'Home starts with problems, not with a list',
-      why: 'People open a status page to find out what is wrong. The first thing they see is which project needs them, and the reason.',
+      why: 'People open a status page to find out what is wrong. The first thing they see is which project needs help, the reason and the person who has it. A problem that is expected can be set aside until a date.',
       tradeOff: 'On a quiet day the top of the page has little to say.',
     },
     {
@@ -155,9 +168,19 @@ export const KNOWNSTATE = {
       tradeOff: 'The second person has to look at the new version and repeat the change.',
     },
     {
-      title: 'Forms instead of files',
-      why: 'Projects were first added by editing a file. The people who know the status best are often not developers.',
-      tradeOff: 'Every field needs its own check and an explanation that anyone can understand.',
+      title: 'Forms and a small database instead of files',
+      why: 'Projects were first added by editing a file. The people who know the status best are often not developers, and several of them may edit at once.',
+      tradeOff: 'Every field needs its own check and an explanation that anyone can understand, and changes can no longer be reviewed in git. The app keeps its own history instead.',
+    },
+    {
+      title: 'One copy per company, not one shared service',
+      why: 'Companies will not hand project data and access tokens to a small maker. With their own copy, nothing leaves their network.',
+      tradeOff: 'Each company needs someone technical to install it and to update it.',
+    },
+    {
+      title: 'The weekly summary is built from facts, without AI',
+      why: 'A manager has to be able to trust every line and to see where it comes from.',
+      tradeOff: 'It says what happened, not why. That stays in the status note.',
     },
     {
       title: 'A demo mode that uses the same app',
@@ -168,26 +191,30 @@ export const KNOWNSTATE = {
   architecture: {
     intro:
       'A small server checks every source on its own timer and pushes each change to the page, so one slow or broken source does not hold back the others.',
-    techStack: ['Angular 21', 'Signals', 'TypeScript', 'Node.js', 'Server-Sent Events', 'GitHub GraphQL API', 'Jira REST API'],
+    techStack: ['Angular 21', 'Signals', 'TypeScript', 'Node.js', 'SQLite', 'OpenID Connect', 'Server-Sent Events', 'GitHub GraphQL API', 'Jira REST API'],
     layers: [
-      { name: 'Content', text: 'Projects, releases, guides and notes as JSON and Markdown files. Mistakes are listed together, each with its place, when the server starts.' },
+      { name: 'Store', text: 'One SQLite file with the projects, releases, guides, history, people and encrypted tokens. It is copied every day.' },
       { name: 'Sources', text: 'HTTP checks, GitHub and Jira. The demo implements the same interface with invented data.' },
-      { name: 'Editor', text: 'Checks what is typed in the forms, explains mistakes next to the field, and saves.' },
+      { name: 'Editor', text: 'Checks what is typed in the forms, explains mistakes next to the field, saves, and records who changed what.' },
       { name: 'Hub', text: 'Keeps the current state of every project and can recheck a single environment.' },
-      { name: 'Local API', text: 'Sends live updates. It answers only pages opened on the same computer, because the app has no login.' },
+      { name: 'Sign-in', text: 'Uses the company account through OpenID Connect, with three roles: viewer, editor and admin. The server checks the role on every request.' },
+      { name: 'Link checks', text: 'The server opens addresses that people type in, so it refuses internal ones unless an admin allows them, also after a redirect.' },
+      { name: 'API', text: 'Sends live updates. Until sign-in is set up, it answers only pages opened on the same computer.' },
       { name: 'Web app', text: 'Shows the latest state. It connects only while its tab is visible, because a browser allows six connections to one address and more open tabs would freeze it.' },
     ],
   },
   // Move each state along as it happens; the source is docs/roadmap.md in the status-hub repo.
   roadmap: [
-    { part: 'Home, Projects, project pages and Environments', state: 'Built' },
+    { part: 'Home, This week, Projects, project pages and Environments', state: 'Built' },
     { part: 'Releases, calendar and Guides', state: 'Built' },
     { part: 'Search, two themes, phone layout', state: 'Built' },
-    { part: 'Forms for projects and environments', state: 'Built, tried with demo projects' },
-    { part: 'Forms for releases, guides and notes', state: 'Planned' },
+    { part: 'Forms for projects, releases, days off, guides and notes', state: 'Built, tried with demo projects' },
     { part: 'Link checks', state: 'Built, tried on my own projects' },
     { part: 'GitHub', state: 'Built, query checked on my own repositories' },
-    { part: 'Jira', state: 'Built, not yet tried with a real account' },
-    { part: 'Use by more people: hosting and sign-in', state: 'Not started' },
+    { part: 'Jira, and import of projects', state: 'Built, not yet tried with a real account' },
+    { part: 'Sign-in, roles and history', state: 'Built, sign-in tried only with a test provider' },
+    { part: 'Weekly summary to Slack or Teams', state: 'Built, not yet sent to a real channel' },
+    { part: 'Container that a company can install', state: 'Written, not yet built or installed' },
+    { part: 'Several Jira and GitHub accounts, one per client', state: 'Planned' },
   ],
 };
