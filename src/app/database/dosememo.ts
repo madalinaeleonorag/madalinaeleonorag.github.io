@@ -122,7 +122,7 @@ export const DOSEMEMO = {
         title: "Courses and your cycle",
         text: "For treatments that do not follow the calendar.",
         shots: [
-          { image: 'dosememo/calendar.webp', alt: "Month calendar: a green, orange or red bar under each past day, predicted period days in pink and appointment markers, with a legend", caption: "The month in colour" },
+          { image: 'dosememo/calendar.webp', alt: "Month calendar: a full green, half orange or hollow red bar under each past day, predicted period days in pink and appointment markers, with a legend", caption: "The month in colour" },
           { image: 'dosememo/periods.webp', alt: "Period dates page: four logged starts with their cycle lengths, each with Edit and Remove, and an average cycle of 29 days", caption: "Correct a logged date" },
         ],
         features: [
@@ -437,7 +437,7 @@ export const DOSEMEMO = {
 
   screens: [
     { image: 'dosememo/today.webp', alt: "Today view: the next doses grouped by time of day", caption: "Today: one clear next step" },
-    { image: 'dosememo/calendar.webp', alt: "Month calendar with green, orange and red day marks, predicted period days and appointments", caption: "Calendar: the month at a glance" },
+    { image: 'dosememo/calendar.webp', alt: "Month calendar with full green, half orange and hollow red day marks, predicted period days and appointments", caption: "Calendar: the month at a glance" },
     { image: 'dosememo/editor.webp', alt: "Medication editor with name, strength, amount per dose and times", caption: "Medication editor" },
     { image: 'dosememo/drawer.webp', alt: "Medication drawer grouped into Refill soon and Stocked", caption: "Drawer: stock and “runs out around”" },
     { image: 'dosememo/history.webp', alt: "History with a Patterns card and a bar per medication", caption: "History and patterns" },
