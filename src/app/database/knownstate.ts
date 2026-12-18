@@ -47,8 +47,12 @@ export const KNOWNSTATE = {
       text: 'Projects, releases, days off and guides are changed in forms with plain questions. Many projects can be added at once, from the Jira projects and repositories that the connected accounts can see.',
     },
     {
+      title: 'Customize',
+      text: 'Each company makes the hub its own: logo and colour, what projects and releases are called, states, extra fields such as the end of a contract, the order of the pages, and what should ask for attention. Changes show at once and reach the others only after saving.',
+    },
+    {
       title: 'Settings',
-      text: 'Connects GitHub and Jira, and tests each account before saving it. Also the weekly summary, the addresses that may be checked, and the role of each person.',
+      text: 'Connects GitHub and Jira, tests each account before saving it, and says what each Jira status counts as. Also the weekly summary, the addresses that may be checked, and the role of each person.',
     },
     {
       title: 'Search and look',
@@ -117,6 +121,16 @@ export const KNOWNSTATE = {
       caption: 'Environments are added, renamed and removed in the same form.',
     },
     {
+      image: 'knownstate/customize.webp',
+      alt: 'Customize page: three examples to start from, then name and logo, and a colour chosen from six or typed in',
+      caption: 'Customize: start from an example, then change what does not fit.',
+    },
+    {
+      image: 'knownstate/customized.webp',
+      alt: 'The same home page in violet, where projects are called services',
+      caption: 'The same app, set up for an IT department: another colour, and services instead of projects.',
+    },
+    {
       image: 'knownstate/search.webp',
       alt: 'Search window over the page, with releases, guides and projects in the results',
       caption: 'Search covers projects, tickets, releases and guides, from the keyboard.',
@@ -173,6 +187,11 @@ export const KNOWNSTATE = {
       tradeOff: 'Every field needs its own check and an explanation that anyone can understand, and changes can no longer be reviewed in git. The app keeps its own history instead.',
     },
     {
+      title: 'Names are free, meanings are fixed',
+      why: 'Every company has its own words for states and tickets. They can rename, recolour and add, but each state still means live, in progress, blocked or on hold, so the numbers and warnings stay right.',
+      tradeOff: 'Nobody can add a fifth meaning, or hide something that is down.',
+    },
+    {
       title: 'One copy per company, not one shared service',
       why: 'Companies will not hand project data and access tokens to a small maker. With their own copy, nothing leaves their network.',
       tradeOff: 'Each company needs someone technical to install it and to update it.',
@@ -215,6 +234,7 @@ export const KNOWNSTATE = {
     { part: 'Import of projects', state: 'Built, tried with invented accounts' },
     { part: 'Sign-in, roles and history', state: 'Built, sign-in tried only with a test provider' },
     { part: 'Weekly summary to Slack or Teams', state: 'Built, not yet sent to a real channel' },
+    { part: 'Customize: look, names, states, own fields and layout', state: 'Built, tried with demo projects' },
     { part: 'Container that a company can install', state: 'Written, not yet built or installed' },
     { part: 'Several Jira and GitHub accounts, one per client', state: 'Planned' },
   ],
