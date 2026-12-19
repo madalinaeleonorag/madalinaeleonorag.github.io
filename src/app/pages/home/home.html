@@ -1,4 +1,4 @@
-<nav class="section-nav" aria-label="Page sections">
+<nav class="section-nav" [attr.aria-label]="t.navLabel">
   <ul>
     @for (section of sections; track section.id) {
       <li>
@@ -24,20 +24,17 @@
     <span></span>
   </div>
 
-  <p class="hero__eyebrow">Learning Product &amp; UX With a Strong Technical Lens</p>
-  <h1 class="hdr-text">Hi, I'm <span class="hero__name">Madalina-Eleonora</span></h1>
-  <p class="hero__role">UX &amp; Product Transition</p>
+  <p class="hero__eyebrow">{{ t.eyebrow }}</p>
+  <h1 class="hdr-text">{{ t.greeting }} <span class="hero__name">{{ t.name }}</span></h1>
+  <p class="hero__role">{{ t.role }}</p>
   <p class="hero__intro">
-    I’m currently in a transition phase, expanding my product and UX skills while continuing to
-    build on my engineering background. My focus is on product strategy, design thinking, and
-    creating digital experiences that balance user needs, business value, and scalable delivery.
+    {{ t.intro }}
   </p>
 
-  <ul class="chips-wrapper" aria-label="Focus areas">
-    <li><app-chip label="UX Strategy" /></li>
-    <li><app-chip label="Product Thinking" /></li>
-    <li><app-chip label="Design Systems" /></li>
-    <li><app-chip label="Learning & Growth" /></li>
+  <ul class="chips-wrapper" [attr.aria-label]="t.focusLabel">
+    @for (area of t.focus; track area) {
+      <li><app-chip [label]="area" /></li>
+    }
   </ul>
 
   <ul class="hero__contact">
@@ -58,20 +55,20 @@
   </ul>
 
   <div class="hero__actions">
-    <a class="btn btn-primary" routerLink="/projects">See my case studies</a>
+    <a class="btn btn-primary" routerLink="/projects">{{ t.caseStudies }}</a>
     <a
       class="btn btn-secondary"
       href="/Madalina-Eleonora-Gheorghe-CV.pdf"
       download
       (click)="trackDownload('CV')"
     >
-      Download CV
+      {{ t.downloadCv }}
     </a>
   </div>
   <p class="hero__more-downloads">
-    Also available:
+    {{ t.alsoAvailable }}
     <a href="/Madalina-Eleonora-Gheorghe-CV-Full.pdf" download (click)="trackDownload('CV-Full')">
-      full CV
+      {{ t.fullCv }}
     </a>
     ·
     <a
@@ -79,18 +76,18 @@
       download
       (click)="trackDownload('Recommendations')"
     >
-      recommendations
+      {{ t.recommendations }}
     </a>
-    (PDF)
+    {{ t.fileNote }}
   </p>
 
   <a class="hero__scroll" href="#expertise" (click)="scrollTo('expertise', $event)">
-    <span class="visually-hidden">Scroll to Areas of Expertise</span>
+    <span class="visually-hidden">{{ t.scroll }}</span>
   </a>
 </section>
 
 <section id="expertise" class="page-section expertise-section" aria-labelledby="expertise-title">
-  <h2 id="expertise-title">Areas of Expertise</h2>
+  <h2 id="expertise-title">{{ t.expertiseTitle }}</h2>
   <div class="cards-grid">
     @for (category of expertise; track category.title) {
       <article class="glass-card expertise__category">
@@ -99,7 +96,7 @@
         </span>
         <h3>{{ category.title }}</h3>
         <p>{{ category.description }}</p>
-        <ul class="chips-wrapper" [attr.aria-label]="category.title + ' skills'">
+        <ul class="chips-wrapper" [attr.aria-label]="t.skills(category.title)">
           @for (tech of category.techStack; track tech) {
             <li><app-chip [label]="tech" /></li>
           }
@@ -112,8 +109,8 @@
 <!-- The sections below are prerendered, and their JavaScript loads when they scroll into view. -->
 <section id="experience" class="page-section" aria-labelledby="experience-title">
   <header class="section-header">
-    <h2 id="experience-title">Work Experience</h2>
-    <p>A brief look at my professional journey.</p>
+    <h2 id="experience-title">{{ t.experienceTitle }}</h2>
+    <p>{{ t.experienceIntro }}</p>
   </header>
   @defer (on viewport; hydrate on viewport) {
     <app-home-experience />
@@ -124,8 +121,8 @@
 
 <section id="projects" class="page-section" aria-labelledby="projects-title">
   <header class="section-header">
-    <h2 id="projects-title">Projects &amp; Case Studies</h2>
-    <p>Recent product work and my master’s thesis. The full list is one click away.</p>
+    <h2 id="projects-title">{{ t.projectsTitle }}</h2>
+    <p>{{ t.projectsIntro }}</p>
   </header>
   @defer (on viewport; hydrate on viewport) {
     <app-home-projects />
@@ -136,8 +133,8 @@
 
 <section id="reviews" class="page-section" aria-labelledby="reviews-title">
   <header class="section-header">
-    <h2 id="reviews-title">Recommendations &amp; Reviews</h2>
-    <p>What colleagues and clients say about working with me.</p>
+    <h2 id="reviews-title">{{ t.reviewsTitle }}</h2>
+    <p>{{ t.reviewsIntro }}</p>
   </header>
   @defer (on viewport; hydrate on viewport) {
     <app-home-reviews />
@@ -152,8 +149,8 @@
   aria-labelledby="credentials-title"
 >
   <header class="section-header">
-    <h2 id="credentials-title">Education &amp; Credentials</h2>
-    <p>Academic foundation and technical certifications.</p>
+    <h2 id="credentials-title">{{ t.credentialsTitle }}</h2>
+    <p>{{ t.credentialsIntro }}</p>
   </header>
   @defer (on viewport; hydrate on viewport) {
     <app-home-credentials />

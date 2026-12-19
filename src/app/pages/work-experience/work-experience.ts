@@ -1,6 +1,7 @@
 import { ChangeDetectionStrategy, Component, afterNextRender, inject } from '@angular/core';
 import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { SvgIcon } from '../../components/svg-icon/svg-icon';
+import { UI } from '../../i18n/ui';
 import { JOBS, findJob } from './jobs';
 
 /** Overview of all roles; each card opens that role's page (`/work-experience/<slug>`). */
@@ -12,6 +13,7 @@ import { JOBS, findJob } from './jobs';
   styleUrl: './work-experience.scss',
 })
 export class WorkExperience {
+  protected readonly t = UI.experience;
   readonly jobs = JOBS.map((job) => ({
     ...job,
     techPreview: job.techStack.slice(0, 4),

@@ -1,14 +1,14 @@
 <dialog
   #dialog
   class="viewer"
-  aria-label="Image viewer"
+  [attr.aria-label]="t.label"
   (close)="onClosed()"
   (click)="onBackdropClick($event)"
   (touchstart)="onTouchStart($event)"
   (touchend)="onTouchEnd($event)"
 >
   @if (viewer.current(); as image) {
-    <button type="button" class="viewer__close" aria-label="Close image" (click)="close()">&times;</button>
+    <button type="button" class="viewer__close" [attr.aria-label]="t.close" (click)="close()">&times;</button>
 
     <figure class="viewer__figure" (click)="onBackdropClick($event)">
       <img [src]="image.src" [alt]="image.alt" />
@@ -25,8 +25,8 @@
     </figure>
 
     @if (viewer.images().length > 1) {
-      <button type="button" class="viewer__nav viewer__nav--prev" aria-label="Previous image" (click)="viewer.step(-1)">&#8249;</button>
-      <button type="button" class="viewer__nav viewer__nav--next" aria-label="Next image" (click)="viewer.step(1)">&#8250;</button>
+      <button type="button" class="viewer__nav viewer__nav--prev" [attr.aria-label]="t.previous" (click)="viewer.step(-1)">&#8249;</button>
+      <button type="button" class="viewer__nav viewer__nav--next" [attr.aria-label]="t.next" (click)="viewer.step(1)">&#8250;</button>
     }
   }
 </dialog>

@@ -1,9 +1,9 @@
-<a class="skip-link" href="#main" (click)="skipToContent($event)">Skip to content</a>
+<a class="skip-link" href="#main" (click)="skipToContent($event)">{{ t.skip }}</a>
 
 <div class="app-wrapper">
   @if (!isHomePage()) {
-    <nav class="breadcrumb" aria-label="Breadcrumb">
-      <a routerLink="/">← Home</a>
+    <nav class="breadcrumb" [attr.aria-label]="t.breadcrumb">
+      <a routerLink="/">← {{ t.home }}</a>
       <span aria-hidden="true">/</span>
       @if (breadcrumbParent(); as parent) {
         <a [routerLink]="parent.link">{{ parent.label }}</a>
@@ -18,5 +18,6 @@
   </main>
 </div>
 
+<app-language-picker />
 <app-theme-picker />
 <app-image-viewer />

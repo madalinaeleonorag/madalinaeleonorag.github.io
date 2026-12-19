@@ -11,6 +11,7 @@ import { Chip } from '../../components/chip/chip';
 import { SvgIcon } from '../../components/svg-icon/svg-icon';
 import { SOCIAL_LINKS } from '../../database/social-links';
 import { EXPERTISE } from '../../database/expertise';
+import { UI } from '../../i18n/ui';
 import { Analytics } from '../../services/analytics';
 import { HomeExperience } from './sections/home-experience';
 import { HomeCredentials } from './sections/home-credentials';
@@ -30,19 +31,8 @@ import { HomeReviews } from './sections/home-reviews';
   styleUrl: './home.scss',
 })
 export class Home {
-  readonly sections = [
-    { id: 'hero', label: 'Home', short: 'Home', icon: 'home' },
-    { id: 'expertise', label: 'Expertise', short: 'Expertise', icon: 'build' },
-    { id: 'experience', label: 'Work Experience', short: 'Work', icon: 'work' },
-    { id: 'projects', label: 'Projects & Case Studies', short: 'Projects', icon: 'folder' },
-    { id: 'reviews', label: 'Reviews', short: 'Reviews', icon: 'star' },
-    {
-      id: 'credentials',
-      label: 'Education & Credentials',
-      short: 'Credentials',
-      icon: 'certificate',
-    },
-  ];
+  protected readonly t = UI.home;
+  readonly sections = UI.home.sections;
   readonly socialLinks = SOCIAL_LINKS;
   readonly expertise = EXPERTISE;
 

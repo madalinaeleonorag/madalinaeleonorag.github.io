@@ -11,8 +11,8 @@
         decoding="async"
       />
     } @else {
-      <div class="shot__placeholder" role="img" [attr.aria-label]="item.alt + ' (placeholder)'">
-        <span>Screenshot placeholder</span>
+      <div class="shot__placeholder" role="img" [attr.aria-label]="common.placeholderAlt(item.alt)">
+        <span>{{ common.placeholder }}</span>
       </div>
     }
     <figcaption>{{ item.caption }}</figcaption>
@@ -46,7 +46,7 @@
 </header>
 
 <app-tab-bar
-  label="Case study sections"
+  [label]="common.tabsLabel"
   [tabs]="tabs"
   [selected]="selectedTab()"
   (selectedChange)="selectTab($event)"
@@ -57,14 +57,14 @@
   <section role="tabpanel" id="panel-product" aria-labelledby="tab-product" tabindex="-1">
     <div class="tab-body">
       <section class="block">
-        <h2>Overview</h2>
+        <h2>{{ common.overview }}</h2>
         @for (paragraph of project.summary; track $index) {
           <p>{{ paragraph }}</p>
         }
       </section>
 
       <section class="block">
-        <h2>The idea</h2>
+        <h2>{{ t.idea }}</h2>
         <p>{{ project.idea.intro }}</p>
         <ul class="list">
           @for (item of project.idea.points; track item) {
@@ -74,7 +74,7 @@
       </section>
 
       <section class="block">
-        <h2>Who uses it</h2>
+        <h2>{{ t.whoUsesIt }}</h2>
         <div class="grid grid--3">
           @for (role of project.roles; track role.title) {
             <article class="card">
@@ -91,7 +91,7 @@
       </section>
 
       <section class="block">
-        <h2>What it does</h2>
+        <h2>{{ common.whatItDoes }}</h2>
         @for (group of project.featureGroups; track group.title; let odd = $odd) {
           <article
             class="feature-group"
@@ -133,12 +133,12 @@
 
       <section class="block" aria-labelledby="gallery-title">
         <div class="gallery-head">
-          <h2 id="gallery-title">More screens</h2>
+          <h2 id="gallery-title">{{ common.moreScreens }}</h2>
           <div class="gallery-nav">
-            <button type="button" aria-label="Previous screens" (click)="scrollGallery(track, -1)">
+            <button type="button" [attr.aria-label]="common.previousScreens" (click)="scrollGallery(track, -1)">
               &#8249;
             </button>
-            <button type="button" aria-label="Next screens" (click)="scrollGallery(track, 1)">
+            <button type="button" [attr.aria-label]="common.nextScreens" (click)="scrollGallery(track, 1)">
               &#8250;
             </button>
           </div>
@@ -148,7 +148,7 @@
           #track
           tabindex="0"
           role="region"
-          [attr.aria-label]="'More ' + project.title + ' screens, scroll sideways'"
+          [attr.aria-label]="common.galleryLabel(project.title)"
         >
           @for (screen of project.gallery; track screen.image + screen.caption) {
             <div class="gallery__item">
@@ -158,7 +158,7 @@
             </div>
           }
         </div>
-        <p class="hint">Tap any screen to open it full size.</p>
+        <p class="hint">{{ common.zoomHint }}</p>
       </section>
     </div>
   </section>
@@ -169,7 +169,7 @@
   <section role="tabpanel" id="panel-architecture" aria-labelledby="tab-architecture" tabindex="-1">
     <div class="tab-body">
       <section class="block">
-        <h2>System overview</h2>
+        <h2>{{ common.systemOverview }}</h2>
         <p>{{ project.architectureIntro }}</p>
         <div class="chips-wrapper">
           @for (tech of project.techStack; track tech) {
@@ -196,7 +196,7 @@
                 </div>
               }
             </div>
-            <span class="c4__arrow">reads, writes and listens ↓</span>
+            <span class="c4__arrow">{{ t.readsWrites }} ↓</span>
             <div class="c4__device">
               <span class="label">{{ project.diagram.backend.label }}</span>
               @for (box of project.diagram.backend.boxes; track box.title; let first = $first) {
@@ -208,7 +208,7 @@
             </div>
           </div>
           <div class="c4__external">
-            <span class="label">Called from the browser</span>
+            <span class="label">{{ t.fromBrowser }}</span>
             @for (box of project.diagram.external; track box.title) {
               <div class="c4__box c4__box--ext">
                 <strong>{{ box.title }}</strong>
@@ -220,7 +220,7 @@
       </section>
 
       <section class="block">
-        <h2>Layers</h2>
+        <h2>{{ common.layers }}</h2>
         <div class="layers">
           @for (layer of project.layers; track layer.name) {
             <div class="layer" [class.layer--highlight]="layer.highlight">
@@ -232,15 +232,15 @@
       </section>
 
       <section class="block">
-        <h2>Data model</h2>
+        <h2>{{ t.dataModel }}</h2>
         <p>{{ project.dataModel.intro }}</p>
         <div class="data-model" [class.data-model--with-image]="project.dataModel.image">
           <div class="table-wrap">
             <table>
               <thead>
                 <tr>
-                  <th>Collection</th>
-                  <th>Holds</th>
+                  <th>{{ t.collection }}</th>
+                  <th>{{ t.holds }}</th>
                 </tr>
               </thead>
               <tbody>
@@ -269,7 +269,7 @@
       </section>
 
       <section class="block">
-        <h2>Key flows</h2>
+        <h2>{{ t.flows }}</h2>
         <div class="grid grid--2">
           @for (flow of project.flows; track flow.title) {
             <article class="card">
@@ -293,17 +293,16 @@
       }
 
       <section class="block">
-        <h2>Looking back</h2>
+        <h2>{{ t.lookingBack }}</h2>
         <p>
-          Built as a student project, it worked and was graded, but it was never hardened for real
-          users. This is what I would change today.
+          {{ t.lookingBackIntro }}
         </p>
         <div class="table-wrap">
           <table>
             <thead>
               <tr>
-                <th>Then</th>
-                <th>Today</th>
+                <th>{{ t.then }}</th>
+                <th>{{ t.today }}</th>
               </tr>
             </thead>
             <tbody>

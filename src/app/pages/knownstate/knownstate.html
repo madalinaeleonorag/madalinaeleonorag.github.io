@@ -29,14 +29,14 @@
 
 <div class="tab-body">
   <section class="block">
-    <h2>The problem</h2>
+    <h2>{{ common.problem }}</h2>
     @for (paragraph of project.problem; track $index) {
       <p>{{ paragraph }}</p>
     }
   </section>
 
   <section class="block">
-    <h2>What it does</h2>
+    <h2>{{ common.whatItDoes }}</h2>
     <div class="grid grid--2">
       @for (page of project.pages; track page.title) {
         <article class="card">
@@ -45,12 +45,12 @@
         </article>
       }
     </div>
-    <h3 class="subheading">How it stays up to date</h3>
+    <h3 class="subheading">{{ t.upToDate }}</h3>
     <p>{{ project.freshness }}</p>
   </section>
 
   <section class="block">
-    <h2>Who it helps</h2>
+    <h2>{{ t.whoItHelps }}</h2>
     <div class="grid grid--3">
       @for (group of project.audience; track group.title) {
         <article class="card">
@@ -62,7 +62,7 @@
   </section>
 
   <section class="block">
-    <h2>The personal version</h2>
+    <h2>{{ t.personalVersion }}</h2>
     @for (paragraph of project.personal; track $index) {
       <p>{{ paragraph }}</p>
     }
@@ -71,11 +71,11 @@
         <ng-container *ngTemplateOutlet="shot; context: { $implicit: screen }" />
       }
     </div>
-    <p class="hint">Tap any screen to open it full size.</p>
+    <p class="hint">{{ common.zoomHint }}</p>
   </section>
 
   <section class="block">
-    <h2>Principles</h2>
+    <h2>{{ common.principles }}</h2>
     <div class="grid grid--3">
       @for (principle of project.principles; track principle.title) {
         <article class="card">
@@ -87,13 +87,13 @@
   </section>
 
   <section class="block">
-    <h2>Decisions</h2>
+    <h2>{{ t.decisions }}</h2>
     <div class="grid grid--2">
       @for (decision of project.decisions; track decision.title) {
         <article class="card">
           <h3>{{ decision.title }}</h3>
           <p>{{ decision.why }}</p>
-          <span class="label">Trade-off</span>
+          <span class="label">{{ common.tradeOff }}</span>
           <p>{{ decision.tradeOff }}</p>
         </article>
       }
@@ -101,7 +101,7 @@
   </section>
 
   <section class="block">
-    <h2>How it is built</h2>
+    <h2>{{ t.howItIsBuilt }}</h2>
     <p>{{ project.architecture.intro }}</p>
     <div class="chips-wrapper">
       @for (tech of project.architecture.techStack; track tech) {
@@ -119,13 +119,13 @@
   </section>
 
   <section class="block">
-    <h2>Where it is today</h2>
+    <h2>{{ t.today }}</h2>
     <div class="table-wrap">
       <table>
         <thead>
           <tr>
-            <th scope="col">Part</th>
-            <th scope="col">State</th>
+            <th scope="col">{{ t.part }}</th>
+            <th scope="col">{{ t.state }}</th>
           </tr>
         </thead>
         <tbody>

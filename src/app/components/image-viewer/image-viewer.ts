@@ -1,4 +1,5 @@
 import { ChangeDetectionStrategy, Component, ElementRef, effect, inject, viewChild } from '@angular/core';
+import { UI } from '../../i18n/ui';
 import { ImageViewer } from '../../services/image-viewer';
 
 /** Full-screen image view. A native <dialog>: Escape closes it and focus stays inside while it is open. */
@@ -14,6 +15,7 @@ import { ImageViewer } from '../../services/image-viewer';
 })
 export class ImageViewerDialog {
   protected readonly viewer = inject(ImageViewer);
+  protected readonly t = UI.viewer;
   private readonly dialog = viewChild.required<ElementRef<HTMLDialogElement>>('dialog');
   private touchStartX: number | null = null;
   private opener: HTMLElement | null = null;

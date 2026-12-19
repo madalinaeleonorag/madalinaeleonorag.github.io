@@ -2,6 +2,7 @@ import { DOCUMENT, isPlatformBrowser } from '@angular/common';
 import { Injectable, PLATFORM_ID, inject } from '@angular/core';
 import { NavigationEnd, Router } from '@angular/router';
 import { filter } from 'rxjs';
+import { LANGUAGE } from '../i18n/ui';
 
 // GoatCounter: free, cookieless visitor counting, so no consent banner is needed.
 // Create a site at https://www.goatcounter.com and put its code here
@@ -47,7 +48,9 @@ export class Analytics {
   }
 
   private trackPage(url: string) {
-    this.goatcounter()?.count({ path: url.split('#')[0].split('?')[0] || '/' });
+    // Router addresses leave out the /ro/ of the Romanian build; count those pages separately.
+    const path = url.split('#')[0].split('?')[0] || '/';
+    this.goatcounter()?.count({ path: LANGUAGE === 'ro' ? `/ro${path}` : path });
   }
 
   private goatcounter(): GoatCounter | undefined {

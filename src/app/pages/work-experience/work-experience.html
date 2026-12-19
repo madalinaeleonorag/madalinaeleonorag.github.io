@@ -1,7 +1,6 @@
-<h1 class="page-title">Work experience</h1>
+<h1 class="page-title">{{ t.title }}</h1>
 <p class="page-intro">
-  {{ jobs.length }} roles, newest first. Open one to see the projects, technologies and
-  recommendations.
+  {{ t.intro(jobs.length) }}
 </p>
 
 <ol class="roles">
@@ -15,14 +14,13 @@
           <span class="role-card__period">
             {{ job.start }} – {{ job.end }}
             @if (job.current) {
-              <span class="role-card__now">Current</span>
+              <span class="role-card__now">{{ t.current }}</span>
             }
           </span>
           <span class="role-card__facts">
-            {{ job.assignments.length }}
-            {{ job.assignments.length === 1 ? 'project' : 'projects' }}
+            {{ t.projects(job.assignments.length) }}
             @if (job.reviewCount) {
-              · {{ job.reviewCount }} {{ job.reviewCount === 1 ? 'review' : 'reviews' }}
+              · {{ t.reviews(job.reviewCount) }}
             }
           </span>
           @if (job.techPreview.length) {

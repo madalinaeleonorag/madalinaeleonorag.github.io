@@ -10,6 +10,7 @@ import {
 import { Router } from '@angular/router';
 import { STAKEHOLDER_REVIEWS } from '../../database/reviews';
 import { WORK_EXPERIENCE } from '../../database/experience';
+import { PRESENT, UI } from '../../i18n/ui';
 import { ReviewCard } from '../../components/review-card/review-card';
 
 /** 'Nov 2025', '2025-11-01' or 'Present' → 2025. Empty when there is no year. */
@@ -17,7 +18,7 @@ function yearOf(value: string | undefined): string {
   if (!value) {
     return '';
   }
-  if (value.toLowerCase() === 'present') {
+  if (value.toLowerCase() === PRESENT.toLowerCase()) {
     return String(new Date().getFullYear());
   }
   return value.match(/\d{4}/)?.[0] ?? '';
@@ -36,6 +37,7 @@ function yearOf(value: string | undefined): string {
   styleUrl: './reviews.scss',
 })
 export class Reviews {
+  protected readonly t = UI.reviews;
   private readonly router = inject(Router);
 
   readonly assignmentId = input<string>();

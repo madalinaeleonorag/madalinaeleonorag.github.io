@@ -1,4 +1,5 @@
 import { Directive, ElementRef, inject, input } from '@angular/core';
+import { UI } from '../../i18n/ui';
 import { ImageViewer, ViewerImage } from '../../services/image-viewer';
 
 /**
@@ -12,7 +13,7 @@ import { ImageViewer, ViewerImage } from '../../services/image-viewer';
     role: 'button',
     tabindex: '0',
     class: 'zoomable',
-    '[attr.aria-label]': '"Open image: " + element.alt',
+    '[attr.aria-label]': 'openLabel(element.alt)',
     '[attr.data-zoom-group]': 'appZoomable() || null',
     '[attr.data-zoom-caption]': 'zoomCaption() || null',
     '(click)': 'open()',
@@ -24,6 +25,7 @@ export class Zoomable {
   readonly appZoomable = input<string>('');
   readonly zoomCaption = input<string>('');
   private readonly viewer = inject(ImageViewer);
+  protected readonly openLabel = UI.viewer.open;
   protected readonly element = inject<ElementRef<HTMLImageElement>>(ElementRef).nativeElement;
 
   open(): void {

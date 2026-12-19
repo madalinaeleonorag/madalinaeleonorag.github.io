@@ -10,19 +10,22 @@ import { toSignal } from '@angular/core/rxjs-interop';
 import { NavigationEnd, Router, RouterLink, RouterOutlet } from '@angular/router';
 import { filter, map, startWith } from 'rxjs';
 import { ImageViewerDialog } from './components/image-viewer/image-viewer';
+import { LanguagePicker } from './components/language-picker/language-picker';
 import { ThemePicker } from './components/theme-picker/theme-picker';
+import { UI } from './i18n/ui';
 import { Analytics } from './services/analytics';
 import { Seo } from './services/seo';
 
 @Component({
   selector: 'app-root',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [RouterOutlet, RouterLink, ImageViewerDialog, ThemePicker],
+  imports: [RouterOutlet, RouterLink, ImageViewerDialog, LanguagePicker, ThemePicker],
   templateUrl: './app.html',
   styleUrl: './app.scss',
 })
 export class App {
   private readonly router = inject(Router);
+  protected readonly t = UI.shell;
 
   constructor() {
     inject(Analytics).init();

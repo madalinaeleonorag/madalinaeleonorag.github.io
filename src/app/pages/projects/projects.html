@@ -1,7 +1,6 @@
-<h1 class="page-title">Projects &amp; case studies</h1>
+<h1 class="page-title">{{ t.title }}</h1>
 <p class="page-intro">
-  Product work, my two thesis projects and hackathon prototypes. The case studies cover the problem,
-  the decisions and the architecture.
+  {{ t.intro }}
 </p>
 
 @for (group of groups; track group.id) {
@@ -18,5 +17,5 @@
   rel="noopener noreferrer"
   (click)="trackOutbound('https://github.com/madalinaeleonorag')"
 >
-  Explore the sandbox on GitHub (30+ repos) ↗
+  {{ t.github }} ↗
 </a>

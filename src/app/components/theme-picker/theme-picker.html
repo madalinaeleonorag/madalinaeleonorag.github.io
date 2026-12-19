@@ -4,8 +4,8 @@
   type="button"
   class="trigger"
   popovertarget="theme-panel"
-  [attr.aria-label]="'Theme colour: ' + current.name + '. Change'"
-  [title]="'Theme: ' + current.name"
+  [attr.aria-label]="t.button(name(current))"
+  [title]="t.tooltip(name(current))"
 >
   <span class="trigger__swatch" [style.background]="swatch(current.hex, current.secondHex)"></span>
 </button>
@@ -13,8 +13,8 @@
 <div id="theme-panel" class="panel" popover>
   <fieldset>
     <legend>
-      <span class="panel__title">Theme colour</span>
-      <span class="panel__subtitle">Pantone Color of the Year</span>
+      <span class="panel__title">{{ t.title }}</span>
+      <span class="panel__subtitle">{{ t.subtitle }}</span>
     </legend>
 
     <div class="options">
@@ -34,12 +34,12 @@
           ></span>
           <span class="option__text">
             <span class="option__name">
-              {{ color.name }}
+              {{ name(color) }}
               @if (color.secondName) {
                 <span class="option__second">+ {{ color.secondName }}</span>
               }
             </span>
-            <span class="option__code">{{ color.code }}</span>
+            <span class="option__code">{{ color.year ? color.code : t.signatureCode }}</span>
           </span>
           <span class="option__year">{{ color.year }}</span>
         </label>

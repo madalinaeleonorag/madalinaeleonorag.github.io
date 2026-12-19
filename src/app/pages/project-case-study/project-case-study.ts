@@ -8,6 +8,7 @@ import { Chip } from '../../components/chip/chip';
 import { Zoomable } from '../../components/image-viewer/zoomable';
 import { AssetPathPipe } from '../../pipes/asset-path-pipe';
 import { Analytics } from '../../services/analytics';
+import { CASE_STUDY, THESIS_PAGE } from '../../i18n/case-studies';
 import { CaseStudy } from '../../interfaces/case-study';
 import { WAFFIC } from '../../database/waffic';
 import { UNIVERSITY_RATING } from '../../database/university-rating';
@@ -34,13 +35,15 @@ export class ProjectCaseStudy {
   private route = inject(ActivatedRoute);
   private analytics = inject(Analytics);
 
+  protected readonly t = THESIS_PAGE;
+  protected readonly common = CASE_STUDY;
   readonly key: string = this.route.snapshot.data['caseStudy'];
   readonly project = CASE_STUDIES[this.key];
 
   readonly tabs: Tab[] = [
-    { id: 'product', label: 'Product' },
-    { id: 'architecture', label: 'Architecture & Development' },
-    ...(this.project.thesis ? [{ id: 'thesis', label: 'Thesis' }] : []),
+    { id: 'product', label: this.t.tabs.product },
+    { id: 'architecture', label: this.t.tabs.architecture },
+    ...(this.project.thesis ? [{ id: 'thesis', label: this.t.tabs.thesis }] : []),
   ];
   private readonly fragments = this.tabs.map((tab) => tab.id);
 

@@ -11,7 +11,7 @@
     </div>
     <div class="header-period">
       {{ current.start }} — {{ current.end }}
-      <span class="header-position">Role {{ position() }}</span>
+      <span class="header-position">{{ position() }}</span>
     </div>
   </header>
 
@@ -20,7 +20,7 @@
       <section class="assignment-entry" [attr.aria-label]="assignment.title">
         @if (current.assignments.length > 1) {
           <p class="assignment-label">
-            Assignment {{ i + 1 }}: {{ assignment.startDate }} - {{ assignment.endDate }}
+            {{ t.assignment(i + 1) }}: {{ assignment.startDate }} - {{ assignment.endDate }}
           </p>
         }
 
@@ -44,7 +44,7 @@
           <aside class="assignment-meta">
             @if (assignment.techStack?.length) {
               <div class="tech-group">
-                <p class="meta-label">Technologies</p>
+                <p class="meta-label">{{ t.technologies }}</p>
                 <div class="chips-wrapper">
                   @for (tech of assignment.techStack; track tech) {
                     <app-chip [label]="tech" />
@@ -55,7 +55,7 @@
 
             @if (assignment.stakeholderImpact) {
               <div class="impact-group">
-                <p class="meta-label">Impact</p>
+                <p class="meta-label">{{ t.impact }}</p>
                 <div class="impact-box">
                   {{ assignment.stakeholderImpact }}
                 </div>
@@ -68,7 +68,7 @@
                 routerLink="/reviews"
                 [queryParams]="{ assignmentId: assignment.id }"
               >
-                View all reviews
+                {{ t.allReviews }}
               </a>
             }
           </aside>
@@ -76,7 +76,7 @@
 
         @if (assignment.topReviews.length) {
           <div class="assignment-reviews">
-            <p class="meta-label">Featured recommendations</p>
+            <p class="meta-label">{{ t.featured }}</p>
             <div class="mini-reviews-grid">
               @for (review of assignment.topReviews; track review.id) {
                 <app-review-card [review]="review" [showRole]="true"></app-review-card>
@@ -89,10 +89,10 @@
   </div>
 </article>
 
-<nav class="pager" aria-label="Other roles">
+<nav class="pager" [attr.aria-label]="t.otherRoles">
   @if (previous(); as prev) {
     <a class="pager__link pager__link--prev" [routerLink]="['/work-experience', prev.slug]" rel="prev">
-      <span class="pager__label"><span aria-hidden="true">←</span> Previous</span>
+      <span class="pager__label"><span aria-hidden="true">←</span> {{ t.previous }}</span>
       <span class="pager__role">{{ prev.role }}</span>
       <span class="pager__company">{{ prev.company }} · {{ prev.start }} – {{ prev.end }}</span>
     </a>
@@ -100,11 +100,11 @@
     <span class="pager__spacer"></span>
   }
 
-  <a class="pager__all" routerLink="/work-experience">All roles</a>
+  <a class="pager__all" routerLink="/work-experience">{{ t.allRoles }}</a>
 
   @if (next(); as nxt) {
     <a class="pager__link pager__link--next" [routerLink]="['/work-experience', nxt.slug]" rel="next">
-      <span class="pager__label">Next <span aria-hidden="true">→</span></span>
+      <span class="pager__label">{{ t.next }} <span aria-hidden="true">→</span></span>
       <span class="pager__role">{{ nxt.role }}</span>
       <span class="pager__company">{{ nxt.company }} · {{ nxt.start }} – {{ nxt.end }}</span>
     </a>

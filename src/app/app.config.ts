@@ -1,4 +1,4 @@
-import { ApplicationConfig, provideBrowserGlobalErrorListeners } from '@angular/core';
+import { ApplicationConfig, LOCALE_ID, provideBrowserGlobalErrorListeners } from '@angular/core';
 import {
   provideRouter,
   withComponentInputBinding,
@@ -12,10 +12,12 @@ import {
   withIncrementalHydration,
 } from '@angular/platform-browser';
 import { routes } from './app.routes';
+import { LOCALE } from './i18n/ui';
 
 export const appConfig: ApplicationConfig = {
   providers: [
     provideBrowserGlobalErrorListeners(),
+    { provide: LOCALE_ID, useValue: LOCALE },
     provideRouter(
       routes,
       withViewTransitions({ skipInitialTransition: true }),
@@ -29,7 +31,8 @@ export const appConfig: ApplicationConfig = {
       withNavigationErrorHandler(({ error, url }) => {
         const message = error instanceof Error ? error.message : String(error);
         if (typeof window !== 'undefined' && /dynamically imported module|Importing a module script failed|Loading chunk/i.test(message)) {
-          window.location.assign(url);
+          // `url` is relative to <base href>, which is /ro/ in the Romanian build.
+          window.location.assign(document.baseURI.replace(/\/$/, '') + url);
         }
       }),
     ),

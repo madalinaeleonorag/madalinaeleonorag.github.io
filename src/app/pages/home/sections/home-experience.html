@@ -13,7 +13,7 @@
           <span class="summary-period">
             {{ job.start }} – {{ job.end }}
             @if (job.current) {
-              <span class="summary-now">Current</span>
+              <span class="summary-now">{{ current }}</span>
             }
           </span>
         </span>
@@ -22,4 +22,4 @@
     </li>
   }
 </ul>
-<a class="btn btn-secondary" routerLink="/work-experience">Explore full experience &amp; reviews</a>
+<a class="btn btn-secondary" routerLink="/work-experience">{{ allExperience }}</a>

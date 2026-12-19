@@ -2,6 +2,7 @@ import { ChangeDetectionStrategy, Component } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { ReviewCard } from '../../../components/review-card/review-card';
 import { STAKEHOLDER_REVIEWS } from '../../../database/reviews';
+import { UI } from '../../../i18n/ui';
 
 /** The reviews marked `featuredOnHomepage`, with a link to the full list. */
 @Component({
@@ -14,7 +15,7 @@ import { STAKEHOLDER_REVIEWS } from '../../../database/reviews';
         <app-review-card [review]="review" [showCompany]="true" />
       }
     </div>
-    <a class="btn btn-primary" routerLink="/reviews">Read all reviews</a>
+    <a class="btn btn-primary" routerLink="/reviews">{{ label }}</a>
   `,
   styles: `
     :host {
@@ -27,5 +28,6 @@ import { STAKEHOLDER_REVIEWS } from '../../../database/reviews';
   `,
 })
 export class HomeReviews {
+  protected readonly label = UI.home.allReviews;
   readonly reviews = STAKEHOLDER_REVIEWS.filter((review) => review.featuredOnHomepage);
 }

@@ -6,15 +6,12 @@ import { map } from 'rxjs';
 import { Tab, TabBar } from '../../components/tab-bar/tab-bar';
 import { Chip } from '../../components/chip/chip';
 import { Zoomable } from '../../components/image-viewer/zoomable';
+import { CASE_STUDY, DOSEMEMO_PAGE } from '../../i18n/case-studies';
 import { AssetPathPipe } from '../../pipes/asset-path-pipe';
 import { DOSEMEMO } from '../../database/dosememo';
 
 // Fragments let each tab be shared directly, e.g. /projects/dosememo#architecture
-const TABS: Tab[] = [
-  { id: 'app', label: 'The App' },
-  { id: 'product', label: 'Product' },
-  { id: 'architecture', label: 'Architecture & Development' },
-];
+const TABS: Tab[] = DOSEMEMO_PAGE.tabs;
 const TAB_FRAGMENTS = TABS.map((tab) => tab.id);
 
 @Component({
@@ -28,6 +25,8 @@ export class DoseMemo {
   private router = inject(Router);
   private route = inject(ActivatedRoute);
 
+  protected readonly t = DOSEMEMO_PAGE;
+  protected readonly common = CASE_STUDY;
   readonly project = DOSEMEMO;
   readonly tabs = TABS;
 

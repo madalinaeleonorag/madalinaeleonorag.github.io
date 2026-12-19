@@ -1,0 +1,40 @@
+@use '../../../styles/picker';
+
+// To the left of the theme button, with clear space between them.
+.trigger {
+  right: calc(var(--rail-right) + var(--rail-width) + 0.5rem);
+  color: var(--md-sys-color-on-surface);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.panel {
+  right: calc(var(--rail-right) + var(--rail-width) + 0.5rem);
+  width: min(240px, calc(100vw - 6rem));
+}
+
+.option {
+  color: inherit;
+
+  &:hover {
+    text-decoration: none;
+  }
+}
+
+.option__code {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-full);
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.2);
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--md-sys-color-on-surface);
+}
+
+.panel__title {
+  margin: 0;
+  padding: 0.5rem 0.75rem 0.75rem;
+}

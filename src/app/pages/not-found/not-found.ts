@@ -1,5 +1,6 @@
 import { ChangeDetectionStrategy, Component } from '@angular/core';
 import { RouterLink } from '@angular/router';
+import { UI } from '../../i18n/ui';
 
 /** Any unknown URL. Prerendered and copied to 404.html, which GitHub Pages serves for missing pages. */
 @Component({
@@ -9,11 +10,11 @@ import { RouterLink } from '@angular/router';
   template: `
     <section class="not-found">
       <p class="code" aria-hidden="true">404</p>
-      <h1>This page doesn’t exist</h1>
-      <p>The link may be old, or the address may have a typo.</p>
+      <h1>{{ t.title }}</h1>
+      <p>{{ t.text }}</p>
       <div class="actions">
-        <a class="btn btn-primary" routerLink="/">Go to the home page</a>
-        <a class="btn btn-secondary" routerLink="/projects/dosememo">See the DoseMemo case study</a>
+        <a class="btn btn-primary" routerLink="/">{{ t.home }}</a>
+        <a class="btn btn-secondary" routerLink="/projects/dosememo">{{ t.caseStudy }}</a>
       </div>
     </section>
   `,
@@ -49,4 +50,6 @@ import { RouterLink } from '@angular/router';
     }
   `,
 })
-export class NotFound {}
+export class NotFound {
+  protected readonly t = UI.notFound;
+}

@@ -50,6 +50,18 @@
 
   --page-gutter: clamp(1rem, 5vw, 3rem);
 
+  // Controls fixed at the right edge: the theme button, and on the home page the section menu
+  // below it. Both use these, so they share one centre line.
+  --rail-right: clamp(0.5rem, 1vw, 1rem);
+  --rail-width: calc(38px + 0.8rem + 2px);
+  --controls-top: max(0.75rem, env(safe-area-inset-top));
+
+  // The menu is a bottom bar here; the button lines up with the page content instead.
+  @media (max-width: $breakpoint-md) {
+    --rail-right: var(--page-gutter);
+    --rail-width: 44px;
+  }
+
   --transition-normal: 0.2s;
   --transition-slow: 0.5s;
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);

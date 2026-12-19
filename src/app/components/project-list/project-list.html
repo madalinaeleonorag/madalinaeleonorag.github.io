@@ -8,7 +8,7 @@
         >
           <img
             [src]="project.imageUrl | assetPath"
-            [alt]="project.title + ' preview'"
+            [alt]="t.preview(project.title)"
             appZoomable="projects"
             [zoomCaption]="project.title"
             loading="lazy"
@@ -22,7 +22,7 @@
         <h3 class="project-title" [id]="'project-' + project.id">{{ project.title }}</h3>
         <p class="project-description">{{ project.description }}</p>
 
-        <ul class="chips-wrapper" [attr.aria-label]="project.title + ' technologies'">
+        <ul class="chips-wrapper" [attr.aria-label]="t.technologies(project.title)">
           @for (tech of project.techStack; track tech) {
             <li><app-chip [label]="tech" /></li>
           }
@@ -31,7 +31,7 @@
         <div class="project-actions">
           @if (project.caseStudyUrl) {
             <a class="btn btn-primary" [routerLink]="project.caseStudyUrl">
-              Read case study<span class="visually-hidden">: {{ project.title }}</span> →
+              {{ t.caseStudy }}<span class="visually-hidden">: {{ project.title }}</span> →
             </a>
           }
           @if (project.githubUrl) {
@@ -42,7 +42,7 @@
               rel="noopener noreferrer"
               (click)="trackOutbound(project.githubUrl)"
             >
-              View repository<span class="visually-hidden">: {{ project.title }}</span>
+              {{ t.repository }}<span class="visually-hidden">: {{ project.title }}</span>
             </a>
           }
           @if (project.liveUrl) {
@@ -53,7 +53,7 @@
               rel="noopener noreferrer"
               (click)="trackOutbound(project.liveUrl)"
             >
-              Live demo<span class="visually-hidden">: {{ project.title }}</span> ↗
+              {{ t.demo }}<span class="visually-hidden">: {{ project.title }}</span> ↗
             </a>
           }
         </div>

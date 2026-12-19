@@ -60,6 +60,72 @@
               "optimization": false,
               "extractLicenses": false,
               "sourceMap": true
+            },
+            "ro": {
+              "baseHref": "/ro/",
+              "outputPath": {
+                "base": "docs/ro",
+                "browser": ""
+              },
+              "assets": [],
+              "fileReplacements": [
+                {
+                  "replace": "src/app/i18n/ui.ts",
+                  "with": "src/app/i18n/ui.ro.ts"
+                },
+                {
+                  "replace": "src/app/i18n/case-studies.ts",
+                  "with": "src/app/i18n/case-studies.ro.ts"
+                },
+                {
+                  "replace": "src/app/database/certifications.ts",
+                  "with": "src/app/database/ro/certifications.ts"
+                },
+                {
+                  "replace": "src/app/database/dosememo.ts",
+                  "with": "src/app/database/ro/dosememo.ts"
+                },
+                {
+                  "replace": "src/app/database/education.ts",
+                  "with": "src/app/database/ro/education.ts"
+                },
+                {
+                  "replace": "src/app/database/experience.ts",
+                  "with": "src/app/database/ro/experience.ts"
+                },
+                {
+                  "replace": "src/app/database/expertise.ts",
+                  "with": "src/app/database/ro/expertise.ts"
+                },
+                {
+                  "replace": "src/app/database/knownstate.ts",
+                  "with": "src/app/database/ro/knownstate.ts"
+                },
+                {
+                  "replace": "src/app/database/projects.ts",
+                  "with": "src/app/database/ro/projects.ts"
+                },
+                {
+                  "replace": "src/app/database/reviews.ts",
+                  "with": "src/app/database/ro/reviews.ts"
+                },
+                {
+                  "replace": "src/app/database/university-rating.ts",
+                  "with": "src/app/database/ro/university-rating.ts"
+                },
+                {
+                  "replace": "src/app/database/waffic.ts",
+                  "with": "src/app/database/ro/waffic.ts"
+                }
+              ]
+            },
+            "ro-dev": {
+              "assets": [
+                {
+                  "glob": "**/*",
+                  "input": "public"
+                }
+              ]
             }
           },
           "defaultConfiguration": "production"
@@ -72,6 +138,10 @@
             },
             "development": {
               "buildTarget": "madalinaeleonorag.github.io:build:development"
+            },
+            "ro": {
+              "buildTarget": "madalinaeleonorag.github.io:build:development,ro,ro-dev",
+              "port": 4201
             }
           },
           "defaultConfiguration": "development"

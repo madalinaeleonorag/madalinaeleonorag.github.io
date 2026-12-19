@@ -30,7 +30,8 @@ main:focus {
   display: flex;
   align-items: center;
   gap: var(--space-sm);
-  padding: 0 var(--page-gutter);
+  // The right side leaves room for the language and theme controls.
+  padding: 0 calc(var(--rail-right) + 2 * var(--rail-width) + 1.5rem) 0 var(--page-gutter);
   font-size: clamp(0.75rem, 1vw, 0.875rem);
   color: var(--md-sys-color-on-surface-variant);
   margin: var(--space-lg) 0;

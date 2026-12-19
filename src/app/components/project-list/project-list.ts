@@ -1,5 +1,6 @@
 import { ChangeDetectionStrategy, Component, inject, input } from '@angular/core';
 import { RouterLink } from '@angular/router';
+import { UI } from '../../i18n/ui';
 import { Project } from '../../interfaces/project';
 import { AssetPathPipe } from '../../pipes/asset-path-pipe';
 import { Analytics } from '../../services/analytics';
@@ -20,6 +21,7 @@ import { Zoomable } from '../image-viewer/zoomable';
 })
 export class ProjectList {
   readonly projects = input.required<Project[]>();
+  protected readonly t = UI.projects;
   private readonly analytics = inject(Analytics);
 
   trackOutbound(url: string) {

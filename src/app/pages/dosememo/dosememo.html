@@ -11,8 +11,8 @@
         decoding="async"
       />
     } @else {
-      <div class="shot__placeholder" role="img" [attr.aria-label]="item.alt + ' (placeholder)'">
-        <span>Screenshot placeholder</span>
+      <div class="shot__placeholder" role="img" [attr.aria-label]="common.placeholderAlt(item.alt)">
+        <span>{{ common.placeholder }}</span>
       </div>
     }
     <figcaption>{{ item.caption }}</figcaption>
@@ -35,16 +35,16 @@
   @if (project.app.playStore.live) {
     <a class="store-badge" [href]="project.app.playStore.url" target="_blank" rel="noopener">
       <ng-container *ngTemplateOutlet="playIcon" />
-      <span><small>Get it on</small><strong>Google Play</strong></span>
+      <span><small>{{ t.store.getItOn }}</small><strong>Google Play</strong></span>
     </a>
   } @else {
     <span
       class="store-badge store-badge--soon"
       role="img"
-      aria-label="Coming soon to Google Play"
+      [attr.aria-label]="t.store.soonLabel"
     >
       <ng-container *ngTemplateOutlet="playIcon" />
-      <span><small>Coming soon to</small><strong>Google Play</strong></span>
+      <span><small>{{ t.store.soon }}</small><strong>Google Play</strong></span>
     </span>
   }
 </ng-template>
@@ -55,7 +55,7 @@
     <h1 class="hdr-text">{{ project.title }}</h1>
     <p class="hero__slogan">{{ project.slogan }}</p>
     <p class="hero__tagline">{{ project.tagline }}</p>
-    <p class="hero__tagline">Formerly {{ project.formerName }}</p>
+    <p class="hero__tagline">{{ t.formerly }} {{ project.formerName }}</p>
     <div class="store">
       <ng-container *ngTemplateOutlet="storeBadge" />
     </div>
@@ -66,7 +66,7 @@
 </header>
 
 <app-tab-bar
-  label="Case study sections"
+  [label]="common.tabsLabel"
   [tabs]="tabs"
   [selected]="selectedTab()"
   (selectedChange)="selectTab($event)"
@@ -82,7 +82,7 @@
       </section>
 
       <section class="block">
-        <h2>What it does</h2>
+        <h2>{{ common.whatItDoes }}</h2>
         @for (group of project.app.featureGroups; track group.title; let odd = $odd) {
           <article class="feature-group" [class.feature-group--reverse]="odd">
             <div class="feature-group__text">
@@ -116,7 +116,7 @@
       </section>
 
       <section class="block">
-        <h2>Coming next</h2>
+        <h2>{{ t.comingNext }}</h2>
         <div class="grid grid--3">
           @for (item of project.app.comingNext; track item.title) {
             <article class="card">
@@ -128,10 +128,10 @@
       </section>
 
       <section class="block">
-        <h2>Is DoseMemo right for you?</h2>
+        <h2>{{ t.rightForYou }}</h2>
         <div class="grid grid--2">
           <article class="card card--active">
-            <h3>A good fit if</h3>
+            <h3>{{ t.goodFit }}</h3>
             <ul class="list list--check">
               @for (item of project.app.goodFit; track item) {
                 <li>{{ item }}</li>
@@ -139,7 +139,7 @@
             </ul>
           </article>
           <article class="card">
-            <h3>Not for you yet if</h3>
+            <h3>{{ t.notYet }}</h3>
             <ul class="list list--cross">
               @for (item of project.app.notYet; track item) {
                 <li>{{ item }}</li>
@@ -150,7 +150,7 @@
       </section>
 
       <section class="block">
-        <h2>How it works</h2>
+        <h2>{{ t.howItWorks }}</h2>
         <div class="grid grid--3">
           @for (step of project.app.steps; track step.title; let i = $index) {
             <article class="card">
@@ -163,7 +163,7 @@
       </section>
 
       <section class="block">
-        <h2>Your data stays yours</h2>
+        <h2>{{ t.yourData }}</h2>
         <ul class="list list--check">
           @for (item of project.app.privacy; track item) {
             <li>{{ item }}</li>
@@ -172,7 +172,7 @@
       </section>
 
       <section class="block">
-        <h2>Questions</h2>
+        <h2>{{ t.questions }}</h2>
         <div class="faq">
           @for (item of project.app.faq; track item.q) {
             <details>
@@ -185,12 +185,12 @@
 
       <section class="block" aria-labelledby="gallery-title">
         <div class="gallery-head">
-          <h2 id="gallery-title">More screens</h2>
+          <h2 id="gallery-title">{{ common.moreScreens }}</h2>
           <div class="gallery-nav">
-            <button type="button" aria-label="Previous screens" (click)="scrollGallery(track, -1)">
+            <button type="button" [attr.aria-label]="common.previousScreens" (click)="scrollGallery(track, -1)">
               &#8249;
             </button>
-            <button type="button" aria-label="Next screens" (click)="scrollGallery(track, 1)">
+            <button type="button" [attr.aria-label]="common.nextScreens" (click)="scrollGallery(track, 1)">
               &#8250;
             </button>
           </div>
@@ -200,7 +200,7 @@
           #track
           tabindex="0"
           role="region"
-          aria-label="More DoseMemo screens, scroll sideways"
+          [attr.aria-label]="common.galleryLabel(project.title)"
         >
           @for (screen of project.gallery; track screen.image + screen.caption) {
             <div class="gallery__item">
@@ -210,20 +210,19 @@
             </div>
           }
         </div>
-        <p class="hint">Tap any screen to open it full size.</p>
+        <p class="hint">{{ common.zoomHint }}</p>
       </section>
 
       <section class="cta">
-        <h2>Get DoseMemo</h2>
-        <p>Free on Android, with no account and no ads.</p>
+        <h2>{{ t.get }}</h2>
+        <p>{{ t.getText }}</p>
         <ng-container *ngTemplateOutlet="storeBadge" />
         <p class="disclaimer">
-          DoseMemo is a reminder and logging tool. It does not diagnose, recommend doses or replace
-          advice from your doctor or pharmacist.
+          {{ t.disclaimer }}
         </p>
         <p class="legal-links">
-          <a routerLink="/projects/dosememo/privacy">Privacy policy</a> ·
-          <a routerLink="/projects/dosememo/terms">Terms of use</a>
+          <a routerLink="/projects/dosememo/privacy">{{ t.privacyPolicy }}</a> ·
+          <a routerLink="/projects/dosememo/terms">{{ t.terms }}</a>
         </p>
       </section>
     </div>
@@ -235,18 +234,17 @@
   <section role="tabpanel" id="panel-product" aria-labelledby="tab-product" tabindex="-1">
     <div class="tab-body">
       <section class="block">
-        <span class="eyebrow">Product case study · {{ project.status }}</span>
-        <h2>Overview</h2>
+        <span class="eyebrow">{{ t.productEyebrow }} · {{ project.status }}</span>
+        <h2>{{ common.overview }}</h2>
         @for (paragraph of project.summary; track $index) {
           <p>{{ paragraph }}</p>
         }
       </section>
 
       <section class="block">
-        <h2>The problem</h2>
+        <h2>{{ common.problem }}</h2>
         <p>
-          Most medication apps are built for one or two pills a day at fixed times. Once a plan
-          becomes asymmetric, they fall short.
+          {{ t.problemIntro }}
         </p>
         <ul class="list">
           @for (item of project.problems; track item) {
@@ -256,7 +254,7 @@
       </section>
 
       <section class="block">
-        <h2>Who it's for</h2>
+        <h2>{{ t.users }}</h2>
         <div class="grid grid--2">
           @for (user of project.users; track user.title) {
             <article class="card">
@@ -268,18 +266,17 @@
       </section>
 
       <section class="block">
-        <h2>The stress test: a real regimen</h2>
+        <h2>{{ t.stressTest }}</h2>
         <p>
-          Each row must be expressible without special-casing in the UI or the notification code.
-          Names are placeholders.
+          {{ t.stressTestIntro }}
         </p>
         <div class="table-wrap">
           <table>
             <thead>
               <tr>
-                <th>Medication</th>
-                <th>Pattern</th>
-                <th>Rule building blocks</th>
+                <th>{{ t.medication }}</th>
+                <th>{{ t.pattern }}</th>
+                <th>{{ t.blocks }}</th>
               </tr>
             </thead>
             <tbody>
@@ -296,8 +293,8 @@
       </section>
 
       <section class="block">
-        <h2>Research</h2>
-        <p>What I looked at before and while building, and what each source changed in the app.</p>
+        <h2>{{ t.research }}</h2>
+        <p>{{ t.researchIntro }}</p>
         <div class="grid grid--2">
           @for (item of project.research; track item.title) {
             <article class="card">
@@ -309,17 +306,17 @@
       </section>
 
       <section class="block">
-        <h2>Market analysis</h2>
+        <h2>{{ t.market }}</h2>
         <p>
-          I reviewed many existing apps. They fall into three groups, each with a different gap.
+          {{ t.marketIntro }}
         </p>
         <div class="grid grid--3">
           @for (group of project.market; track group.type) {
             <article class="card">
               <h3>{{ group.type }}</h3>
-              <p class="label">Does well</p>
+              <p class="label">{{ t.doesWell }}</p>
               <p>{{ group.strengths }}</p>
-              <p class="label">Gap</p>
+              <p class="label">{{ t.gap }}</p>
               <p>{{ group.gap }}</p>
             </article>
           }
@@ -327,7 +324,7 @@
       </section>
 
       <section class="block">
-        <h2>Principles</h2>
+        <h2>{{ common.principles }}</h2>
         <div class="grid grid--2">
           @for (principle of project.principles; track principle.title; let i = $index) {
             <article class="card">
@@ -337,7 +334,7 @@
             </article>
           }
         </div>
-        <h3 class="subheading">What DoseMemo will not do</h3>
+        <h3 class="subheading">{{ t.willNotDo }}</h3>
         <ul class="list list--cross">
           @for (item of project.antiFeatures; track item) {
             <li>{{ item }}</li>
@@ -346,15 +343,15 @@
       </section>
 
       <section class="block">
-        <h2>Decisions and why</h2>
-        <p>The choices that shaped DoseMemo, the reason for each one, and what it costs.</p>
+        <h2>{{ t.decisions }}</h2>
+        <p>{{ t.decisionsIntro }}</p>
         <div class="grid grid--2">
           @for (item of project.decisions; track item.decision) {
             <article class="card">
               <h3>{{ item.decision }}</h3>
-              <p class="label">Why</p>
+              <p class="label">{{ t.why }}</p>
               <p>{{ item.why }}</p>
-              <p class="label">Trade-off</p>
+              <p class="label">{{ common.tradeOff }}</p>
               <p>{{ item.tradeoff }}</p>
             </article>
           }
@@ -362,7 +359,7 @@
       </section>
 
       <section class="block">
-        <h2>Key screens</h2>
+        <h2>{{ t.keyScreens }}</h2>
         <div class="screens">
           @for (screen of project.screens; track screen.caption) {
             <ng-container *ngTemplateOutlet="shot; context: { $implicit: screen }" />
@@ -371,11 +368,11 @@
       </section>
 
       <section class="block">
-        <h2>Going live</h2>
-        <p>The path to Google Play, and where each step stands.</p>
+        <h2>{{ t.goingLive }}</h2>
+        <p>{{ t.goingLiveIntro }}</p>
         <div class="grid grid--3">
           @for (item of project.launch; track item.step) {
-            <article class="card" [class.card--active]="item.status === 'Next'">
+            <article class="card" [class.card--active]="item.status === t.statusNext">
               <span class="label">{{ item.status }}</span>
               <h3>{{ item.step }}</h3>
               <p>{{ item.text }}</p>
@@ -385,10 +382,10 @@
       </section>
 
       <section class="block">
-        <h2>Roadmap</h2>
+        <h2>{{ t.roadmap }}</h2>
         <div class="grid grid--4">
           @for (step of project.roadmap; track step.phase) {
-            <article class="card" [class.card--active]="step.status === 'In progress'">
+            <article class="card" [class.card--active]="step.status === t.statusInProgress">
               <span class="label">{{ step.phase }} · {{ step.status }}</span>
               <h3>{{ step.title }}</h3>
               <ul class="list list--compact">
@@ -409,7 +406,7 @@
   <section role="tabpanel" id="panel-architecture" aria-labelledby="tab-architecture" tabindex="-1">
     <div class="tab-body">
       <section class="block">
-        <h2>System overview</h2>
+        <h2>{{ common.systemOverview }}</h2>
         <p>{{ project.architectureIntro }}</p>
         <div class="chips-wrapper">
           @for (tech of project.techStack; track tech) {
@@ -417,46 +414,45 @@
           }
         </div>
 
-        <div class="c4" aria-label="Container diagram: all data stays on the device">
+        <div class="c4" [attr.aria-label]="t.diagramLabel">
           <div class="c4__actor">
-            <strong>Patient</strong>
-            <span>Manages and follows a treatment plan</span>
+            <strong>{{ t.patient.title }}</strong>
+            <span>{{ t.patient.text }}</span>
           </div>
           <div class="c4__device">
-            <span class="label">DoseMemo mobile app · all data on the device</span>
+            <span class="label">{{ t.device }}</span>
             <div class="c4__box">
-              <strong>Angular 21 + Ionic SPA</strong>
-              <span>Today view, forms, Signals state. Rule engine runs here, fully offline.</span>
+              <strong>{{ t.spa.title }}</strong>
+              <span>{{ t.spa.text }}</span>
             </div>
-            <span class="c4__arrow">calls plugins ↓</span>
+            <span class="c4__arrow">{{ t.callsPlugins }} ↓</span>
             <div class="c4__box">
-              <strong>Capacitor native bridge</strong>
-              <span>Notifications, storage, biometrics</span>
+              <strong>{{ t.bridge.title }}</strong>
+              <span>{{ t.bridge.text }}</span>
             </div>
-            <span class="c4__arrow">reads and writes ↓</span>
+            <span class="c4__arrow">{{ t.readsWrites }} ↓</span>
             <div class="c4__box c4__box--db">
-              <strong>Encrypted SQLite</strong>
-              <span>Medications, regimens, dose history, settings. Source of truth.</span>
+              <strong>{{ t.database.title }}</strong>
+              <span>{{ t.database.text }}</span>
             </div>
           </div>
           <div class="c4__external">
             <div class="c4__box c4__box--ext">
-              <strong>OS notifications</strong>
-              <span>Show reminders, return Taken / Snooze / Skip</span>
+              <strong>{{ t.osNotifications.title }}</strong>
+              <span>{{ t.osNotifications.text }}</span>
             </div>
             <div class="c4__box c4__box--ext">
-              <strong>EMA API (later)</strong>
-              <span>Optional lookup; search term only</span>
+              <strong>{{ t.ema.title }}</strong>
+              <span>{{ t.ema.text }}</span>
             </div>
           </div>
         </div>
       </section>
 
       <section class="block">
-        <h2>Layers</h2>
+        <h2>{{ common.layers }}</h2>
         <p>
-          Everything the app decides lives in the domain layer, so it can be tested without a
-          device.
+          {{ t.layersIntro }}
         </p>
         <div class="layers">
           @for (layer of project.layers; track layer.name) {
@@ -469,12 +465,8 @@
       </section>
 
       <section class="block">
-        <h2>Rule engine</h2>
-        <p>
-          The engine separates <strong>what</strong> is taken (the medication) from
-          <strong>when</strong> it may or should be taken (the regimen). A regimen is built from
-          composable parts, not one rule type per case.
-        </p>
+        <h2>{{ t.ruleEngine }}</h2>
+        <p [innerHTML]="t.ruleEngineIntro"></p>
         <pre class="code"><code>{{ project.regimenModel }}</code></pre>
 
         <div class="grid grid--2">
@@ -488,20 +480,18 @@
 
         <div class="grid grid--2">
           <article class="card">
-            <h3>Dose lifecycle</h3>
+            <h3>{{ t.lifecycle }}</h3>
             <div class="lifecycle">
               @for (state of project.lifecycle; track state; let first = $first) {
                 <span class="state" [class.state--start]="first">{{ state }}</span>
               }
             </div>
             <p>
-              Missed is set automatically after the tolerance window. Taken can be undone, which
-              also restores stock. Before a PRN dose is logged, the engine checks the daily maximum
-              and minimum gap and warns instead of silently allowing an overdose.
+              {{ t.lifecycleText }}
             </p>
           </article>
           <article class="card">
-            <h3>Events that force a re-plan</h3>
+            <h3>{{ t.replan }}</h3>
             <ul class="list list--compact">
               @for (event of project.replanEvents; track event) {
                 <li>{{ event }}</li>
@@ -512,10 +502,9 @@
       </section>
 
       <section class="block">
-        <h2>Designing for unreliable notifications</h2>
+        <h2>{{ t.notifications }}</h2>
         <p>
-          OS alarms are far more dependable than background JavaScript, but not guaranteed on every
-          device. The design assumes failure modes and tests for them.
+          {{ t.notificationsIntro }}
         </p>
         <ul class="list">
           @for (item of project.notifications; track item) {
@@ -525,7 +514,7 @@
       </section>
 
       <section class="block">
-        <h2>Privacy and security</h2>
+        <h2>{{ t.privacy }}</h2>
         <div class="grid grid--4">
           @for (item of project.privacy; track item.title) {
             <article class="card">
@@ -537,7 +526,7 @@
       </section>
 
       <section class="block">
-        <h2>Where the code is today</h2>
+        <h2>{{ t.codeToday }}</h2>
         <div class="grid grid--2">
           @for (item of project.currentState; track item.label) {
             <article class="card">
@@ -549,10 +538,10 @@
       </section>
 
       <section class="block">
-        <h2>Release and validation</h2>
+        <h2>{{ t.release }}</h2>
         <div class="grid grid--2">
           <article class="card">
-            <h3>Google Play path</h3>
+            <h3>{{ t.playPath }}</h3>
             <ol class="list list--compact">
               @for (step of project.release; track step) {
                 <li>{{ step }}</li>
@@ -560,7 +549,7 @@
             </ol>
           </article>
           <article class="card">
-            <h3>How it is validated</h3>
+            <h3>{{ t.validated }}</h3>
             <ol class="list list--compact">
               @for (goal of project.betaGoals; track goal) {
                 <li>{{ goal }}</li>
@@ -571,13 +560,13 @@
       </section>
 
       <section class="block">
-        <h2>Risks and how I plan for them</h2>
+        <h2>{{ t.risks }}</h2>
         <div class="table-wrap">
           <table>
             <thead>
               <tr>
-                <th>Risk</th>
-                <th>Plan</th>
+                <th>{{ t.risk }}</th>
+                <th>{{ t.plan }}</th>
               </tr>
             </thead>
             <tbody>

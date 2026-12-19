@@ -1,6 +1,9 @@
 import { inject } from '@angular/core';
 import { ActivatedRouteSnapshot, RedirectCommand, Router, Routes } from '@angular/router';
+import { UI } from './i18n/ui';
 import { Home } from './pages/home/home';
+
+const { routes: t } = UI;
 
 // Each page sets `title` and `data.description`; services/seo.ts turns them into the
 // description, canonical and social preview tags of the prerendered HTML.
@@ -8,21 +11,19 @@ export const routes: Routes = [
   {
     path: '',
     component: Home,
-    title: 'Mădălina-Eleonora Gheorghe | UX & Product Transition',
+    title: t.home.title,
     data: {
-      description:
-        'Portfolio of Mădălina-Eleonora Gheorghe, a UX-focused digital professional in transition, learning product strategy, design thinking, and business-aligned digital delivery.',
+      description: t.home.description,
     },
   },
   {
     path: 'work-experience',
     loadComponent: () =>
       import('./pages/work-experience/work-experience').then((m) => m.WorkExperience),
-    title: 'Work Experience | Mădălina-Eleonora Gheorghe',
+    title: t.experience.title,
     data: {
-      breadcrumb: 'Work Experience',
-      description:
-        'Roles and assignments at SS&C Technologies, Cognizant, Deloitte Digital, IBM and Renault Group: what I built, the technologies and the impact.',
+      breadcrumb: t.experience.breadcrumb,
+      description: t.experience.description,
     },
   },
   {
@@ -33,7 +34,7 @@ export const routes: Routes = [
     loadComponent: () => import('./pages/work-experience/job/job').then((m) => m.Job),
     title: async (route) => {
       const job = (await import('./pages/work-experience/jobs')).findJob(route.params['company']);
-      return `${job?.role} at ${job?.company} | Mădălina-Eleonora Gheorghe`;
+      return job ? t.job.title(job.role, job.company) : '';
     },
     resolve: {
       breadcrumb: async (route: ActivatedRouteSnapshot) => {
@@ -50,53 +51,55 @@ export const routes: Routes = [
         if (!job) {
           return '';
         }
-        const projects = `${job.assignments.length} ${job.assignments.length === 1 ? 'project' : 'projects'}`;
-        return `${job.role} at ${job.company}, ${job.start} – ${job.end}: ${projects}, built with ${job.techStack.slice(0, 5).join(', ')}.`;
+        return t.job.description(
+          job.role,
+          job.company,
+          job.start,
+          job.end,
+          job.assignments.length,
+          job.techStack.slice(0, 5).join(', '),
+        );
       },
     },
-    data: { breadcrumbParent: { label: 'Work Experience', link: '/work-experience' } },
+    data: { breadcrumbParent: { label: t.experience.breadcrumb, link: '/work-experience' } },
   },
   {
     path: 'reviews',
     loadComponent: () => import('./pages/reviews/reviews').then((m) => m.Reviews),
-    title: 'Reviews | Mădălina-Eleonora Gheorghe',
+    title: t.reviews.title,
     data: {
-      breadcrumb: 'Reviews',
-      description:
-        'Recommendations from tech leads, managers and clients, searchable by company, domain and year.',
+      breadcrumb: t.reviews.breadcrumb,
+      description: t.reviews.description,
     },
   },
   {
     path: 'projects',
     loadComponent: () => import('./pages/projects/projects').then((m) => m.Projects),
-    title: 'Projects & Case Studies | Mădălina-Eleonora Gheorghe',
+    title: t.projects.title,
     data: {
-      breadcrumb: 'Projects',
-      description:
-        'Product case studies, thesis projects and hackathon prototypes by Mădălina-Eleonora Gheorghe: the problems, decisions and architecture.',
+      breadcrumb: t.projects.breadcrumb,
+      description: t.projects.description,
     },
   },
   {
     path: 'projects/dosememo',
     loadComponent: () => import('./pages/dosememo/dosememo').then((m) => m.DoseMemo),
-    title: 'DoseMemo: medication scheduling for complex treatment plans',
+    title: t.dosememo.title,
     data: {
       breadcrumb: 'DoseMemo',
-      breadcrumbParent: { label: 'Projects', link: '/projects' },
-      description:
-        'DoseMemo is an offline-first, privacy-first medication app for treatment plans that a simple daily reminder cannot handle. Product case study and architecture.',
+      breadcrumbParent: { label: t.projects.breadcrumb, link: '/projects' },
+      description: t.dosememo.description,
     },
   },
   {
     path: 'projects/knownstate',
     loadComponent: () => import('./pages/knownstate/knownstate').then((m) => m.Knownstate),
-    title: 'Knownstate: one place to follow 18 projects',
+    title: t.knownstate.title,
     data: {
       breadcrumb: 'Knownstate',
       noEmployer: true,
-      breadcrumbParent: { label: 'Projects', link: '/projects' },
-      description:
-        'Knownstate is a status hub for following many projects at once: releases, tickets, pull requests, environments and blockers in one place.',
+      breadcrumbParent: { label: t.projects.breadcrumb, link: '/projects' },
+      description: t.knownstate.description,
     },
   },
   // Addresses from before the renames (14 and 16 December 2026) keep working.
@@ -108,48 +111,46 @@ export const routes: Routes = [
     path: 'projects/waffic',
     loadComponent: () =>
       import('./pages/project-case-study/project-case-study').then((m) => m.ProjectCaseStudy),
-    title: 'Waffic: weather and traffic in one web app | Bachelor’s thesis',
+    title: t.waffic.title,
     data: {
       breadcrumb: 'Waffic',
-      breadcrumbParent: { label: 'Projects', link: '/projects' },
+      breadcrumbParent: { label: t.projects.breadcrumb, link: '/projects' },
       caseStudy: 'waffic',
-      description:
-        'Waffic, my bachelor’s thesis (2018): a Vue.js web app showing a driving route with live weather at the start and destination.',
+      description: t.waffic.description,
     },
   },
   {
     path: 'projects/university-rating',
     loadComponent: () =>
       import('./pages/project-case-study/project-case-study').then((m) => m.ProjectCaseStudy),
-    title: 'UniversityRating: university reviews with AI moderation | Master’s thesis',
+    title: t.universityRating.title,
     data: {
       breadcrumb: 'UniversityRating',
-      breadcrumbParent: { label: 'Projects', link: '/projects' },
+      breadcrumbParent: { label: t.projects.breadcrumb, link: '/projects' },
       caseStudy: 'university-rating',
-      description:
-        'UniversityRating, my master’s thesis (2020): an Angular platform for comparing Romanian universities, with reviews moderated by sentiment analysis.',
+      description: t.universityRating.description,
     },
   },
   {
     path: 'projects/dosememo/privacy',
     loadComponent: () =>
       import('./pages/dosememo-legal/dosememo-legal').then((m) => m.DoseMemoLegal),
-    title: 'DoseMemo privacy policy',
+    title: t.privacy.title,
     data: {
-      breadcrumb: 'DoseMemo privacy policy',
+      breadcrumb: t.privacy.title,
       document: 'privacy',
-      description: 'Privacy policy of the DoseMemo medication app.',
+      description: t.privacy.description,
     },
   },
   {
     path: 'projects/dosememo/terms',
     loadComponent: () =>
       import('./pages/dosememo-legal/dosememo-legal').then((m) => m.DoseMemoLegal),
-    title: 'DoseMemo terms of use',
+    title: t.terms.title,
     data: {
-      breadcrumb: 'DoseMemo terms of use',
+      breadcrumb: t.terms.title,
       document: 'terms',
-      description: 'Terms of use of the DoseMemo medication app.',
+      description: t.terms.description,
     },
   },
   // `/404` is prerendered to 404/index.html and copied to 404.html (scripts/copy-404.mjs), which
@@ -157,7 +158,7 @@ export const routes: Routes = [
   ...['404', '**'].map((path) => ({
     path,
     loadComponent: () => import('./pages/not-found/not-found').then((m) => m.NotFound),
-    title: 'Page not found | Mădălina-Eleonora Gheorghe',
-    data: { breadcrumb: 'Page not found', noindex: true },
+    title: t.notFound.title,
+    data: { breadcrumb: t.notFound.breadcrumb, noindex: true },
   })),
 ];

@@ -6,6 +6,7 @@ import {
   input,
   output,
 } from '@angular/core';
+import { UI } from '../../i18n/ui';
 
 export interface Tab {
   /** Used in the URL fragment and in the element ids: tab-<id>, panel-<id>. */
@@ -44,7 +45,7 @@ export interface Tab {
 export class TabBar {
   readonly tabs = input.required<Tab[]>();
   readonly selected = input(0);
-  readonly label = input('Sections');
+  readonly label = input(UI.tabs.label);
   readonly selectedChange = output<number>();
 
   private readonly host = inject<ElementRef<HTMLElement>>(ElementRef);

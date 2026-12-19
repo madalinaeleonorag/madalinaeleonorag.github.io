@@ -1,5 +1,6 @@
 import { WORK_EXPERIENCE } from '../../database/experience';
 import { REVIEW_BY_ID } from '../../database/reviews';
+import { PRESENT } from '../../i18n/ui';
 import { IReview } from '../../interfaces/review';
 import { slugify } from '../../utils/slugify';
 
@@ -17,7 +18,7 @@ export const JOBS = WORK_EXPERIENCE.map((job) => {
     slug: slugify(job.company),
     start: job.startDate || job.assignments[0]?.startDate || '',
     end,
-    current: end === 'Present',
+    current: end === PRESENT,
     reviewCount: [...reviewIds].filter((id) => REVIEW_BY_ID[id]).length,
     // Distinct technologies across assignments, in order of first appearance.
     techStack: [...new Set(job.assignments.flatMap((assignment) => assignment.techStack ?? []))],

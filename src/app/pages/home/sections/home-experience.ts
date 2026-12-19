@@ -2,6 +2,7 @@ import { ChangeDetectionStrategy, Component } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { SvgIcon } from '../../../components/svg-icon/svg-icon';
 import { WORK_EXPERIENCE } from '../../../database/experience';
+import { PRESENT, UI } from '../../../i18n/ui';
 import { slugify } from '../../../utils/slugify';
 
 /** One card per employer, linking to that role's page, /work-experience/<slug>. */
@@ -13,6 +14,8 @@ import { slugify } from '../../../utils/slugify';
   styleUrl: './home-experience.scss',
 })
 export class HomeExperience {
+  protected readonly current = UI.experience.current;
+  protected readonly allExperience = UI.home.allExperience;
   readonly jobs = WORK_EXPERIENCE.map((job) => {
     const end = job.endDate || job.assignments[0]?.endDate;
     return {
@@ -22,7 +25,7 @@ export class HomeExperience {
       slug: slugify(job.company),
       start: job.startDate || job.assignments[0]?.startDate,
       end,
-      current: end === 'Present',
+      current: end === PRESENT,
     };
   });
 }

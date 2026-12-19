@@ -64,6 +64,11 @@
   overflow: hidden;
   isolation: isolate;
 
+  // Keeps the first line clear of the language and theme controls.
+  @media (max-width: $breakpoint-md) {
+    padding-top: calc(var(--controls-top) + var(--rail-width) + 1rem);
+  }
+
   h1 {
     margin-top: 0.25rem;
   }
@@ -307,7 +312,8 @@
 
   @media (min-width: $breakpoint-md + 1) {
     top: 50%;
-    right: clamp(0.5rem, 1vw, 1rem);
+    right: var(--rail-right);
+    width: var(--rail-width);
     transform: translateY(-50%);
     padding: 0.4rem;
     border-radius: 999px;

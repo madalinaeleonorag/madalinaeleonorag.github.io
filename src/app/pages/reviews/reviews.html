@@ -1,31 +1,34 @@
 <header class="reviews-header">
-  <h1>Recommendations &amp; Reviews</h1>
+  <h1>{{ t.title }}</h1>
+  @if (t.translated) {
+    <p class="translated-note">{{ t.translated }}</p>
+  }
   @if (assignment(); as current) {
     <p class="assignment-filter">
-      Showing reviews for <strong>{{ current.title }}</strong
+      {{ t.showingFor }} <strong>{{ current.title }}</strong
       >.
       <button type="button" class="link-button" (click)="showAllAssignments()">
-        Show all reviews
+        {{ t.showAll }}
       </button>
     </p>
   }
 </header>
 
-<form class="filters" role="search" aria-label="Filter reviews" (submit)="$event.preventDefault()">
+<form class="filters" role="search" [attr.aria-label]="t.filterLabel" (submit)="$event.preventDefault()">
   <label class="field field--search">
-    <span class="field__label">Search</span>
+    <span class="field__label">{{ t.search }}</span>
     <input
       type="search"
-      placeholder="Name or words in the review"
+      [placeholder]="t.searchHint"
       [value]="searchTerm()"
       (input)="searchTerm.set(valueOf($event))"
     />
   </label>
 
   <label class="field">
-    <span class="field__label">Domain</span>
+    <span class="field__label">{{ t.domain }}</span>
     <select (change)="selectedCategory.set(valueOf($event))">
-      <option value="">All domains</option>
+      <option value="">{{ t.allDomains }}</option>
       @for (category of categories; track category) {
         <option [value]="category" [selected]="category === selectedCategory()">
           {{ category }}
@@ -35,9 +38,9 @@
   </label>
 
   <label class="field">
-    <span class="field__label">Company</span>
+    <span class="field__label">{{ t.company }}</span>
     <select (change)="selectedCompany.set(valueOf($event))">
-      <option value="">All companies</option>
+      <option value="">{{ t.allCompanies }}</option>
       @for (company of companies; track company) {
         <option [value]="company" [selected]="company === selectedCompany()">{{ company }}</option>
       }
@@ -45,9 +48,9 @@
   </label>
 
   <label class="field">
-    <span class="field__label">From</span>
+    <span class="field__label">{{ t.from }}</span>
     <select (change)="fromYear.set(valueOf($event))">
-      <option value="">Any year</option>
+      <option value="">{{ t.anyYear }}</option>
       @for (year of years; track year) {
         <option [value]="year" [selected]="year === fromYear()">{{ year }}</option>
       }
@@ -55,9 +58,9 @@
   </label>
 
   <label class="field">
-    <span class="field__label">To</span>
+    <span class="field__label">{{ t.to }}</span>
     <select (change)="toYear.set(valueOf($event))">
-      <option value="">Any year</option>
+      <option value="">{{ t.anyYear }}</option>
       @for (year of years; track year) {
         <option [value]="year" [selected]="year === toYear()">{{ year }}</option>
       }
@@ -67,12 +70,10 @@
 
 <div class="results-bar">
   <p class="results-count" aria-live="polite">
-    Showing {{ filteredReviews().length }} of {{ reviewsForAssignment().length }} review{{
-      reviewsForAssignment().length === 1 ? '' : 's'
-    }}
+    {{ t.count(filteredReviews().length, reviewsForAssignment().length) }}
   </p>
   @if (hasFilters()) {
-    <button type="button" class="btn-secondary" (click)="clearFilters()">Clear filters</button>
+    <button type="button" class="btn-secondary" (click)="clearFilters()">{{ t.clear }}</button>
   }
 </div>
 
@@ -86,6 +87,6 @@
       [searchTerm]="searchTerm()"
     />
   } @empty {
-    <p class="empty">No reviews match these filters.</p>
+    <p class="empty">{{ t.empty }}</p>
   }
 </div>
