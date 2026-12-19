@@ -1,0 +1,24 @@
+{
+  "routes": {
+    "/ro": {},
+    "/ro/404": {},
+    "/ro/projects": {},
+    "/ro/projects/dosememo": {},
+    "/ro/projects/dosememo/privacy": {},
+    "/ro/projects/dosememo/terms": {},
+    "/ro/projects/dosesync": {},
+    "/ro/projects/dosesync/privacy": {},
+    "/ro/projects/dosesync/terms": {},
+    "/ro/projects/knownstate": {},
+    "/ro/projects/platform-hub": {},
+    "/ro/projects/university-rating": {},
+    "/ro/projects/waffic": {},
+    "/ro/reviews": {},
+    "/ro/work-experience": {},
+    "/ro/work-experience/cognizant": {},
+    "/ro/work-experience/deloitte-digital": {},
+    "/ro/work-experience/ibm": {},
+    "/ro/work-experience/renault-group": {},
+    "/ro/work-experience/ssandc-technologies": {}
+  }
+}
