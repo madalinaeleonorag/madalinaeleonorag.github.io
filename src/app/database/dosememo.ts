@@ -401,7 +401,7 @@ export const DOSEMEMO = {
     {
       decision: 'Free, with no ads and no in-app purchases',
       why: 'The gaps found in the research were paywalls and data deals. Google Play does not let a free app become paid later, which fits.',
-      tradeoff: 'Costs are the author’s; donations may come later.',
+      tradeoff: 'Costs are the author’s. There is no donation button in the app.',
     },
     {
       decision: 'Renamed from DoseSync to DoseMemo',
@@ -414,9 +414,9 @@ export const DOSEMEMO = {
   launch: [
     { step: 'Built and used daily', status: 'Done', text: 'Used every day on my own Android phone since November 2026, with my real plan. Declared ready for production on 14 December 2026.' },
     { step: 'Release build', status: 'Done', text: 'Signed Android App Bundle, app icon, store graphics, privacy policy and terms published on this site. Builds run by hand in GitHub Actions.' },
-    { step: 'Play Console', status: 'Next', text: 'Developer account (Google may ask for an organization account for health apps, to be confirmed first), store listing in English and Romanian (drafted), the data safety form (“no data collected”) and the health apps declaration.' },
-    { step: 'Closed test', status: 'Next', text: 'Needed with a personal account: Google asks new ones to keep 12 testers opted in for 14 days. I would invite 20 to 25 people (friends, former colleagues, privacy and chronic-illness communities) so that 12 stay; they only need to install the app and keep it.' },
-    { step: 'Production access', status: 'Later', text: 'Apply after the 14 days, answering “what did you learn?” from the changelog. Testers keep the same app and get updates.' },
+    { step: 'Play Console', status: 'Next', text: 'An organization developer account: Google Play support confirmed that medical apps need one, and medication reminders are listed under Medical. It will be a sole trader (PFA) with a D-U-N-S number. Then the store listing in English and Romanian (drafted), the data safety form (“no data collected”) and the health apps declaration.' },
+    { step: 'Closed test', status: 'Next', text: 'Google’s rule of 12 testers for 14 days is written for personal accounts, so it should not apply to an organization one. A short test with friends and former colleagues is still useful to check battery settings on other phone brands.' },
+    { step: 'Production access', status: 'Later', text: 'Release to production once the account is verified. Anyone who tested the app keeps it and gets updates.' },
     { step: 'Public on Google Play', status: 'Later', text: 'Then home-screen widgets, iOS, and, after a privacy review, optional cloud backup and caregiver sharing.' },
   ],
 
@@ -604,7 +604,7 @@ type Recurrence =
   release: [
     'Build the Android App Bundle with Android Studio and Capacitor.',
     'Complete the Play Console data safety form and publish a privacy policy.',
-    'Meet Google Play’s production rules: for a personal developer account, a closed test with at least 12 testers for 14 days.',
+    'Publish from an organization developer account, which Google requires for medical apps; for a personal account the rule would be a closed test with at least 12 testers for 14 days.',
     'Answer the production-access questions from the changelog of changes made from real use.',
   ],
 
@@ -622,7 +622,7 @@ type Recurrence =
       risk: 'Rule builder too complex for non-technical users',
       plan: 'Only the essentials open by default, a live month preview, and a plain-language summary of each rule ("Every day from October to March at lunch, with food")',
     },
-    { risk: 'Google Play’s 12-tester rule for personal accounts', plan: 'A short closed test with people who keep the app installed for 14 days, or an organization account' },
+    { risk: 'Google Play requires an organization account for medical apps', plan: 'A sole trader (PFA) with a D-U-N-S number, set up before the account is opened' },
     { risk: 'Scope creep', plan: 'Anti-feature list; MVP 0 and MVP 1 split' },
     { risk: 'Medical-information liability', plan: 'Official sources only, no advice, clear disclaimers' },
   ],

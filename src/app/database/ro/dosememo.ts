@@ -392,7 +392,7 @@ export const DOSEMEMO = {
     {
       decision: 'Gratuită, fără reclame și fără achiziții în aplicație',
       why: 'Lipsurile găsite în cercetare erau abonamentele și înțelegerile pe date. Google Play nu permite ca o aplicație gratuită să devină ulterior plătită, ceea ce se potrivește.',
-      tradeoff: 'Costurile sunt suportate de mine; donațiile ar putea veni mai târziu.',
+      tradeoff: 'Costurile sunt suportate de mine. Aplicația nu are buton de donații.',
     },
     {
       decision: 'Redenumită din DoseSync în DoseMemo',
@@ -404,9 +404,9 @@ export const DOSEMEMO = {
   launch: [
     { step: 'Construită și folosită zilnic', status: 'Gata', text: 'Folosită în fiecare zi pe telefonul meu Android din noiembrie 2026, cu tratamentul meu real. Declarată pregătită pentru producție pe 14 decembrie 2026.' },
     { step: 'Versiunea de lansare', status: 'Gata', text: 'Android App Bundle semnat, pictograma aplicației, grafica pentru magazin, politica de confidențialitate și termenii publicate pe acest site. Versiunile se construiesc la cerere în GitHub Actions.' },
-    { step: 'Play Console', status: 'Urmează', text: 'Contul de dezvoltator (Google poate cere un cont de organizație pentru aplicații de sănătate, de confirmat întâi), prezentarea din magazin în engleză și română (schițată), formularul de siguranță a datelor („nu se colectează date”) și declarația pentru aplicații de sănătate.' },
-    { step: 'Test închis', status: 'Urmează', text: 'Necesar pentru un cont personal: Google le cere conturilor noi să aibă 12 testeri înscriși timp de 14 zile. Aș invita 20–25 de persoane (prieteni, foști colegi, comunități pentru confidențialitate și boli cronice) ca să rămână 12; trebuie doar să instaleze aplicația și să o păstreze.' },
-    { step: 'Acces la producție', status: 'Mai târziu', text: 'Cererea după cele 14 zile, cu răspunsul la „ce ai învățat?” din jurnalul de modificări. Testerii păstrează aceeași aplicație și primesc actualizări.' },
+    { step: 'Play Console', status: 'Urmează', text: 'Un cont de dezvoltator de organizație: echipa Google Play a confirmat că aplicațiile medicale au nevoie de unul, iar mementourile pentru medicamente sunt trecute la Medical. Va fi o PFA cu număr D-U-N-S. Apoi prezentarea din magazin în engleză și română (schițată), formularul de siguranță a datelor („nu se colectează date”) și declarația pentru aplicații de sănătate.' },
+    { step: 'Test închis', status: 'Urmează', text: 'Regula Google de 12 testeri timp de 14 zile e scrisă pentru conturile personale, deci n-ar trebui să se aplice unui cont de organizație. Un test scurt cu prieteni și foști colegi rămâne util pentru setările de baterie de pe alte mărci de telefoane.' },
+    { step: 'Acces la producție', status: 'Mai târziu', text: 'Lansarea în producție după verificarea contului. Cine a testat aplicația o păstrează și primește actualizări.' },
     { step: 'Publică pe Google Play', status: 'Mai târziu', text: 'Apoi widgeturi pe ecranul principal, iOS și, după o analiză de confidențialitate, copii opționale în cloud și acces pentru îngrijitori.' },
   ],
 
@@ -592,7 +592,7 @@ type Recurrence =
   release: [
     'Construirea Android App Bundle cu Android Studio și Capacitor.',
     'Completarea formularului de siguranță a datelor din Play Console și publicarea unei politici de confidențialitate.',
-    'Respectarea regulilor de producție Google Play: pentru un cont personal de dezvoltator, un test închis cu cel puțin 12 testeri, timp de 14 zile.',
+    'Publicarea dintr-un cont de dezvoltator de organizație, cerut de Google pentru aplicațiile medicale; pentru un cont personal regula ar fi un test închis cu cel puțin 12 testeri, timp de 14 zile.',
     'Răspunsul la întrebările pentru accesul la producție, din jurnalul schimbărilor venite din folosirea reală.',
   ],
 
@@ -610,7 +610,7 @@ type Recurrence =
       risk: 'Configurarea regulilor este prea complexă pentru utilizatorii fără cunoștințe tehnice',
       plan: 'Doar esențialul este deschis inițial, previzualizarea lunii pe loc și un rezumat al fiecărei reguli în cuvinte simple („În fiecare zi, din octombrie până în martie, la prânz, cu mâncare”)',
     },
-    { risk: 'Regula Google Play a celor 12 testeri pentru conturi personale', plan: 'Un test închis scurt, cu persoane care păstrează aplicația instalată 14 zile, sau un cont de organizație' },
+    { risk: 'Google Play cere un cont de organizație pentru aplicațiile medicale', plan: 'O PFA cu număr D-U-N-S, înființată înainte de deschiderea contului' },
     { risk: 'Extinderea necontrolată a proiectului', plan: 'O listă de funcții excluse; separarea între MVP 0 și MVP 1' },
     { risk: 'Răspunderea pentru informații medicale', plan: 'Doar surse oficiale, fără sfaturi, cu avertismente clare' },
   ],
