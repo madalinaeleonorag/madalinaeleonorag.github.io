@@ -17,8 +17,7 @@ export interface LegalDocument {
 
 export type LegalDocumentId = 'privacy' | 'terms';
 
-export const LEGAL_UPDATED = '2026-12-14';
-export const SOURCE_URL = 'https://github.com/madalinaeleonorag/DoseMemo';
+export const LEGAL_UPDATED = '2026-12-22';
 export const COPYRIGHT = '© 2026 Mădălina-Eleonora Gheorghe';
 const CONTACT = 'madalinaeleonora.gheorghe@gmail.com';
 
@@ -219,8 +218,7 @@ const termsEn: LegalDocument = {
     {
       heading: 'Copyright and open-source components',
       paragraphs: [
-        `${COPYRIGHT}. DoseMemo is free software: its source code is published under the GNU General Public License, version 3 or (at your option) any later version (GPL-3.0-or-later). You may use, study, share and change it under that license; anything built on it must stay under the same license.`,
-        'The DoseMemo name and logo are not covered by that license and may not be used for other apps without permission.',
+        `${COPYRIGHT}. All rights reserved. DoseMemo is free to use. Its source code is not published, and the app, its code, name and logo may not be copied, changed, redistributed or used for other apps without permission.`,
         'DoseMemo includes open-source components, each used under its own license. The list and license texts are in the app under Settings → Privacy and terms → Open-source licenses.',
         'The medicine names suggested in the editor come from the European Medicines Agency (EMA), Article 57 product data (https://www.ema.europa.eu/en/human-regulatory-overview/post-authorisation/data-medicines-iso-idmp-standards-post-authorisation/public-data-article-57-database), reused as EMA allows with EMA acknowledged as the source. Only names and active substances are included. EMA does not guarantee that the list is complete, accurate or up to date; always check the name against your box or prescription.',
       ],
@@ -296,8 +294,7 @@ const termsRo: LegalDocument = {
     {
       heading: 'Drepturi de autor și componente open-source',
       paragraphs: [
-        `${COPYRIGHT}. DoseMemo este software liber: codul sursă este publicat sub Licența Publică Generală GNU, versiunea 3 sau (la alegerea ta) orice versiune ulterioară (GPL-3.0-or-later). Îl poți folosi, studia, distribui și modifica în condițiile acestei licențe; orice lucrare construită pe baza lui trebuie să rămână sub aceeași licență.`,
-        'Numele și logoul DoseMemo nu sunt acoperite de această licență și nu pot fi folosite pentru alte aplicații fără permisiune.',
+        `${COPYRIGHT}. Toate drepturile rezervate. DoseMemo se folosește gratuit. Codul sursă nu este publicat, iar aplicația, codul, numele și logoul ei nu pot fi copiate, modificate, redistribuite sau folosite pentru alte aplicații fără permisiune.`,
         'DoseMemo include componente open-source, fiecare folosită conform propriei licențe. Lista și textele licențelor se află în aplicație, la Setări → Confidențialitate și termeni → Licențe open-source.',
         'Numele de medicamente sugerate în editor provin de la Agenția Europeană a Medicamentului (EMA), datele de produs „Article 57” (https://www.ema.europa.eu/en/human-regulatory-overview/post-authorisation/data-medicines-iso-idmp-standards-post-authorisation/public-data-article-57-database), reutilizate așa cum permite EMA, cu menționarea EMA ca sursă. Sunt incluse doar numele și substanțele active. EMA nu garantează că lista este completă, corectă sau actuală; verifică mereu numele cu cutia sau rețeta ta.',
       ],

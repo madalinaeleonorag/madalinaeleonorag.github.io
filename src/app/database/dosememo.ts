@@ -16,7 +16,6 @@ export const DOSEMEMO = {
   tagline: 'Offline-first · Privacy-first · Android (iOS later)',
   status: 'In daily use on my Android phone and ready for Google Play',
   techStack: ['Angular 21', 'Signals', 'Ionic', 'Capacitor', 'TypeScript', 'SQLCipher', 'Vitest'],
-  githubUrl: 'https://github.com/madalinaeleonorag/DoseMemo',
 
   // Screenshots use made-up demo medications, never real health data.
   hero: {

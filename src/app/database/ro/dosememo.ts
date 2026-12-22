@@ -14,7 +14,6 @@ export const DOSEMEMO = {
   tagline: 'Funcționează offline · Date private · Android (iOS mai târziu)',
   status: 'Folosită zilnic pe telefonul meu Android și pregătită pentru Google Play',
   techStack: ['Angular 21', 'Signals', 'Ionic', 'Capacitor', 'TypeScript', 'SQLCipher', 'Vitest'],
-  githubUrl: 'https://github.com/madalinaeleonorag/DoseMemo',
 
   hero: {
     image: 'dosememo/today.webp',
