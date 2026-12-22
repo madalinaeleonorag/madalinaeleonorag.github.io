@@ -15,7 +15,7 @@ export const KNOWNSTATE = {
   pages: [
     {
       title: 'Acasă',
-      text: 'Începe cu proiectele care au nevoie de cineva, cele mai grave primele, cu motivul și persoana care se ocupă. Alături sunt datele apropiate ale fiecărei versiuni. Proiectele fără probleme ocupă câte un rând.',
+      text: 'Începe cu proiectele care au nevoie de cineva, cele mai grave primele, cu motivul și persoana care se ocupă. Alături sunt etapa în care se află azi fiecare versiune, zilele libere din săptămâna asta și datele apropiate. Proiectele fără probleme ocupă câte un rând.',
     },
     {
       title: 'Săptămâna aceasta',
@@ -26,8 +26,12 @@ export const KNOWNSTATE = {
       text: 'Toate proiectele într-un tabel: responsabil, tichete de făcut, în lucru și în testare, starea fiecărui mediu și stadiul proiectului. Un rând deschis își arată blocajele. Testarea are coloana ei, pentru că acolo se adună tichetele când sunt puțini testeri.',
     },
     {
+      title: 'Echipe',
+      text: 'Cine are ce proiecte, cine face parte din fiecare echipă și ce rol are, și cum pot fi contactați. Fiecare proiect își arată echipa, iar tabelul de proiecte se poate filtra după ea.',
+    },
+    {
       title: 'Detaliile proiectului',
-      text: 'Tot ce ține de un proiect: stadiu și blocaje, pull requests și build-uri, linkurile fiecărui mediu, tichete cu filtre și ce a rămas pentru fiecare versiune, note de lansare, note pentru echipă și istoricul modificărilor, cu numele celui care le-a făcut.',
+      text: 'Tot ce ține de un proiect: stadiu și blocaje, pull requests și build-uri, ultimul tag, ce a intrat într-un branch și încă așteaptă să treacă în următorul, cine a lucrat la cod în ultimele 90 de zile, README-ul și folderul docs din repository, linkurile fiecărui mediu, tichete cu filtre și ce a rămas pentru fiecare versiune, note de lansare, note pentru echipă și istoricul modificărilor, cu numele celui care le-a făcut.',
     },
     {
       title: 'Medii',
@@ -35,7 +39,7 @@ export const KNOWNSTATE = {
     },
     {
       title: 'Versiuni',
-      text: 'Versiunile trecute, cea actuală și cele viitoare, cu note pentru fiecare proiect. Un calendar arată etapele și zilele libere din fiecare țară, iar un tabel dă datele exacte.',
+      text: 'Versiunile trecute, cea actuală și cele viitoare, cu note pentru fiecare proiect și tichetele fiecărei versiuni, cu lucrul nou separat de reparații. Un calendar arată etapele și zilele libere din fiecare țară, iar un tabel dă datele exacte.',
     },
     {
       title: 'Ghiduri',
@@ -55,7 +59,7 @@ export const KNOWNSTATE = {
     },
     {
       title: 'Căutare și aspect',
-      text: 'O singură căutare acoperă proiecte, tichete, versiuni și ghiduri. Designul se inspiră din terminale și editoare de cod, cu o temă închisă și una deschisă.',
+      text: 'O singură căutare acoperă proiecte, echipe, tichete, versiuni, ghiduri și documentele fiecărui repository. Designul se inspiră din terminale și editoare de cod, cu o temă închisă și una deschisă.',
     },
   ],
   freshness:
@@ -95,6 +99,16 @@ export const KNOWNSTATE = {
       caption: 'Proiecte: toate într-un tabel. Rândul deschis arată ce îl blochează.',
     },
     {
+      image: 'knownstate/teams.webp',
+      alt: 'Pagina de echipe: trei echipe, fiecare cu oamenii și rolurile lor, cum pot fi contactați și proiectele lor, cu starea și mediile fiecăruia',
+      caption: 'Echipe: cine are ce, cine face parte și cum îi găsești.',
+    },
+    {
+      image: 'knownstate/code.webp',
+      alt: 'Codul unui proiect: ultimul commit, ultima versiune și ultimul tag, verificări, pull requests deschise, schimbări care așteaptă să treacă din develop în main și oamenii activi în ultimele 90 de zile',
+      caption: 'Codul unui proiect, cu ce mai așteaptă să treacă din develop în main.',
+    },
+    {
       image: 'knownstate/environments.webp',
       alt: 'Medii filtrate ca să arate doar problemele: un mediu de test cu un API lent, cu versiunea instalată și verificările recente ale fiecărui link',
       caption: 'Medii, doar cele cu probleme. Fiecare link își arată verificările recente.',
@@ -132,7 +146,7 @@ export const KNOWNSTATE = {
     {
       image: 'knownstate/search.webp',
       alt: 'Fereastra de căutare peste pagină, cu versiuni, ghiduri și proiecte în rezultate',
-      caption: 'Căutarea acoperă proiecte, tichete, versiuni și ghiduri, direct de la tastatură.',
+      caption: 'Căutarea acoperă proiecte, echipe, tichete, versiuni, ghiduri și documentele din repository, direct de la tastatură.',
     },
     {
       image: 'knownstate/home-light.webp',
@@ -233,6 +247,7 @@ export const KNOWNSTATE = {
     { part: 'Autentificare, roluri și istoric', state: 'Gata, autentificarea încercată doar cu un furnizor de test' },
     { part: 'Rezumat săptămânal pe Slack sau Teams', state: 'Gata, încă netrimis pe un canal real' },
     { part: 'Personalizare: aspect, nume, stări, câmpuri proprii și așezare', state: 'Gata, încercată cu proiecte demo' },
+    { part: 'Echipe, documentele din repository, schimbări care așteaptă între branch-uri, tichete pe versiune', state: 'Gata, partea de GitHub încercată pe repository-urile mele' },
     { part: 'Container pe care o companie îl poate instala', state: 'Scris, încă neconstruit și neinstalat' },
     { part: 'Mai multe conturi Jira și GitHub, câte unul pentru fiecare client', state: 'Planificat' },
   ],

@@ -16,7 +16,7 @@ export const KNOWNSTATE = {
   pages: [
     {
       title: 'Home',
-      text: 'Starts with the projects that need someone, the most serious first, with the reason and the person who has it. Next to them, the coming dates of every release. Healthy projects take one line each.',
+      text: 'Starts with the projects that need someone, the most serious first, with the reason and the person who has it. Next to them, the phase each release is in today, days off this week and the coming dates. Healthy projects take one line each.',
     },
     {
       title: 'This week',
@@ -27,8 +27,12 @@ export const KNOWNSTATE = {
       text: 'Every project in one table: owner, tickets to do, in progress and in testing, the state of each environment, and where the project stands. Opening a row shows its blockers. Testing has its own column, because that is where tickets pile up when there are few testers.',
     },
     {
+      title: 'Teams',
+      text: 'Who owns which projects, who is in each team and their role, and how to reach them. Every project shows its team, and the project table can be filtered by it.',
+    },
+    {
       title: 'Project details',
-      text: 'Everything about one project: status and blockers, pull requests and builds, the links of each environment, tickets with filters and what is left for each version, release notes, notes for the team, and a history of who changed what.',
+      text: 'Everything about one project: status and blockers, pull requests and builds, the latest tag, what is merged into one branch and still waits for the next, who was active on the code in the last 90 days, the README and docs folder of the repository, the links of each environment, tickets with filters and what is left for each version, release notes, notes for the team, and a history of who changed what.',
     },
     {
       title: 'Environments',
@@ -36,7 +40,7 @@ export const KNOWNSTATE = {
     },
     {
       title: 'Releases',
-      text: 'Past, current and next releases, with notes per project. A calendar shows the phases and the days off in each country, and a table gives the exact dates.',
+      text: 'Past, current and next releases, with notes per project and the tickets of each version, new work apart from fixes. A calendar shows the phases and the days off in each country, and a table gives the exact dates.',
     },
     {
       title: 'Guides',
@@ -56,7 +60,7 @@ export const KNOWNSTATE = {
     },
     {
       title: 'Search and look',
-      text: 'One search covers projects, tickets, releases and guides. The design borrows from terminals and code editors, with a dark and a light theme.',
+      text: 'One search covers projects, teams, tickets, releases, guides and the documents of each repository. The design borrows from terminals and code editors, with a dark and a light theme.',
     },
   ],
   freshness:
@@ -96,6 +100,16 @@ export const KNOWNSTATE = {
       caption: 'Projects: every project in one table. The open row shows what blocks it.',
     },
     {
+      image: 'knownstate/teams.webp',
+      alt: 'Teams page: three teams, each with its people and roles, how to reach them, and its projects with their state and environments',
+      caption: 'Teams: who owns what, who is in it, and how to reach them.',
+    },
+    {
+      image: 'knownstate/code.webp',
+      alt: 'The code of one project: last commit, latest release and tag, checks, open pull requests, changes waiting to move from develop to main, and the people active in the last 90 days',
+      caption: 'The code of one project, with what still waits to move from develop to main.',
+    },
+    {
       image: 'knownstate/environments.webp',
       alt: 'Environments filtered to show only problems: a test environment with a slow API, with the deployed version and the recent checks of each link',
       caption: 'Environments, filtered to problems only. Each link shows its recent checks.',
@@ -133,7 +147,7 @@ export const KNOWNSTATE = {
     {
       image: 'knownstate/search.webp',
       alt: 'Search window over the page, with releases, guides and projects in the results',
-      caption: 'Search covers projects, tickets, releases and guides, from the keyboard.',
+      caption: 'Search covers projects, teams, tickets, releases, guides and repository documents, from the keyboard.',
     },
     {
       image: 'knownstate/home-light.webp',
@@ -235,6 +249,7 @@ export const KNOWNSTATE = {
     { part: 'Sign-in, roles and history', state: 'Built, sign-in tried only with a test provider' },
     { part: 'Weekly summary to Slack or Teams', state: 'Built, not yet sent to a real channel' },
     { part: 'Customize: look, names, states, own fields and layout', state: 'Built, tried with demo projects' },
+    { part: 'Teams, repository documents, changes waiting between branches, tickets per version', state: 'Built, the GitHub parts tried on my own repositories' },
     { part: 'Container that a company can install', state: 'Written, not yet built or installed' },
     { part: 'Several Jira and GitHub accounts, one per client', state: 'Planned' },
   ],
