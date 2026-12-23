@@ -392,8 +392,8 @@
           AI-assisted refactoring, code reading and code review.
         </li>
         <li>
-          <span class="k">Leadership &amp; ways of working:</span> E2E delivery ownership, release scope
-          &amp; backlog ownership, Agile / Scrum, sprint planning, technical interviewing &amp; hiring input, cross-team mentoring,
+          <span class="k">Leadership &amp; ways of working:</span> E2E delivery ownership, backlog health
+          &amp; release support, Agile / Scrum, sprint planning, technical interviewing &amp; hiring input, cross-team mentoring,
           stakeholder communication, written technical documentation.
         </li>
         <li>
@@ -514,22 +514,24 @@
 
         <div class="proj">
           <div class="proj-header">
-            <span class="proj-name">Product ownership &amp; technical leadership</span>
+            <span class="proj-name">Backlog health, release support &amp; technical leadership</span>
             <span class="proj-meta">Sep 2026 – Present</span>
           </div>
           <div class="proj-what">
-            Alongside the code, I decide what the front-end products ship and when, and keep the
-            team&rsquo;s work moving across all of them.
+            Alongside the code, I keep the team&rsquo;s work moving across all the front-end
+            products: boards that match reality, blocked work turned into backend asks, and the
+            status the managers need for their release decisions.
           </div>
           <div class="tech">
-            <span class="k">Tools:</span> Release planning · Backlog refinement · Acceptance
+            <span class="k">Tools:</span> Release support · Backlog refinement · Acceptance
             criteria · Code review · Jira · GitHub · Stakeholder communication
           </div>
           <ul class="bullets">
             <li>
-              <strong>Set the scope of the January release</strong> across the front-end products:
-              what each one ships, the cut-off and the scope freeze, and the fix version on every
-              tested ticket.
+              <strong>Helped the managers prepare the January release</strong>: swept every
+              product&rsquo;s tickets against its pull requests and environments, set the right fix
+              version on tickets that had slipped in or out, and wrote the summaries their decisions
+              rested on.
             </li>
             <li>
               <strong>Wrote the rules the team works by.</strong> A tested ticket waits for QA
@@ -537,13 +539,13 @@
               at the cut-off instead of following every merge.
             </li>
             <li>
-              <strong>Turned blocked front-end work into precise backend asks</strong>: about
-              <strong>twenty</strong> tickets, each naming the missing endpoint, the contract gap or
+              <strong>Turned blocked front-end work into precise backend asks</strong>:
+              <strong>dozens</strong> of tickets, each naming the missing endpoint, the contract gap or
               the bug, so the backend could act on them without a meeting.
             </li>
             <li>
               <strong>Kept the boards true across the products</strong>: stale epics archived,
-              stories re-parented, duplicates closed, work handed out across the team, and a written
+              stories re-parented, duplicates closed, statuses wrong for months corrected, work handed out across the team, and a written
               handover before leave.
             </li>
             <li>
@@ -627,8 +629,8 @@
               part is what made it more than a tidiness argument.
             </li>
             <li>
-              The kit is <strong>33 components</strong> carrying
-              <strong>~1,050 tests</strong> between them, built over the life of the permissions
+              The kit is <strong>30+ components</strong> carrying
+              <strong>1,000+ tests</strong> between them, built over the life of the permissions
               platform and now being reconciled into one place rather than rewritten, merging
               duplicate types instead of importing them twice. The blocker was a dialog service
               referenced in <strong>60 files</strong> that everyone assumed was too entangled to
@@ -675,8 +677,8 @@
             </li>
             <li>
               A cleanup nobody enforces comes back, so the kit includes the tests that keep it true:
-              <strong>356 assertions</strong> that no stylesheet has reintroduced a colour literal
-              or reached into another application, and <strong>48</strong> checked against every
+              <strong>hundreds of assertions</strong> that no stylesheet has reintroduced a colour literal
+              or reached into another application, and <strong>dozens</strong> checked against every
               generated theme to catch a mistyped token name, which otherwise looks exactly like a
               deliberate fallback. Extracted five copy-pasted forks of the grid and layout SCSS into
               one framework-free published library and cut a remote&rsquo;s runtime entry bundle by
@@ -839,7 +841,7 @@
           </div>
           <ul class="bullets">
             <li>
-              <strong>Property editing across 1,191 configurations</strong>: secrets hidden, add
+              <strong>Property editing across more than a thousand configurations</strong>: secrets hidden, add
               and edit dialogs, moving a property to another management company, and guardrails in
               the dialogs that refuse invalid JSON and warn when a value names another environment,
               a tenant&rsquo;s app mode or a variant reference.
@@ -934,7 +936,7 @@
           <ul class="bullets">
             <li>
               Keep it releasing on <strong>every merge</strong> rather than on someone remembering:
-              <strong>19 OpenAPI specifications</strong> become
+              <strong>almost 20 OpenAPI specifications</strong> become
               <strong>four published packages</strong>, so no consumer waits on a manual publish.
             </li>
             <li>
