@@ -62,17 +62,17 @@ export const WORK_EXPERIENCE: IWorkExperience[] = [
       },
       {
   id: 'ssnc-product-leadership',
-  title: 'Product ownership & technical leadership',
+  title: 'Backlog health, release support & technical leadership',
   startDate: 'Sep 2026',
   endDate: 'Present',
-  techStack: ['Release Planning', 'Backlog Refinement', 'Acceptance Criteria', 'Code Review', 'Jira', 'GitHub', 'Stakeholder Communication', 'Mentoring'],
+  techStack: ['Release Support', 'Backlog Refinement', 'Acceptance Criteria', 'Code Review', 'Jira', 'GitHub', 'Stakeholder Communication', 'Mentoring'],
   summary:
-    'Alongside the code, I decide what the front-end products ship and when, and keep the team’s work moving across all of them.',
+    'Alongside the code, I keep the team’s work moving across all the front-end products: boards that match reality, blocked work turned into backend asks, and the status the managers need for their release decisions.',
   descriptionPoints: [
-    '<b>Set the scope of the January release</b> across the front-end products: what each one ships, the cut-off and the scope freeze, and the fix version on every tested ticket.',
+    '<b>Helped the managers prepare the January release</b>: swept every product’s tickets against its pull requests and environments, set the right fix version on tickets that had slipped in or out, and wrote the summaries their decisions rested on.',
     '<b>Wrote the rules the team works by.</b> A tested ticket waits for QA sign-off, nothing is Done until it reaches production, and the release branch is cut at the cut-off instead of following every merge.',
-    '<b>Turned blocked front-end work into precise backend asks</b>: about twenty tickets, each naming the missing endpoint, the contract gap or the bug, so the backend could act on them without a meeting.',
-    '<b>Kept the boards true across the products</b>: stale epics archived, stories re-parented, duplicates closed, work handed out across the team, and a written handover before leave.',
+    '<b>Turned blocked front-end work into precise backend asks</b>: dozens of tickets, each naming the missing endpoint, the contract gap or the bug, so the backend could act on them without a meeting.',
+    '<b>Kept the boards true across the products</b>: stale epics archived, stories re-parented, duplicates closed, statuses that had been wrong for months corrected, work handed out across the team, and a written handover before leave.',
     '<b>Review the team’s pull requests across the stack</b>, the lead’s and the backend services’ included: more than 60 since September.',
   ],
 },
@@ -99,7 +99,7 @@ export const WORK_EXPERIENCE: IWorkExperience[] = [
         descriptionPoints: [
           '<b>Moved the table filters into the table.</b> The problem was screen space: filters sat in a row of text boxes above the table and we needed those lines back for data, so the filter went into each column header instead. It touched every table in the application and all of it had to be retested, which is why I converted one table first and showed it working rather than asking for the change in the abstract. People liked it, and we agreed together to convert the rest.',
           '<b>The consolidation argument only became winnable once I measured it.</b> Six findings, all checkable by anyone who doubted me. Among them: seven components whose "simplified" forks were <i>larger</i> than the original; three pairs sitting byte-identical in different applications and kept in step by hand; and forks that had gained useful features and never sent them home, so one application was quietly holding a better version than the one everyone treated as canonical. That last part is what made it more than a tidiness argument.',
-          '<b>The kit is 33 components carrying ~1,050 tests between them</b> — built over the life of the permissions platform and now being reconciled into one place rather than rewritten, merging duplicate types instead of importing them twice. The blocker was a dialog service referenced in 60 files that everyone assumed was too entangled to touch; I split its generic half from its domain-coupled half and costed the migration at ten import lines, and that number is what got it agreed. Virtual scrolling started with the lead; I carried it into the other lists and trees across the estate that were large enough to need it.',
+          '<b>The kit is 30+ components carrying 1,000+ tests between them</b> — built over the life of the permissions platform and now being reconciled into one place rather than rewritten, merging duplicate types instead of importing them twice. The blocker was a dialog service referenced in 60 files that everyone assumed was too entangled to touch; I split its generic half from its domain-coupled half and costed the migration at ten import lines, and that number is what got it agreed. Virtual scrolling started with the lead; I carried it into the other lists and trees across the estate that were large enough to need it.',
           // Attribution, RECALL §6: the data grid was the lead's first version, written inside one
           // project; she is the person who moved it into its own library and built it up, and the tree
           // and the autocompletes are hers outright. All of this went missing when the old "personally
@@ -112,7 +112,7 @@ export const WORK_EXPERIENCE: IWorkExperience[] = [
           '<b>Since September the kit has been where new components land first</b>, then vendored into the applications that need them: a dialog the others are now built on, a rich-text editor, a segmented button toggle, a collapsible section, and a reorderable list that works from the keyboard. Clickable table rows became keyboard-operable the same way. In the permissions platform, renamed the 32 components it carries from their old prefix to the kit’s own, in three batches small enough to review.',
           '<b>Designed the one component the estate did not have</b>: inline-editable table cells. Nothing saves optimistically, so the table and the page can never disagree about a value. The input goes read-only rather than disabled while saving, because a disabled input drops focus and a rejected save would reopen with the caret nowhere useful. And a verdict arriving after the user has pressed Escape is discarded rather than applied to a field they have walked away from.',
           '<b>Migrated Angular Material M2 to M3 behind a two-layer token system, unprompted</b> — the lead and I improve the applications we work in whenever it can be done without breaking anything, so he saw this one after it was done. Every token falls back to a Material system property and then to a literal, because an application that has not installed a theme should still render correctly rather than render broken. 69 colour tokens mapped deliberately, including the families Material has no equivalent for.',
-          '<b>A cleanup nobody enforces comes back</b>, so the kit includes the tests that keep it true: 356 assertions that no stylesheet has reintroduced a colour literal or reached into another application, and 48 checked against every generated theme to catch a mistyped token name — which otherwise looks exactly like a deliberate fallback. Extracted five copy-pasted forks of the grid and layout SCSS into one framework-free published library, and cut a remote’s runtime entry bundle by 68.6% (508 kB to 160 kB).',
+          '<b>A cleanup nobody enforces comes back</b>, so the kit includes the tests that keep it true: hundreds of assertions that no stylesheet has reintroduced a colour literal or reached into another application, and dozens checked against every generated theme to catch a mistyped token name — which otherwise looks exactly like a deliberate fallback. Extracted five copy-pasted forks of the grid and layout SCSS into one framework-free published library, and cut a remote’s runtime entry bundle by 68.6% (508 kB to 160 kB).',
         ],
         stakeholderImpact:
           'Turned "our components have drifted" from a recurring complaint into a measured case with a costed migration path, and got a whole-application interface change agreed by building one working example instead of arguing for it.',
@@ -227,7 +227,7 @@ export const WORK_EXPERIENCE: IWorkExperience[] = [
         summary:
           'One place to browse and change the configuration of every application in every environment, replacing an older internal console and built to load inside the administrator panel as well as on its own. The lead set up the shell and the configuration list; I have built everything on top of them since.',
         descriptionPoints: [
-          '<b>Property editing across 1,191 configurations</b>: secrets hidden, add and edit dialogs, moving a property to another management company, and guardrails in the dialogs that refuse invalid JSON and warn when a value names another environment, a tenant’s app mode or a variant reference.',
+          '<b>Property editing across more than a thousand configurations</b>: secrets hidden, add and edit dialogs, moving a property to another management company, and guardrails in the dialogs that refuse invalid JSON and warn when a value names another environment, a tenant’s app mode or a variant reference.',
           '<b>Comparing environments</b>, with a show-only-differences view that knows which key names are environment-specific, plus the bulk tools the old console had: export, bulk edit or upload, copy from another environment, and key search.',
           '<b>An overview and keyboard use</b>, now in review: counts and an application-by-environment table on the home page, ⌘K to open any configuration, ⌘↵ to save, double-click a value to edit it.',
           '<b>Found the history feature broken on the backend before building on it.</b> Older properties returned a server error, because rows loaded by migration had no audit records; newer ones returned a 200 carrying truncated, invalid JSON from a serialisation cycle. Took history out of the interface until the backend can serve it, and filed twelve backend tickets covering these bugs and the gaps the console needs closed.',
@@ -286,7 +286,7 @@ export const WORK_EXPERIENCE: IWorkExperience[] = [
           'The typed client every application in the estate talks to the backend through, generated from OpenAPI specifications. The lead built it; I co-maintain it and run it day to day. Everyone builds against it, so when it stops, everyone stops.',
         descriptionPoints: [
           // 6 Nov 2026: 14 → 18, counted in openapi-specs/ on master.
-          '<b>Keep it releasing on every merge</b> rather than on someone remembering: 19 OpenAPI specifications become four published packages, so no consumer waits on a manual publish.',
+          '<b>Keep it releasing on every merge</b> rather than on someone remembering: almost 20 OpenAPI specifications become four published packages, so no consumer waits on a manual publish.',
           '<b>Added specifications and clients as new backend surface arrived</b>, including delegated access, device registration and the document designer’s service, audit service and refreshed the permissions, reporting and next-best-action specifications from the live services as they changed, keeping generated types consistent across every application that depends on them.',
         ],
       },

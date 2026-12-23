@@ -18,6 +18,6 @@ export const EXPERTISE = [
     title: 'Coordonare de produs și livrare',
     description:
       'Coordonez livrarea cu gândul la produs și fac legătura între inginerie, design și stakeholderi, ca munca complexă să ajungă la rezultate clare.',
-    techStack: ['Conținutul versiunilor', 'Backlog și refinement', 'Code review', 'Mentorat', 'Product discovery'],
+    techStack: ['Sprijin pentru versiuni', 'Backlog și refinement', 'Code review', 'Mentorat', 'Product discovery'],
   },
 ];

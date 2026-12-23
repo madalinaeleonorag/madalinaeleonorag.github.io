@@ -18,6 +18,6 @@ export const EXPERTISE = [
     title: 'Product Leadership & Delivery',
     description:
       'Leading product-minded delivery by bridging engineering, design, and stakeholders to turn complex work into clear outcomes.',
-    techStack: ['Release Scope', 'Backlog & Refinement', 'Code Review', 'Mentoring', 'Product Discovery'],
+    techStack: ['Release Support', 'Backlog & Refinement', 'Code Review', 'Mentoring', 'Product Discovery'],
   },
 ];
