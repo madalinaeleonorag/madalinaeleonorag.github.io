@@ -15,11 +15,11 @@ export const KNOWNSTATE = {
   pages: [
     {
       title: 'Acasă',
-      text: 'Începe cu proiectele care au nevoie de cineva, cele mai grave primele, cu motivul și persoana care se ocupă. Alături sunt etapa în care se află azi fiecare versiune, zilele libere din săptămâna asta și datele apropiate. Proiectele fără probleme ocupă câte un rând.',
+      text: 'Începe cu ce s-a schimbat de la ultima ta vizită, apoi proiectele care au nevoie de cineva, cele mai grave primele, cu motivul și persoana care se ocupă. Blocajele și notele vechi întreabă „mai e adevărat?”, iar un clic răspunde. Alături sunt etapa în care se află azi fiecare versiune, zilele libere din săptămâna asta și datele apropiate. Proiectele fără probleme ocupă câte un rând.',
     },
     {
       title: 'Săptămâna aceasta',
-      text: 'Ce are nevoie de ajutor, ce s-a schimbat și ce urmează, gata de copiat într-un mesaj sau de trimis pe un canal Slack sau Teams. Se compune din schimbările înregistrate, deci fiecare rând poate fi verificat.',
+      text: 'Ce are nevoie de ajutor, ce s-a schimbat și ce urmează, gata de copiat, de salvat ca PDF cu logo-ul companiei sau de trimis pe un canal Slack sau Teams. Se compune din schimbările înregistrate, deci fiecare rând poate fi verificat. Fiecare săptămână e păstrată, comparată cu cea dinainte și adunată pe luni.',
     },
     {
       title: 'Proiecte',
@@ -31,15 +31,15 @@ export const KNOWNSTATE = {
     },
     {
       title: 'Detaliile proiectului',
-      text: 'Tot ce ține de un proiect: stadiu și blocaje, pull requests și build-uri, ultimul tag, ce a intrat într-un branch și încă așteaptă să treacă în următorul, cine a lucrat la cod în ultimele 90 de zile, README-ul și folderul docs din repository, linkurile fiecărui mediu, tichete cu filtre și ce a rămas pentru fiecare versiune, note de lansare, note pentru echipă și istoricul modificărilor, cu numele celui care le-a făcut.',
+      text: 'Tot ce ține de un proiect. Tab-ul Start here adună ce îi trebuie cuiva nou în prima jumătate de oră: pe cine întreabă, ce e deschis, unde rulează, codul și documentele lui. Apoi stadiu și blocaje, pull requests și build-uri, ultimul tag, ce a intrat într-un branch și încă așteaptă să treacă în următorul, cine a lucrat la cod în ultimele 90 de zile (și un avertisment, fără nume, când un singur om a făcut toate review-urile), README-ul și folderul docs din repository, linkurile fiecărui mediu, tichete cu filtre și ce a rămas pentru fiecare versiune, note de lansare, note pentru echipă și istoricul modificărilor, cu numele celui care le-a făcut.',
     },
     {
       title: 'Medii',
-      text: 'Ce funcționează, ce e lent sau căzut în fiecare mediu, ce versiune rulează acolo, linkuri directe și un buton pentru o nouă verificare. Un filtru lasă doar problemele.',
+      text: 'Ce funcționează, ce e lent sau căzut în fiecare mediu, ce versiune rulează acolo, când expiră certificatul HTTPS, linkuri directe și un buton pentru o nouă verificare. Când un mediu cade la scurt timp după un deploy, spune asta, cu versiunea. Un filtru lasă doar problemele.',
     },
     {
       title: 'Versiuni',
-      text: 'Versiunile trecute, cea actuală și cele viitoare, cu note pentru fiecare proiect și tichetele fiecărei versiuni, cu lucrul nou separat de reparații. Un calendar arată etapele și zilele libere din fiecare țară, iar un tabel dă datele exacte.',
+      text: 'Versiunile trecute, cea actuală și cele viitoare. Fiecare răspunde la „gata de lansare?” pentru fiecare proiect, din blocaje, tichetele versiunii, build-uri, schimbările care încă așteaptă și medii. Apoi note pentru fiecare proiect și tichetele fiecărei versiuni, cu lucrul nou separat de reparații. Un calendar arată etapele și zilele libere din fiecare țară, iar datele pot fi adăugate în Outlook, Google sau Apple Calendar.',
     },
     {
       title: 'Ghiduri',
@@ -91,12 +91,22 @@ export const KNOWNSTATE = {
     {
       image: 'knownstate/week.webp',
       alt: 'Săptămâna aceasta: ce are nevoie de ajutor, probleme cunoscute, ce s-a rezolvat, probleme noi, schimbări de stadiu, tichete terminate și următoarele date',
-      caption: 'Săptămâna aceasta: raportul pe care îl cer managerii, construit din ce s-a înregistrat.',
+      caption: 'Săptămâna aceasta: raportul pe care îl cer managerii, construit din ce s-a înregistrat și comparat cu săptămâna dinainte.',
     },
     {
       image: 'knownstate/projects.webp',
       alt: 'Tabel cu câte un rând pentru fiecare proiect: responsabil, tichete, medii și stadiu, cu un rând deschis care își arată blocajele',
       caption: 'Proiecte: toate într-un tabel. Rândul deschis arată ce îl blochează.',
+    },
+    {
+      image: 'knownstate/ready.webp',
+      alt: 'Gata de lansare? pentru o versiune: pe fiecare proiect, blocaje, tichetele versiunii, build-uri și schimbări care încă așteaptă, fiecare cu bifă, x sau semn de întrebare',
+      caption: 'Gata de lansare? Fiecare rând e un fapt, iar ce nu poate fi citit e „necunoscut”, niciodată un da.',
+    },
+    {
+      image: 'knownstate/start.webp',
+      alt: 'Tab-ul Start here al unui proiect: pe cine întrebi, ce e deschis acum, unde rulează și linkurile, repository-ul cu documentele lui, notele și ghidurile de citit întâi',
+      caption: 'Start here: ce îi trebuie cuiva nou în prima jumătate de oră, din ce știe deja hub-ul.',
     },
     {
       image: 'knownstate/teams.webp',
@@ -248,6 +258,7 @@ export const KNOWNSTATE = {
     { part: 'Rezumat săptămânal pe Slack sau Teams', state: 'Gata, încă netrimis pe un canal real' },
     { part: 'Personalizare: aspect, nume, stări, câmpuri proprii și așezare', state: 'Gata, încercată cu proiecte demo' },
     { part: 'Echipe, documentele din repository, schimbări care așteaptă între branch-uri, tichete pe versiune', state: 'Gata, partea de GitHub încercată pe repository-urile mele' },
+    { part: 'Mai e adevărat?, gata de lansare, de la ultima vizită, certificate, fișier de calendar, raport PDF, săptămâni pe luni, Start here', state: 'Gata, încercat cu proiecte demo' },
     { part: 'Container pe care o companie îl poate instala', state: 'Scris, încă neconstruit și neinstalat' },
     { part: 'Mai multe conturi Jira și GitHub, câte unul pentru fiecare client', state: 'Planificat' },
   ],

@@ -16,11 +16,11 @@ export const KNOWNSTATE = {
   pages: [
     {
       title: 'Home',
-      text: 'Starts with the projects that need someone, the most serious first, with the reason and the person who has it. Next to them, the phase each release is in today, days off this week and the coming dates. Healthy projects take one line each.',
+      text: 'Starts with what changed since your last visit, then the projects that need someone, the most serious first, with the reason and the person who has it. Old blockers and notes ask "still true?", and one click answers. Next to them, the phase each release is in today, days off this week and the coming dates. Healthy projects take one line each.',
     },
     {
       title: 'This week',
-      text: 'What needs help, what changed and what comes next, ready to copy into a message or to be sent to a Slack or Teams channel. It is put together from recorded changes, so every line can be traced back.',
+      text: 'What needs help, what changed and what comes next, ready to copy, to save as a PDF with the company logo, or to be sent to a Slack or Teams channel. It is put together from recorded changes, so every line can be traced back. Each week is kept, compared with the one before and added up by month.',
     },
     {
       title: 'Projects',
@@ -32,15 +32,15 @@ export const KNOWNSTATE = {
     },
     {
       title: 'Project details',
-      text: 'Everything about one project: status and blockers, pull requests and builds, the latest tag, what is merged into one branch and still waits for the next, who was active on the code in the last 90 days, the README and docs folder of the repository, the links of each environment, tickets with filters and what is left for each version, release notes, notes for the team, and a history of who changed what.',
+      text: 'Everything about one project. A Start here tab gathers what someone new needs in the first half hour: who to ask, what is open, where it runs, the code and its documents. Then status and blockers, pull requests and builds, the latest tag, what is merged into one branch and still waits for the next, who was active on the code in the last 90 days (and a warning, without names, when one person reviewed everything), the README and docs folder of the repository, the links of each environment, tickets with filters and what is left for each version, release notes, notes for the team, and a history of who changed what.',
     },
     {
       title: 'Environments',
-      text: 'What is up, slow or down in each environment, which version is deployed there, direct links and a button to check again. One filter leaves only the problems.',
+      text: 'What is up, slow or down in each environment, which version is deployed there, when its HTTPS certificate expires, direct links and a button to check again. When an environment goes down soon after a deploy, it says so, with the version. One filter leaves only the problems.',
     },
     {
       title: 'Releases',
-      text: 'Past, current and next releases, with notes per project and the tickets of each version, new work apart from fixes. A calendar shows the phases and the days off in each country, and a table gives the exact dates.',
+      text: 'Past, current and next releases. Each one answers "ready to release?" per project, from blockers, tickets of the version, builds, changes still waiting and environments. Then notes per project and the tickets of each version, new work apart from fixes. A calendar shows the phases and the days off in each country, and the dates can be added to Outlook, Google or Apple Calendar.',
     },
     {
       title: 'Guides',
@@ -92,12 +92,22 @@ export const KNOWNSTATE = {
     {
       image: 'knownstate/week.webp',
       alt: 'This week: what needs help, known issues, what was solved, new problems, status changes, finished tickets and the next dates',
-      caption: 'This week: the report that managers ask for, built from what was recorded.',
+      caption: 'This week: the report that managers ask for, built from what was recorded, compared with the week before.',
     },
     {
       image: 'knownstate/projects.webp',
       alt: 'Table with a row per project: owner, tickets, environments and status, with one row opened to show its blockers',
       caption: 'Projects: every project in one table. The open row shows what blocks it.',
+    },
+    {
+      image: 'knownstate/ready.webp',
+      alt: 'Ready to release? for one release: per project, blockers, tickets of the version, builds and changes still waiting, each with a tick, a cross or a question mark',
+      caption: 'Ready to release? Each line is a fact, and what cannot be read is "not known", never a yes.',
+    },
+    {
+      image: 'knownstate/start.webp',
+      alt: 'Start here tab of one project: who to ask, what is open now, where it runs with its links, the repository with its documents, and the notes and guides to read first',
+      caption: 'Start here: what someone new needs in the first half hour, from what the hub already knows.',
     },
     {
       image: 'knownstate/teams.webp',
@@ -250,6 +260,7 @@ export const KNOWNSTATE = {
     { part: 'Weekly summary to Slack or Teams', state: 'Built, not yet sent to a real channel' },
     { part: 'Customize: look, names, states, own fields and layout', state: 'Built, tried with demo projects' },
     { part: 'Teams, repository documents, changes waiting between branches, tickets per version', state: 'Built, the GitHub parts tried on my own repositories' },
+    { part: 'Still true?, ready to release, since your last visit, certificates, calendar file, PDF report, weeks by month, Start here', state: 'Built, tried with demo projects' },
     { part: 'Container that a company can install', state: 'Written, not yet built or installed' },
     { part: 'Several Jira and GitHub accounts, one per client', state: 'Planned' },
   ],
