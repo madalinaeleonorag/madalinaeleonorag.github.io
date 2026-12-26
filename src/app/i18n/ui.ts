@@ -56,14 +56,14 @@ export const UI = {
         icon: 'certificate',
       },
     ],
-    eyebrow: 'Learning Product & UX With a Strong Technical Lens',
+    eyebrow: 'Frontend Depth, Product & Delivery Ownership',
     greeting: "Hi, I'm",
     name: 'Madalina-Eleonora',
-    role: 'UX & Product Transition',
+    role: 'UI Engineer · Product & Delivery',
     intro:
-      'I’m currently in a transition phase, expanding my product and UX skills while continuing to build on my engineering background. My focus is on product strategy, design thinking, and creating digital experiences that balance user needs, business value, and scalable delivery.',
+      'I build complex enterprise web applications in Angular and TypeScript, and I make sure they ship: understanding exactly what is needed, shaping how it should work for the person using it, and keeping the work moving across teams. My focus is on design systems, clear requirements and release readiness across products.',
     focusLabel: 'Focus areas',
-    focus: ['UX Strategy', 'Product Thinking', 'Design Systems', 'Learning & Growth'],
+    focus: ['Design Systems', 'Product Thinking', 'Release Readiness', 'UX & Accessibility'],
     caseStudies: 'See my case studies',
     downloadCv: 'Download CV',
     alsoAvailable: 'Also available:',
@@ -154,9 +154,9 @@ export const UI = {
   routes: {
     previewAlt: 'Mădălina-Eleonora Gheorghe portfolio preview',
     home: {
-      title: 'Mădălina-Eleonora Gheorghe | UX & Product Transition',
+      title: 'Mădălina-Eleonora Gheorghe | UI Engineer · Product & Delivery',
       description:
-        'Portfolio of Mădălina-Eleonora Gheorghe, a UX-focused digital professional in transition, learning product strategy, design thinking, and business-aligned digital delivery.',
+        'Portfolio of Mădălina-Eleonora Gheorghe, a UI engineer with 7+ years in enterprise Angular, working across design systems, product thinking and delivery.',
     },
     experience: {
       title: 'Work Experience | Mădălina-Eleonora Gheorghe',

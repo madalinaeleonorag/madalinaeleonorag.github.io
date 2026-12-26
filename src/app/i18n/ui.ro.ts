@@ -61,14 +61,14 @@ export const UI = {
         icon: 'certificate',
       },
     ],
-    eyebrow: 'Învăț produs și UX, cu o bază tehnică solidă',
+    eyebrow: 'Inginerie frontend, cu ownership pe produs și livrare',
     greeting: 'Salut, sunt',
     name: 'Mădălina-Eleonora',
-    role: 'În tranziție spre UX și produs',
+    role: 'UI Engineer · Produs și livrare',
     intro:
-      'Sunt într-o perioadă de tranziție: îmi dezvolt abilitățile de produs și UX și construiesc în continuare pe experiența mea de inginerie software. Mă concentrez pe strategia de produs, pe design thinking și pe experiențe digitale care echilibrează nevoile utilizatorilor, valoarea pentru business și livrarea la scară mare.',
+      'Construiesc aplicații web enterprise complexe în Angular și TypeScript și mă asigur că ajung livrate: înțeleg exact de ce e nevoie, dau formă felului în care trebuie să funcționeze pentru cel care le folosește și țin munca în mișcare între echipe. Mă concentrez pe sisteme de design, cerințe clare și pregătirea versiunilor pe mai multe produse.',
     focusLabel: 'Direcții principale',
-    focus: ['Strategie UX', 'Gândire de produs', 'Sisteme de design', 'Învățare și dezvoltare'],
+    focus: ['Sisteme de design', 'Gândire de produs', 'Pregătirea versiunilor', 'UX și accesibilitate'],
     caseStudies: 'Vezi studiile de caz',
     downloadCv: 'Descarcă CV-ul',
     alsoAvailable: 'Disponibile și:',
@@ -158,9 +158,9 @@ export const UI = {
   routes: {
     previewAlt: 'Previzualizarea portofoliului Mădălinei-Eleonora Gheorghe',
     home: {
-      title: 'Mădălina-Eleonora Gheorghe | Tranziție spre UX și produs',
+      title: 'Mădălina-Eleonora Gheorghe | UI Engineer · Produs și livrare',
       description:
-        'Portofoliul Mădălinei-Eleonora Gheorghe: inginerie frontend, în tranziție spre UX și produs, cu accent pe strategie de produs, design thinking și livrare aliniată la business.',
+        'Portofoliul Mădălinei-Eleonora Gheorghe, UI engineer cu peste 7 ani de Angular enterprise, între sisteme de design, gândire de produs și livrare.',
     },
     experience: {
       title: 'Experiență profesională | Mădălina-Eleonora Gheorghe',

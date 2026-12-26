@@ -35,14 +35,12 @@
 
     <text x="600" y="280" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="60"
         font-weight="700" fill="#f2ecec">Mădălina-Eleonora</text>
-    <text x="600" y="350" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="72"
-        font-weight="800" fill="#f7dfe5">UX &amp; Product Transition</text>
+    <text x="600" y="350" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="58"
+        font-weight="800" fill="#f7dfe5">UI Engineer · Product &amp; Delivery</text>
 
     <rect x="440" y="388" width="320" height="6" rx="3" fill="#7a1e2e" />
     <text x="600" y="457" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="28"
-        font-weight="600" fill="#dfd8d9" opacity="0.9">Learning product strategy • UX thinking • digital
-        experience</text>
+        font-weight="600" fill="#dfd8d9" opacity="0.9">Design systems • product thinking • release readiness</text>
     <text x="600" y="495" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22"
-        font-weight="500" fill="#d1b9bf" opacity="0.9">Design systems • product discovery • business-aligned
-        delivery</text>
+        font-weight="500" fill="#d1b9bf" opacity="0.9">7+ years of enterprise Angular &amp; TypeScript</text>
 </svg>
