@@ -63,8 +63,10 @@ export const WORK_EXPERIENCE: IWorkExperience[] = [
         endDate: 'prezent',
         techStack: ['Sprijin pentru versiuni', 'Backlog refinement', 'Criterii de acceptanță', 'Code Review', 'Jira', 'GitHub', 'Comunicare cu stakeholderii', 'Mentorat'],
         summary:
-          'Pe lângă cod, am grijă ca munca echipei să avanseze pe toate produsele de front-end: panouri conforme cu realitatea, blocaje transformate în cereri pentru backend și stadiul de care managerii au nevoie pentru deciziile despre versiuni.',
+          'Pe lângă cod, am grijă ca munca echipei să avanseze pe toate produsele de front-end: panouri conforme cu realitatea, blocaje transformate în cereri pentru backend și stadiul de care managerii au nevoie pentru deciziile despre versiuni, în rapoarte regulate despre cât de pregătită e fiecare versiune.',
         descriptionPoints: [
+          '<b>Am preluat celelalte produse de front-end ale platformei</b> când au fost adăugate în grija noastră pentru versiunea mare din decembrie, mutată apoi în ianuarie. O echipă de patru (liderul, doi ingineri de la un furnizor partener și eu) le-am învățat de la zero și am adus cea mai mare parte a lor gata de producție, blocajele rămase fiind în medii.',
+          '<b>Scriu rapoarte despre cât de pregătită e versiunea, pe toate proiectele</b>, pentru liderii tehnici și manageră: pe fiecare produs, stadiul tichetelor, ce build rulează pe fiecare mediu, diferențele dintre medii, blocajele, deciziile deschise și owner-ii necesari când pleacă oameni.',
           '<b>I-am ajutat pe manageri să pregătească versiunea din ianuarie</b>: am verificat tichetele fiecărui produs față de pull request-uri și medii, am corectat versiunea pe tichetele care intraseră în ea sau ieșiseră din ea fără să se știe și am scris rezumatele pe care s-au sprijinit deciziile lor.',
           '<b>Am scris regulile după care lucrează echipa.</b> Un tichet testat așteaptă aprobarea QA, nimic nu e Done până nu ajunge în producție, iar ramura de release se creează la data-limită, nu urmărește fiecare merge.',
           '<b>Am transformat blocajele din front-end în cereri precise pentru backend</b>: zeci de tichete, fiecare cu endpointul lipsă, nepotrivirea din contract sau bugul, astfel încât backendul să le poată rezolva fără o ședință.',

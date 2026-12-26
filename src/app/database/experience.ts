@@ -67,8 +67,10 @@ export const WORK_EXPERIENCE: IWorkExperience[] = [
   endDate: 'Present',
   techStack: ['Release Support', 'Backlog Refinement', 'Acceptance Criteria', 'Code Review', 'Jira', 'GitHub', 'Stakeholder Communication', 'Mentoring'],
   summary:
-    'Alongside the code, I keep the team’s work moving across all the front-end products: boards that match reality, blocked work turned into backend asks, and the status the managers need for their release decisions.',
+    'Alongside the code, I keep the team’s work moving across all the front-end products: boards that match reality, blocked work turned into backend asks, and the status the managers need for their release decisions, in regular release-readiness reports.',
   descriptionPoints: [
+    '<b>Took over the platform’s other front-end products</b> when they were added to our scope for the big December release, later moved to January. With a team of four (the lead, two partner-vendor engineers and me) we learned them from scratch and brought most of their work production-ready, the remaining blockers sitting in the environments.',
+    '<b>Write cross-project release-readiness reports</b> for the tech leads and the manager: per product, the ticket status, which build runs on which environment, drift between environments, blockers, open decisions, and owners needed when people leave.',
     '<b>Helped the managers prepare the January release</b>: swept every product’s tickets against its pull requests and environments, set the right fix version on tickets that had slipped in or out, and wrote the summaries their decisions rested on.',
     '<b>Wrote the rules the team works by.</b> A tested ticket waits for QA sign-off, nothing is Done until it reaches production, and the release branch is cut at the cut-off instead of following every merge.',
     '<b>Turned blocked front-end work into precise backend asks</b>: dozens of tickets, each naming the missing endpoint, the contract gap or the bug, so the backend could act on them without a meeting.',
