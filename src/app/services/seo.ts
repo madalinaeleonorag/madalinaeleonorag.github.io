@@ -7,7 +7,7 @@ import { localizedPath } from '../components/language-picker/language-picker';
 import { LANGUAGE, Language, UI } from '../i18n/ui';
 
 export const SITE_URL = 'https://madalinaeleonorag.github.io';
-const DEFAULT_IMAGE = `${SITE_URL}/assets/portfolio-preview.png`;
+const DEFAULT_IMAGE = `${SITE_URL}/assets/portfolio-preview.png?v=2026-12-26`;
 const LOCALES: Record<Language, string> = { en: 'en_US', ro: 'ro_RO' };
 
 /**
