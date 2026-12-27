@@ -76,7 +76,7 @@ export const DOSEMEMO_PAGE = {
   patient: { title: 'Pacient', text: 'Își gestionează și urmează tratamentul' },
   device: 'Aplicația mobilă DoseMemo · toate datele pe dispozitiv',
   spa: {
-    title: 'SPA Angular 21 + Ionic',
+    title: 'SPA Angular 22 + Ionic',
     text: 'Ecranul Azi, formulare, stare cu Signals. Motorul de reguli rulează aici, complet offline.',
   },
   callsPlugins: 'apelează pluginuri',

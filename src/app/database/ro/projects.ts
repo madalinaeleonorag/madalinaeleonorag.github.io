@@ -16,7 +16,7 @@ export const PROJECTS: Project[] = [
     group: 'product',
     description:
       'O aplicație de medicație care funcționează offline și păstrează datele private, pentru tratamente care nu încap într-un simplu memento zilnic. De la descoperirea problemei și analiza pieței până la un motor de reguli cu părți combinabile și mementouri native; folosită zilnic pe Android, cu un demo web până apare pe Google Play.',
-    techStack: ['Angular 21', 'Signals', 'Ionic', 'Capacitor', 'Product discovery'],
+    techStack: ['Angular 22', 'Signals', 'Ionic', 'Capacitor', 'Product discovery'],
     imageUrl: 'dosememo/preview.webp',
     caseStudyUrl: '/projects/dosememo',
     liveUrl: 'https://dosememo-demo.madalinaeleonora-gheorghe.workers.dev',

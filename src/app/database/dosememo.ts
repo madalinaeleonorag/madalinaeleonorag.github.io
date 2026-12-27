@@ -15,7 +15,7 @@ export const DOSEMEMO = {
   slogan: "Medication scheduling for treatment plans that don't fit a simple daily reminder.",
   tagline: 'Offline-first · Privacy-first · Android (iOS later)',
   status: 'In daily use on my Android phone. Try the web demo or install the Android app while it waits for Google Play',
-  techStack: ['Angular 21', 'Signals', 'Ionic', 'Capacitor', 'TypeScript', 'SQLCipher', 'Vitest'],
+  techStack: ['Angular 22', 'Signals', 'Ionic', 'Capacitor', 'TypeScript', 'SQLCipher', 'Vitest'],
 
   // Screenshots use made-up demo medications, never real health data.
   hero: {

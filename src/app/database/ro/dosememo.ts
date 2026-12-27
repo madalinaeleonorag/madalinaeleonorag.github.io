@@ -13,7 +13,7 @@ export const DOSEMEMO = {
   slogan: 'Programarea medicației pentru tratamente care nu încap într-un simplu memento zilnic.',
   tagline: 'Funcționează offline · Date private · Android (iOS mai târziu)',
   status: 'Folosită zilnic pe telefonul meu Android. Poți încerca demo-ul web sau instala aplicația pentru Android până apare pe Google Play',
-  techStack: ['Angular 21', 'Signals', 'Ionic', 'Capacitor', 'TypeScript', 'SQLCipher', 'Vitest'],
+  techStack: ['Angular 22', 'Signals', 'Ionic', 'Capacitor', 'TypeScript', 'SQLCipher', 'Vitest'],
 
   hero: {
     image: 'dosememo/today.webp',

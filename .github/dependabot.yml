@@ -8,9 +8,17 @@ updates:
     schedule:
       interval: monthly
     open-pull-requests-limit: 5
+    ignore:
+      # TypeScript follows Angular, and an Angular major needs its migrations: both come through `ng update`.
+      - dependency-name: 'typescript'
+      - dependency-name: '@angular*'
+        update-types: ['version-update:semver-major']
+      # The Node types follow the Node major the project runs on, not the newest one.
+      - dependency-name: '@types/node'
+        update-types: ['version-update:semver-major']
     groups:
       angular:
-        patterns: ['@angular/*', '@angular-devkit/*', '@schematics/*', 'typescript', 'zone.js']
+        patterns: ['@angular/*', '@angular-devkit/*', '@schematics/*', 'zone.js']
       minor-and-patch:
         update-types: [minor, patch]
   - package-ecosystem: github-actions

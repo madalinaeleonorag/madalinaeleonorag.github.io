@@ -78,7 +78,7 @@ export const DOSEMEMO_PAGE = {
   patient: { title: 'Patient', text: 'Manages and follows a treatment plan' },
   device: 'DoseMemo mobile app · all data on the device',
   spa: {
-    title: 'Angular 21 + Ionic SPA',
+    title: 'Angular 22 + Ionic SPA',
     text: 'Today view, forms, Signals state. Rule engine runs here, fully offline.',
   },
   callsPlugins: 'calls plugins',
