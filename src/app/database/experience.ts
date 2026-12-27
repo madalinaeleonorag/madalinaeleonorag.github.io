@@ -121,6 +121,7 @@ export const WORK_EXPERIENCE: IWorkExperience[] = [
       },
       {
   id: 'ssnc-platform-hub',
+  reviewIds: ['ssnc-annual-review-2026'],
   title: 'Platform status hub',
   startDate: 'Nov 2026',
   endDate: 'Present',

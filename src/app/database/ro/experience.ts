@@ -109,6 +109,7 @@ export const WORK_EXPERIENCE: IWorkExperience[] = [
       },
       {
         id: 'ssnc-platform-hub',
+        reviewIds: ['ssnc-annual-review-2026'],
         title: 'Panou de stare al platformei',
         startDate: 'nov. 2026',
         endDate: 'prezent',

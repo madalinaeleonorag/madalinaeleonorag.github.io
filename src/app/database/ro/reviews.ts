@@ -5,6 +5,36 @@
 import { IReview } from '../../interfaces/review';
 
 export const STAKEHOLDER_REVIEWS: IReview[] = [
+  // Recenzia anuală, decembrie 2026: fragmente exacte din feedbackul scris al unui coleg, traduse
+  // fidel. Răspunsul despre chatbotul AI din platforma de permisiuni e exclus: nu a fost munca ei.
+  {
+    id: 'ssnc-annual-review-2026',
+    company: 'SS&C Technologies',
+    date: new Date('2026-12-16'),
+    isTop: true,
+    position: 'Evaluarea anuală 2026',
+    category: 'Conducere',
+    reviewer: 'Coleg',
+    preview: `...are un <strong>ochi excelent pentru UI</strong>... astfel încât produsele diferite par parte din același ecosistem... <strong>Documentarea și împărtășirea cunoștințelor</strong> sunt printre cele mai puternice calități ale ei.`,
+    review: `<ul><li>Codul ei este curat, bine structurat și ușor de urmărit.</li>
+      <li>Are și un ochi excelent pentru
+      UI și este foarte atentă la consecvența dintre aplicații, astfel încât produsele diferite par parte
+      din același ecosistem.</li>
+      <li>Experiența utilizatorului este clar una dintre prioritățile ei. Gândește dincolo de a face pur și
+      simplu o funcționalitate să meargă și se gândește la cum vor interacționa utilizatorii cu ea.</li>
+      <li>Pune întrebări fără reținere și contestă cerințele când ceva nu se leagă. Nu acceptă pur și
+      simplu presupunerile, ci se asigură că lucrurile sunt înțelese corect înainte să devină probleme de
+      implementare.</li>
+      <li>Documentarea și împărtășirea cunoștințelor sunt printre cele mai puternice calități ale ei.</li>
+      <li>Hub-ul de status al platformei este un exemplu excelent al inițiativei ei și al capacității de a
+      identifica îmbunătățiri practice. A observat că informațiile despre proiecte erau împrăștiate în
+      locuri diferite și a creat un hub central care adună proiecte, statusuri, medii, tichete și versiuni,
+      cu actualizări automate.</li>
+      <li>Tratează critic rezultatele generate de AI și le verifică față de aplicația reală și de cerințe.</li>
+      <li>Contribuția ei depășește aplicațiile pe care le deține direct.</li></ul>
+      Are o fundație foarte bună pe care să construiască și cred că are mult loc să ne surprindă în
+      continuare cu ce poate livra.`,
+  },
   {
     id: 'ssnc-senior-frontend-developer',
     company: 'SS&C Technologies',
