@@ -30,7 +30,7 @@ export const PROJECTS: Project[] = [
       'Un singur loc în care vezi stadiul a 18 proiecte paralele: versiuni, tichete, pull requests, medii și blocaje. A înlocuit un seif Obsidian și rezumatele pe care le scriam de fiecare dată când cineva întreba de un proiect, iar liderii și managerii pot urmări aceeași muncă.',
     techStack: [
       'Gândire de produs',
-      'Angular 21',
+      'Angular 22',
       'Signals',
       'Node.js',
       'API-urile GitHub și Jira',
@@ -46,7 +46,7 @@ export const PROJECTS: Project[] = [
     group: 'product',
     description:
       'Un dosar medical personal care adună consultațiile, analizele și documentele medicale de la toate clinicile într-un singur loc: fiecare valoare în timp, cu intervalul laboratorului ei, o singură căutare și controalele care urmează. Datele rămân local: online, stau în fila browserului și ies doar ca fișier descărcat de mine.',
-    techStack: ['Angular 21', 'Signals', 'IndexedDB', 'Local-first', 'Accesibilitate'],
+    techStack: ['Angular 22', 'Signals', 'IndexedDB', 'Local-first', 'Accesibilitate'],
     imageUrl: 'healthapp/home.webp',
     caseStudyUrl: '/projects/healthapp',
     liveUrl: 'https://healthapp-demo.madalinaeleonora-gheorghe.workers.dev/',

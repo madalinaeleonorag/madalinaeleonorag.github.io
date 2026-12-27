@@ -238,7 +238,7 @@ export const KNOWNSTATE = {
   architecture: {
     intro:
       'Un server mic verifică fiecare sursă la intervalul ei și trimite fiecare schimbare către pagină, astfel încât o sursă lentă sau defectă să nu le țină pe loc pe celelalte.',
-    techStack: ['Angular 21', 'Signals', 'TypeScript', 'Node.js', 'SQLite', 'OpenID Connect', 'Server-Sent Events', 'GitHub GraphQL API', 'Jira REST API'],
+    techStack: ['Angular 22', 'Signals', 'TypeScript', 'Node.js', 'SQLite', 'OpenID Connect', 'Server-Sent Events', 'GitHub GraphQL API', 'Jira REST API'],
     layers: [
       { name: 'Stocare', text: 'Un singur fișier SQLite cu proiectele, versiunile, ghidurile, istoricul, persoanele și token-urile criptate. Se copiază în fiecare zi.' },
       { name: 'Surse', text: 'Verificări HTTP, GitHub și Jira. Modul demo implementează aceeași interfață, cu date inventate.' },

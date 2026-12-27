@@ -1,6 +1,6 @@
 # Portfolio: madalinaeleonorag.github.io
 
-Personal portfolio of Madalina Eleonora Gheorghe, used for job applications including product design internships. Angular 21, zoneless, prerendered to static HTML (`outputMode: static`) with incremental hydration. Dark theme with its own colour tokens (no Angular Material), SCSS, Inter font self-hosted from `@fontsource-variable/inter`.
+Personal portfolio of Madalina Eleonora Gheorghe, used for job applications including product design internships. Angular 22, zoneless, prerendered to static HTML (`outputMode: static`) with incremental hydration. Dark theme with its own colour tokens (no Angular Material), SCSS, Inter font self-hosted from `@fontsource-variable/inter`.
 
 ## Commands
 

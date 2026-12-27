@@ -28,7 +28,7 @@ export const PROJECTS: Project[] = [
     group: 'product',
     description:
       'One place to see where 18 parallel projects stand: releases, tickets, pull requests, environments and blockers. It replaced an Obsidian vault and the summaries I wrote whenever someone asked about a project, and lets leads and managers follow the same work.',
-    techStack: ['Product Thinking', 'Angular 21', 'Signals', 'Node.js', 'GitHub and Jira APIs'],
+    techStack: ['Product Thinking', 'Angular 22', 'Signals', 'Node.js', 'GitHub and Jira APIs'],
     imageUrl: 'knownstate/home.webp',
     caseStudyUrl: '/projects/knownstate',
     liveUrl: 'https://knownstate-demo.madalinaeleonora-gheorghe.workers.dev/',
@@ -40,7 +40,7 @@ export const PROJECTS: Project[] = [
     group: 'product',
     description:
       "A personal health record that brings consultations, lab results and medical documents from every clinic into one place: each value over time with its own lab's range, one search, and the check-ups that are due. Local-first: online, the data stays in the browser tab and leaves only as a file I download.",
-    techStack: ['Angular 21', 'Signals', 'IndexedDB', 'Local-first', 'Accessibility'],
+    techStack: ['Angular 22', 'Signals', 'IndexedDB', 'Local-first', 'Accessibility'],
     imageUrl: 'healthapp/home.webp',
     caseStudyUrl: '/projects/healthapp',
     liveUrl: 'https://healthapp-demo.madalinaeleonora-gheorghe.workers.dev/',

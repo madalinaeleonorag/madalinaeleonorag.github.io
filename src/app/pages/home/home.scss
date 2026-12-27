@@ -84,7 +84,9 @@
   background-size: 200% auto;
   background-clip: text;
   color: transparent;
-  animation: shine 6s linear infinite;
+  // Two passes when the page opens, then still: background-position cannot run on the compositor,
+  // so an endless shine kept a phone's main thread busy about 40% of the time while the page sat idle.
+  animation: shine 6s linear 2;
 
   // On HDR screens the white parts of the shine let the HDR white of the h1 (.hdr-text)
   // show through, so only the accent colour sweeps across a brighter-than-white name.

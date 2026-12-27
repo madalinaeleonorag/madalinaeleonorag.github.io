@@ -239,7 +239,7 @@ export const KNOWNSTATE = {
   architecture: {
     intro:
       'A small server checks every source on its own timer and pushes each change to the page, so one slow or broken source does not hold back the others.',
-    techStack: ['Angular 21', 'Signals', 'TypeScript', 'Node.js', 'SQLite', 'OpenID Connect', 'Server-Sent Events', 'GitHub GraphQL API', 'Jira REST API'],
+    techStack: ['Angular 22', 'Signals', 'TypeScript', 'Node.js', 'SQLite', 'OpenID Connect', 'Server-Sent Events', 'GitHub GraphQL API', 'Jira REST API'],
     layers: [
       { name: 'Store', text: 'One SQLite file with the projects, releases, guides, history, people and encrypted tokens. It is copied every day.' },
       { name: 'Sources', text: 'HTTP checks, GitHub and Jira. The demo implements the same interface with invented data.' },

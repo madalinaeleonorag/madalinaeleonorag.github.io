@@ -161,7 +161,7 @@ export const HEALTHAPP = {
   architecture: {
     intro:
       'O singură aplicație Angular cu rute încărcate la cerere, construită în trei versiuni din același cod: cea personală, cea online care nu păstrează nimic și demo-ul public, cu un dosar inventat.',
-    techStack: ['Angular 21', 'Signals', 'TypeScript', 'IndexedDB (Dexie)', 'pdf.js', 'Tesseract', 'Node.js', 'Vitest', 'Cloudflare'],
+    techStack: ['Angular 22', 'Signals', 'TypeScript', 'IndexedDB (Dexie)', 'pdf.js', 'Tesseract', 'Node.js', 'Vitest', 'Cloudflare'],
     layers: [
       { name: 'Import', text: 'Un script care transformă un folder de documente într-un singur fișier de dosar: textul din PDF-uri, OCR local pentru scanări, numele analizelor potrivite între laboratoare.' },
       { name: 'Dosar', text: 'Dosarul importat, doar pentru citire, cu o cheie de stocare pentru fiecare document, ca fișierele să poată fi mutate mai târziu într-un spațiu de stocare în cloud.' },

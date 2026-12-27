@@ -162,7 +162,7 @@ export const HEALTHAPP = {
   architecture: {
     intro:
       'One Angular app with lazy routes, built in three versions from the same code: the personal one, the online one that keeps nothing, and the public demo with an invented record.',
-    techStack: ['Angular 21', 'Signals', 'TypeScript', 'IndexedDB (Dexie)', 'pdf.js', 'Tesseract', 'Node.js', 'Vitest', 'Cloudflare'],
+    techStack: ['Angular 22', 'Signals', 'TypeScript', 'IndexedDB (Dexie)', 'pdf.js', 'Tesseract', 'Node.js', 'Vitest', 'Cloudflare'],
     layers: [
       { name: 'Import', text: 'A script that reads a folder of documents into one record file: text from PDFs, local OCR for scans, test names matched across labs.' },
       { name: 'Record', text: 'The imported record, read only, with a storage key for every document so the files can move to cloud storage later.' },

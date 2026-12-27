@@ -24,7 +24,7 @@ export function localizedPath(routerUrl: string, language: Language): string {
       type="button"
       class="trigger"
       popovertarget="language-panel"
-      [attr.aria-label]="t.button"
+      [attr.aria-label]="current.toUpperCase() + ', ' + t.button"
       [title]="t.tooltip"
     >
       {{ current.toUpperCase() }}
