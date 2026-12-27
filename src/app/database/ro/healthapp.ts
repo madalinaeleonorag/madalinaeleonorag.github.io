@@ -8,7 +8,7 @@ export const HEALTHAPP = {
   tagline:
     'Un dosar medical personal care adună consultațiile, analizele și documentele medicale de la toate clinicile într-un singur loc, cu căutare și cu evoluția în timp. L-am construit întâi pentru mine. HealthApp este un nume de lucru.',
   demo: {
-    url: 'https://healthapp-demo.madalinaeleonora-gheorghe.workers.dev/?lang=ro',
+    url: 'https://healthapp-demo.madalinaeleonora-gheorghe.workers.dev/',
     label: 'Deschide demo-ul',
     note: 'O persoană, clinici și valori inventate. Nu trebuie instalat nimic.',
   },

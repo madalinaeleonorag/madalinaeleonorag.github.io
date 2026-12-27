@@ -9,7 +9,7 @@ export const HEALTHAPP = {
   tagline:
     'A personal health record that brings consultations, lab results and medical documents from every clinic into one place, searchable and shown over time. I built it for myself first. HealthApp is a working name.',
   demo: {
-    url: 'https://healthapp-demo.madalinaeleonora-gheorghe.workers.dev/?lang=en',
+    url: 'https://healthapp-demo.madalinaeleonora-gheorghe.workers.dev/',
     label: 'Open the live demo',
     note: 'An invented person, clinics and values. Nothing to install.',
   },

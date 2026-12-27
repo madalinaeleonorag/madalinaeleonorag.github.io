@@ -49,7 +49,7 @@ export const PROJECTS: Project[] = [
     techStack: ['Angular 21', 'Signals', 'IndexedDB', 'Local-first', 'Accesibilitate'],
     imageUrl: 'healthapp/home.webp',
     caseStudyUrl: '/projects/healthapp',
-    liveUrl: 'https://healthapp-demo.madalinaeleonora-gheorghe.workers.dev/?lang=ro',
+    liveUrl: 'https://healthapp-demo.madalinaeleonora-gheorghe.workers.dev/',
   },
   {
     id: 'university-rating',
