@@ -234,6 +234,12 @@ export const DOSEMEMO = {
       live: false,
     },
 
+    // Until the app is on Google Play: a web demo with invented medications, and the Android file published next to it.
+    tryIt: {
+      demoUrl: 'https://dosememo-demo.madalinaeleonora-gheorghe.workers.dev',
+      androidUrl: 'https://dosememo-demo.madalinaeleonora-gheorghe.workers.dev/download/DoseMemo.apk',
+    },
+
     privacy: [
       'No account and no sign-up.',
       'Your data stays on your phone, encrypted. Nothing is sent to a server.',
@@ -248,7 +254,7 @@ export const DOSEMEMO = {
       { q: 'Will it tell me what dose to take?', a: 'No. DoseMemo follows the plan you enter from your prescription. It does not give medical advice or change your treatment.' },
       { q: 'What if I change phones?', a: 'Export your data to a file in Settings and restore it on the new phone. DoseMemo is left out of Android backups on purpose, so your health data never goes to the cloud.' },
       { q: 'What if I forget my PIN?', a: 'Open DoseMemo with the PIN, pattern or password you use to unlock your phone, then choose a new PIN. That is why the PIN can be turned on only on a phone with a screen lock.' },
-      { q: 'How can I try it?', a: 'DoseMemo will install from Google Play like any other app. The Google Play button on this page becomes a link as soon as it is out. An empty app offers invented example medications to try, which one button clears.' },
+      { q: 'How can I try it?', a: 'Open the web demo on this page: it starts with invented medications, keeps your changes only in your browser and cannot ring reminders. To use it for real, download the Android app (an APK file; Android asks you to allow installing it). It will also come to Google Play, and to iPhone later.' },
     ],
   },
 

@@ -228,6 +228,12 @@ export const DOSEMEMO = {
       live: false,
     },
 
+    // Până apare pe Google Play: un demo web cu medicamente inventate și fișierul pentru Android publicat lângă el.
+    tryIt: {
+      demoUrl: 'https://dosememo-demo.madalinaeleonora-gheorghe.workers.dev',
+      androidUrl: 'https://dosememo-demo.madalinaeleonora-gheorghe.workers.dev/download/DoseMemo.apk',
+    },
+
     privacy: [
       'Fără cont și fără înregistrare.',
       'Datele rămân pe telefonul tău, criptate. Nimic nu se trimite la un server.',
@@ -242,7 +248,7 @@ export const DOSEMEMO = {
       { q: 'Îmi spune ce doză să iau?', a: 'Nu. DoseMemo urmează planul pe care îl introduci din rețetă. Nu dă sfaturi medicale și nu îți schimbă tratamentul.' },
       { q: 'Ce se întâmplă dacă schimb telefonul?', a: 'Exporți datele într-un fișier din Setări și le restaurezi pe telefonul nou. DoseMemo este exclusă intenționat din copiile Android, ca datele despre sănătate să nu ajungă niciodată în cloud.' },
       { q: 'Ce fac dacă îmi uit PIN-ul?', a: 'Deschizi DoseMemo cu PIN-ul, modelul sau parola cu care îți deblochezi telefonul, apoi alegi un PIN nou. De aceea PIN-ul poate fi activat doar pe un telefon cu blocare de ecran.' },
-      { q: 'Cum o pot încerca?', a: 'DoseMemo se va instala din Google Play, ca orice altă aplicație. Butonul Google Play de pe această pagină devine link imediat ce apare. O aplicație goală îți oferă medicamente inventate de probă, pe care le ștergi cu un buton.' },
+      { q: 'Cum o pot încerca?', a: 'Deschide demo-ul web de pe această pagină: pornește cu medicamente inventate, păstrează ce schimbi doar în browserul tău și nu poate suna mementouri. Ca s-o folosești de-adevăratelea, descarcă aplicația pentru Android (un fișier APK; Android îți cere voie să-l instalezi). Va apărea și pe Google Play, iar pe iPhone mai târziu.' },
     ],
   },
 

@@ -25,7 +25,7 @@ export const DOSEMEMO_PAGE = {
     { id: 'product', label: 'Produs' },
     { id: 'architecture', label: 'Arhitectură și dezvoltare' },
   ],
-  store: { getItOn: 'Descarcă din', soon: 'În curând pe', soonLabel: 'În curând pe Google Play' },
+  store: { getItOn: 'Descarcă din', soon: 'În curând pe', soonLabel: 'În curând pe Google Play', tryDemo: 'Încearcă demo-ul web', android: 'Descarcă pentru Android', androidNote: 'fișier APK', ios: 'iPhone: mai târziu' },
   formerly: 'Numele vechi:',
   comingNext: 'Ce urmează',
   rightForYou: 'Ți se potrivește DoseMemo?',

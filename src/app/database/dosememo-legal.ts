@@ -17,7 +17,7 @@ export interface LegalDocument {
 
 export type LegalDocumentId = 'privacy' | 'terms';
 
-export const LEGAL_UPDATED = '2026-12-22';
+export const LEGAL_UPDATED = '2026-12-27';
 export const COPYRIGHT = '© 2026 Mădălina-Eleonora Gheorghe';
 const CONTACT = 'madalinaeleonora.gheorghe@gmail.com';
 
@@ -80,6 +80,13 @@ const privacyEn: LegalDocument = {
     {
       heading: 'Google Play',
       paragraphs: ['When you download DoseMemo from Google Play, Google processes information about the download under its own privacy policy. The developer only sees anonymous totals from Google, such as the number of installs.'],
+    },
+    {
+      heading: 'Web demo and direct download',
+      paragraphs: [
+        'Until DoseMemo is on Google Play, a web demo and the Android installation file (APK) are offered at dosememo-demo.madalinaeleonora-gheorghe.workers.dev, hosted by Cloudflare. Cloudflare processes the technical information needed to deliver the pages and the file, such as your IP address, under its own privacy policy. The developer only sees anonymous totals, such as the number of requests.',
+        'The demo starts with invented medications and keeps what you enter only in your browser. Nothing is sent to the developer or to a server, and clearing the browser\'s data for the site deletes it. Do not enter real health information in the demo; it cannot remind you of anything.',
+      ],
     },
     {
       heading: 'Children',
@@ -159,6 +166,13 @@ const privacyRo: LegalDocument = {
     {
       heading: 'Google Play',
       paragraphs: ['Când descarci DoseMemo din Google Play, Google prelucrează informații despre descărcare conform propriei politici de confidențialitate. Dezvoltatorul vede de la Google doar totaluri anonime, cum ar fi numărul de instalări.'],
+    },
+    {
+      heading: 'Demo-ul web și descărcarea directă',
+      paragraphs: [
+        'Până când DoseMemo apare pe Google Play, un demo web și fișierul de instalare pentru Android (APK) sunt oferite la dosememo-demo.madalinaeleonora-gheorghe.workers.dev, găzduite de Cloudflare. Cloudflare prelucrează informațiile tehnice necesare pentru a livra paginile și fișierul, cum ar fi adresa IP, conform propriei politici de confidențialitate. Dezvoltatorul vede doar totaluri anonime, cum ar fi numărul de accesări.',
+        'Demo-ul pornește cu medicamente inventate și păstrează ce introduci doar în browserul tău. Nimic nu este trimis dezvoltatorului sau unui server, iar ștergerea datelor browserului pentru acest site le șterge. Nu introduce informații reale despre sănătate în demo; nu îți poate aminti nimic.',
+      ],
     },
     {
       heading: 'Copii',

@@ -49,6 +49,14 @@
   }
 </ng-template>
 
+<ng-template #tryLinks>
+  <div class="try-links">
+    <a class="btn btn-primary" [href]="project.app.tryIt.demoUrl" target="_blank" rel="noopener">{{ t.store.tryDemo }}</a>
+    <a class="btn" [href]="project.app.tryIt.androidUrl" download>{{ t.store.android }} <small>({{ t.store.androidNote }})</small></a>
+    <span class="try-note">{{ t.store.ios }}</span>
+  </div>
+</ng-template>
+
 <header class="hero">
   <div class="hero__text">
     <span class="eyebrow">{{ project.app.availability }}</span>
@@ -59,6 +67,7 @@
     <div class="store">
       <ng-container *ngTemplateOutlet="storeBadge" />
     </div>
+    <ng-container *ngTemplateOutlet="tryLinks" />
   </div>
   <div class="hero__visual" style="view-transition-name: project-dosememo">
     <ng-container *ngTemplateOutlet="shot; context: { $implicit: project.hero, priority: true }" />
@@ -217,6 +226,7 @@
         <h2>{{ t.get }}</h2>
         <p>{{ t.getText }}</p>
         <ng-container *ngTemplateOutlet="storeBadge" />
+        <ng-container *ngTemplateOutlet="tryLinks" />
         <p class="disclaimer">
           {{ t.disclaimer }}
         </p>
