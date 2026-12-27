@@ -1,4 +1,22 @@
-var t=[{id:"ssnc-senior-frontend-developer",company:"SS&C Technologies",date:new Date("2026-02-01"),position:"Senior Frontend Developer",category:"Development",reviewer:"Tech Lead",review:`Madalina proved a very good knowledge of Angular and front-end technologies, which she
+var t=[{id:"ssnc-annual-review-2026",company:"SS&C Technologies",date:new Date("2026-12-16"),isTop:!0,position:"Annual Review 2026",category:"Leadership",reviewer:"Colleague",preview:"...an <strong>excellent eye for UI</strong>... making the different products feel like part of the same ecosystem... <strong>Documentation and knowledge sharing</strong> are among her strongest qualities.",review:`<ul><li>Her code is clean, well-structured and easy to follow.</li>
+      <li>She also has an excellent eye for
+      UI and pays close attention to consistency across applications, making the different products feel
+      like part of the same ecosystem.</li>
+      <li>User experience is clearly one of her priorities. She thinks beyond simply making a feature work
+      and considers how users will interact with it.</li>
+      <li>She is comfortable asking questions and challenging requirements when something doesn't add up.
+      She doesn't simply accept assumptions but makes sure things are properly understood before they
+      become implementation problems.</li>
+      <li>Documentation and knowledge sharing are among her strongest qualities.</li>
+      <li>The platform status hub is an excellent example of her initiative and ability to identify
+      practical improvements. She recognised that project information was scattered across different
+      places and created a central hub bringing together projects, statuses, environments, tickets and
+      releases, with automated updates.</li>
+      <li>She approaches AI-generated output critically and validates it against the actual application
+      and requirements.</li>
+      <li>Her contribution goes beyond the applications she directly owns.</li></ul>
+      She has a great foundation to build on, and I think there's plenty of room for her to keep
+      surprising us with what she can deliver.`},{id:"ssnc-senior-frontend-developer",company:"SS&C Technologies",date:new Date("2026-02-01"),position:"Senior Frontend Developer",category:"Development",reviewer:"Tech Lead",review:`Madalina proved a very good knowledge of Angular and front-end technologies, which she
       successfully applied to our project. Although the complexity of the project is high, Madalina
       integrated well into the team and started delivering soon after joining the project. She proved she
       was a great team player.`},{id:"ssnc-tech-lead",company:"SS&C Technologies",date:new Date("2026-02-01"),isTop:!0,position:"Tech Lead",category:"Leadership",reviewer:"Tech Lead",preview:"...can independently <strong>take over and deliver complex features</strong>... constantly pays attention to details...",review:`Madalina proved to be a highly reliable and skilled front-end developer. She can independently

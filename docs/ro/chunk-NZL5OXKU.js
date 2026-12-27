@@ -1,4 +1,21 @@
-var i=[{id:"ssnc-senior-frontend-developer",company:"SS&C Technologies",date:new Date("2026-02-01"),position:"Senior Frontend Developer",category:"Dezvoltare",reviewer:"Tech Lead",review:`M\u0103d\u0103lina a dovedit o foarte bun\u0103 cunoa\u0219tere a Angular \u0219i a tehnologiilor front-end, pe care a
+var i=[{id:"ssnc-annual-review-2026",company:"SS&C Technologies",date:new Date("2026-12-16"),isTop:!0,position:"Evaluarea anual\u0103 2026",category:"Conducere",reviewer:"Coleg",preview:"...are un <strong>ochi excelent pentru UI</strong>... astfel \xEEnc\xE2t produsele diferite par parte din acela\u0219i ecosistem... <strong>Documentarea \u0219i \xEEmp\u0103rt\u0103\u0219irea cuno\u0219tin\u021Belor</strong> sunt printre cele mai puternice calit\u0103\u021Bi ale ei.",review:`<ul><li>Codul ei este curat, bine structurat \u0219i u\u0219or de urm\u0103rit.</li>
+      <li>Are \u0219i un ochi excelent pentru
+      UI \u0219i este foarte atent\u0103 la consecven\u021Ba dintre aplica\u021Bii, astfel \xEEnc\xE2t produsele diferite par parte
+      din acela\u0219i ecosistem.</li>
+      <li>Experien\u021Ba utilizatorului este clar una dintre priorit\u0103\u021Bile ei. G\xE2nde\u0219te dincolo de a face pur \u0219i
+      simplu o func\u021Bionalitate s\u0103 mearg\u0103 \u0219i se g\xE2nde\u0219te la cum vor interac\u021Biona utilizatorii cu ea.</li>
+      <li>Pune \xEEntreb\u0103ri f\u0103r\u0103 re\u021Binere \u0219i contest\u0103 cerin\u021Bele c\xE2nd ceva nu se leag\u0103. Nu accept\u0103 pur \u0219i
+      simplu presupunerile, ci se asigur\u0103 c\u0103 lucrurile sunt \xEEn\u021Belese corect \xEEnainte s\u0103 devin\u0103 probleme de
+      implementare.</li>
+      <li>Documentarea \u0219i \xEEmp\u0103rt\u0103\u0219irea cuno\u0219tin\u021Belor sunt printre cele mai puternice calit\u0103\u021Bi ale ei.</li>
+      <li>Hub-ul de status al platformei este un exemplu excelent al ini\u021Biativei ei \u0219i al capacit\u0103\u021Bii de a
+      identifica \xEEmbun\u0103t\u0103\u021Biri practice. A observat c\u0103 informa\u021Biile despre proiecte erau \xEEmpr\u0103\u0219tiate \xEEn
+      locuri diferite \u0219i a creat un hub central care adun\u0103 proiecte, statusuri, medii, tichete \u0219i versiuni,
+      cu actualiz\u0103ri automate.</li>
+      <li>Trateaz\u0103 critic rezultatele generate de AI \u0219i le verific\u0103 fa\u021B\u0103 de aplica\u021Bia real\u0103 \u0219i de cerin\u021Be.</li>
+      <li>Contribu\u021Bia ei dep\u0103\u0219e\u0219te aplica\u021Biile pe care le de\u021Bine direct.</li></ul>
+      Are o funda\u021Bie foarte bun\u0103 pe care s\u0103 construiasc\u0103 \u0219i cred c\u0103 are mult loc s\u0103 ne surprind\u0103 \xEEn
+      continuare cu ce poate livra.`},{id:"ssnc-senior-frontend-developer",company:"SS&C Technologies",date:new Date("2026-02-01"),position:"Senior Frontend Developer",category:"Dezvoltare",reviewer:"Tech Lead",review:`M\u0103d\u0103lina a dovedit o foarte bun\u0103 cunoa\u0219tere a Angular \u0219i a tehnologiilor front-end, pe care a
       aplicat-o cu succes \xEEn proiectul nostru. De\u0219i complexitatea proiectului este mare, M\u0103d\u0103lina s-a
       integrat bine \xEEn echip\u0103 \u0219i a \xEEnceput s\u0103 livreze la scurt timp dup\u0103 ce s-a al\u0103turat proiectului. A
       dovedit c\u0103 este un foarte bun coleg de echip\u0103.`},{id:"ssnc-tech-lead",company:"SS&C Technologies",date:new Date("2026-02-01"),isTop:!0,position:"Tech Lead",category:"Conducere",reviewer:"Tech Lead",preview:"...poate <strong>prelua \u0219i livra independent func\u021Bionalit\u0103\u021Bi complexe</strong>... este mereu atent\u0103 la detalii...",review:`M\u0103d\u0103lina s-a dovedit a fi un front-end developer foarte de \xEEncredere \u0219i priceput. Poate prelua
