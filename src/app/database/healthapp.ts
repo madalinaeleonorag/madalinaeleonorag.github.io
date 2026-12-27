@@ -196,7 +196,9 @@ export const HEALTHAPP = {
     { part: 'English and Romanian, with a language button', state: 'Built' },
     { part: 'Password for the backup file, saved back into the same file', state: 'Built' },
     { part: 'Tests with a screen reader and with real people', state: 'Next' },
-    { part: 'Installable app (PWA), family profiles, info texts per test, PDF export', state: 'Planned' },
+    { part: 'Installable app (PWA) that opens without internet', state: 'Built, published in the demo' },
+    { part: 'Family profiles: one record per person', state: 'Built' },
+    { part: 'General info for the 40 most common tests, with their source; print or save as PDF', state: 'Built' },
     { part: 'Accounts and sync across devices, after a privacy review', state: 'Later' },
   ],
 };
