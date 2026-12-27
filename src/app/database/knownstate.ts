@@ -45,7 +45,7 @@ export const KNOWNSTATE = {
     },
     {
       title: 'Releases',
-      text: 'Past, current and next releases. Each one answers "ready to release?" per project, from blockers, tickets of the version, builds, changes still waiting and environments. Then notes per project and the tickets of each version, new work apart from fixes. A calendar shows the phases and the days off in each country, and the dates can be added to Outlook, Google or Apple Calendar. One button turns all of it into a readiness report: the build on each environment, where environments drift apart, blockers and the decisions they ask for, ready to copy or save as a PDF.',
+      text: 'Past, current and next releases. Each one answers "ready to release?" per project, from blockers, tickets of the version, builds, changes still waiting and environments. Then notes per project and the tickets of each version, new work apart from fixes. A calendar shows the phases and the days off in each country, and the dates can be added to Outlook, Google or Apple Calendar. One button turns all of it into a readiness report: the build on each environment, where environments drift apart, blockers and the decisions they ask for, each with the person who owns it, who signs the release off, how to go back if it fails and how fresh each source is, ready to copy or save as a PDF. An agency can also send a client a link to a page with only their projects, without the internal side.',
     },
     {
       title: 'Guides',
@@ -53,7 +53,7 @@ export const KNOWNSTATE = {
     },
     {
       title: 'Forms and import',
-      text: 'Projects, releases, days off and guides are changed in forms with plain questions. Many projects can be added at once, from the Jira projects and repositories that the connected accounts can see.',
+      text: 'Projects, releases, days off and guides are changed in forms with plain questions. Many projects can be added at once, from the Jira projects and repositories that the connected accounts can see. Each client can have its own Jira and GitHub account, and a short first setup on Home ticks itself off.',
     },
     {
       title: 'Customize',
@@ -278,6 +278,6 @@ export const KNOWNSTATE = {
     { part: 'Still true?, ready to release, since your last visit, certificates, calendar file, PDF report, weeks by month, Start here', state: 'Built, tried with demo projects' },
     { part: 'Readiness report of a release; in the online demo, try it on your own repository', state: 'Built, published in the demo' },
     { part: 'Container that a company can install', state: 'Written, not yet built or installed' },
-    { part: 'Several Jira and GitHub accounts, one per client', state: 'Planned' },
+    { part: 'Several Jira and GitHub accounts, one per client; client links; first setup', state: 'Built, tried against a test server' },
   ],
 };

@@ -44,7 +44,7 @@ export const KNOWNSTATE = {
     },
     {
       title: 'Versiuni',
-      text: 'Versiunile trecute, cea actuală și cele viitoare. Fiecare răspunde la „gata de lansare?” pentru fiecare proiect, din blocaje, tichetele versiunii, build-uri, schimbările care încă așteaptă și medii. Apoi note pentru fiecare proiect și tichetele fiecărei versiuni, cu lucrul nou separat de reparații. Un calendar arată etapele și zilele libere din fiecare țară, iar datele pot fi adăugate în Outlook, Google sau Apple Calendar. Un singur buton face din toate acestea un raport de pregătire a lansării: build-ul de pe fiecare mediu, unde mediile nu mai rulează același lucru, blocajele și deciziile pe care le cer, gata de copiat sau de salvat ca PDF.',
+      text: 'Versiunile trecute, cea actuală și cele viitoare. Fiecare răspunde la „gata de lansare?” pentru fiecare proiect, din blocaje, tichetele versiunii, build-uri, schimbările care încă așteaptă și medii. Apoi note pentru fiecare proiect și tichetele fiecărei versiuni, cu lucrul nou separat de reparații. Un calendar arată etapele și zilele libere din fiecare țară, iar datele pot fi adăugate în Outlook, Google sau Apple Calendar. Un singur buton face din toate acestea un raport de pregătire a lansării: build-ul de pe fiecare mediu, unde mediile nu mai rulează același lucru, blocajele și deciziile pe care le cer, fiecare cu persoana care răspunde de ea, cine aprobă lansarea, cum se revine dacă ceva nu merge și cât de proaspătă e fiecare sursă, gata de copiat sau de salvat ca PDF. O agenție poate trimite și unui client un link către o pagină doar cu proiectele lui, fără partea internă.',
     },
     {
       title: 'Ghiduri',
@@ -52,7 +52,7 @@ export const KNOWNSTATE = {
     },
     {
       title: 'Formulare și import',
-      text: 'Proiectele, versiunile, zilele libere și ghidurile se modifică în formulare cu întrebări simple. Se pot adăuga multe proiecte odată, din proiectele Jira și repository-urile la care au acces conturile conectate.',
+      text: 'Proiectele, versiunile, zilele libere și ghidurile se modifică în formulare cu întrebări simple. Se pot adăuga multe proiecte odată, din proiectele Jira și repository-urile la care au acces conturile conectate. Fiecare client poate avea propriul cont Jira și GitHub, iar o primă configurare scurtă de pe Home se bifează singură.',
     },
     {
       title: 'Personalizare',
@@ -276,6 +276,6 @@ export const KNOWNSTATE = {
     { part: 'Mai e adevărat?, gata de lansare, de la ultima vizită, certificate, fișier de calendar, raport PDF, săptămâni pe luni, Start here', state: 'Gata, încercat cu proiecte demo' },
     { part: 'Raportul de pregătire a unei versiuni; în demo-ul online, încercarea pe propriul repository', state: 'Gata, publicat în demo' },
     { part: 'Container pe care o companie îl poate instala', state: 'Scris, încă neconstruit și neinstalat' },
-    { part: 'Mai multe conturi Jira și GitHub, câte unul pentru fiecare client', state: 'Planificat' },
+    { part: 'Mai multe conturi Jira și GitHub, câte unul pentru fiecare client; linkuri pentru clienți; prima configurare', state: 'Gata, încercate cu un server de test' },
   ],
 };
