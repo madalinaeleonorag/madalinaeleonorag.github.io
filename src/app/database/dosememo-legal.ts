@@ -84,7 +84,8 @@ const privacyEn: LegalDocument = {
     {
       heading: 'Web demo and direct download',
       paragraphs: [
-        'Until DoseMemo is on Google Play, a web demo and the Android installation file (APK) are offered at dosememo-demo.madalinaeleonora-gheorghe.workers.dev, hosted by Cloudflare. Cloudflare processes the technical information needed to deliver the pages and the file, such as your IP address, under its own privacy policy. The developer only sees anonymous totals, such as the number of requests.',
+        'Until DoseMemo is on Google Play, a web demo and the Android installation file (APK) are offered at dosememo-demo.madalinaeleonora-gheorghe.workers.dev, hosted by Cloudflare. Cloudflare processes the technical information needed to deliver the pages and the file, such as your IP address, under its own privacy policy. The developer only sees anonymous totals, such as the number of requests. Each download of the Android file adds one to a counter, which is the only thing stored: no IP address or other detail about who downloaded it. The portfolio shows that number.',
+        'In the app, About › Check for a new version opens the download page in your browser with the build number of your copy, so the page can say whether a newer one is out. It happens only when you tap it, and nothing else is sent; the app itself never connects to the internet.',
         'The demo starts with invented medications and keeps what you enter only in your browser. Nothing is sent to the developer or to a server, and clearing the browser\'s data for the site deletes it. Do not enter real health information in the demo; it cannot remind you of anything.',
       ],
     },
@@ -170,7 +171,8 @@ const privacyRo: LegalDocument = {
     {
       heading: 'Demo-ul web și descărcarea directă',
       paragraphs: [
-        'Până când DoseMemo apare pe Google Play, un demo web și fișierul de instalare pentru Android (APK) sunt oferite la dosememo-demo.madalinaeleonora-gheorghe.workers.dev, găzduite de Cloudflare. Cloudflare prelucrează informațiile tehnice necesare pentru a livra paginile și fișierul, cum ar fi adresa IP, conform propriei politici de confidențialitate. Dezvoltatorul vede doar totaluri anonime, cum ar fi numărul de accesări.',
+        'Până când DoseMemo apare pe Google Play, un demo web și fișierul de instalare pentru Android (APK) sunt oferite la dosememo-demo.madalinaeleonora-gheorghe.workers.dev, găzduite de Cloudflare. Cloudflare prelucrează informațiile tehnice necesare pentru a livra paginile și fișierul, cum ar fi adresa IP, conform propriei politici de confidențialitate. Dezvoltatorul vede doar totaluri anonime, cum ar fi numărul de accesări. Fiecare descărcare a fișierului pentru Android crește cu unu un contor, singurul lucru păstrat: nicio adresă IP și niciun alt detaliu despre cine l-a descărcat. Portofoliul afișează acest număr.',
+        'În aplicație, Despre › Caută o versiune nouă deschide pagina de descărcare în browser, cu numărul build-ului instalat, ca pagina să-ți spună dacă există unul mai nou. Se întâmplă doar când apeși și nu se trimite nimic altceva; aplicația nu se conectează niciodată la internet.',
         'Demo-ul pornește cu medicamente inventate și păstrează ce introduci doar în browserul tău. Nimic nu este trimis dezvoltatorului sau unui server, iar ștergerea datelor browserului pentru acest site le șterge. Nu introduce informații reale despre sănătate în demo; nu îți poate aminti nimic.',
       ],
     },

@@ -232,6 +232,8 @@ export const DOSEMEMO = {
     tryIt: {
       demoUrl: 'https://dosememo-demo.madalinaeleonora-gheorghe.workers.dev',
       androidUrl: 'https://dosememo-demo.madalinaeleonora-gheorghe.workers.dev/download/DoseMemo.apk',
+      installUrl: 'https://dosememo-demo.madalinaeleonora-gheorghe.workers.dev/android',
+      countUrl: 'https://dosememo-demo.madalinaeleonora-gheorghe.workers.dev/downloads.json',
     },
 
     privacy: [

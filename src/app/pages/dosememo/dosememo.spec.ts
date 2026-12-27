@@ -22,3 +22,14 @@ describe('DoseMemo', () => {
     expect(component).toBeTruthy();
   });
 });
+
+describe('roundedDownloads', () => {
+  it('hides small counts and rounds down the rest', async () => {
+    const { roundedDownloads } = await import('./dosememo');
+    expect(roundedDownloads(0)).toBeNull();
+    expect(roundedDownloads(9)).toBeNull();
+    expect(roundedDownloads(27)).toBe('20');
+    expect(roundedDownloads(149)).toBe('100');
+    expect(roundedDownloads(1234)).toBe('1200');
+  });
+});

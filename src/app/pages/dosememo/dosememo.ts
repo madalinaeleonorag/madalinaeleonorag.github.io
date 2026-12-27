@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { ChangeDetectionStrategy, Component, afterNextRender, inject, signal } from '@angular/core';
 import { NgTemplateOutlet } from '@angular/common';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { ActivatedRoute, Router, RouterLink } from '@angular/router';
@@ -9,6 +9,16 @@ import { Zoomable } from '../../components/image-viewer/zoomable';
 import { CASE_STUDY, DOSEMEMO_PAGE } from '../../i18n/case-studies';
 import { AssetPathPipe } from '../../pipes/asset-path-pipe';
 import { DOSEMEMO } from '../../database/dosememo';
+
+/**
+ * The Android download count, rounded down so a growing number reads well ("20+"): nothing below 10, then tens,
+ * fifties from 100 and hundreds from 1000.
+ */
+export function roundedDownloads(count: number): string | null {
+  if (!Number.isFinite(count) || count < 10) return null;
+  const step = count < 100 ? 10 : count < 1000 ? 50 : 100;
+  return String(Math.floor(count / step) * step);
+}
 
 // Fragments let each tab be shared directly, e.g. /projects/dosememo#architecture
 const TABS: Tab[] = DOSEMEMO_PAGE.tabs;
@@ -29,6 +39,17 @@ export class DoseMemo {
   protected readonly common = CASE_STUDY;
   readonly project = DOSEMEMO;
   readonly tabs = TABS;
+  /** Read in the browser from the demo's counter (one number, nothing about visitors); stays empty if it fails. */
+  readonly downloads = signal<string | null>(null);
+
+  constructor() {
+    afterNextRender(() => {
+      fetch(this.project.app.tryIt.countUrl)
+        .then((response) => response.json())
+        .then(({ downloads }: { downloads: number }) => this.downloads.set(roundedDownloads(downloads)))
+        .catch(() => undefined);
+    });
+  }
 
   selectedTab = toSignal(
     this.route.fragment.pipe(map((fragment) => Math.max(TAB_FRAGMENTS.indexOf(fragment ?? ''), 0))),
