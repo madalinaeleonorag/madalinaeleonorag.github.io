@@ -12,7 +12,7 @@ export const DOSEMEMO = {
   formerName: 'DoseSync',
   slogan: 'Programarea medicației pentru tratamente care nu încap într-un simplu memento zilnic.',
   tagline: 'Funcționează offline · Date private · Android (iOS mai târziu)',
-  status: 'Folosită zilnic pe telefonul meu Android și pregătită pentru Google Play',
+  status: 'Folosită zilnic pe telefonul meu Android. Poți încerca demo-ul web sau instala aplicația pentru Android până apare pe Google Play',
   techStack: ['Angular 21', 'Signals', 'Ionic', 'Capacitor', 'TypeScript', 'SQLCipher', 'Vitest'],
 
   hero: {
@@ -25,7 +25,7 @@ export const DOSEMEMO = {
     headline: 'Tratamentul tău, exact așa cum l-a scris medicul.',
     intro:
       'Majoritatea aplicațiilor de mementouri presupun o pastilă, în fiecare zi, la aceeași oră. DoseMemo se ocupă de restul: pastile doar în anumite zile ale lunii, un supliment doar iarna, o cură de 10 zile care îți urmează ciclul sau un medicament luat doar la nevoie. Îți amintește la timp, ține socoteala a ce a rămas și păstrează o evidență clară pentru medic.',
-    availability: 'Pregătită · în curând pe Google Play (Android)',
+    availability: 'Demo web și descărcare pentru Android · în curând pe Google Play',
 
     goodFit: [
       'Iei mai multe medicamente sau suplimente, după programe diferite.',
@@ -409,6 +409,7 @@ export const DOSEMEMO = {
   launch: [
     { step: 'Construită și folosită zilnic', status: 'Gata', text: 'Folosită în fiecare zi pe telefonul meu Android din noiembrie 2026, cu tratamentul meu real. Declarată pregătită pentru producție pe 14 decembrie 2026.' },
     { step: 'Versiunea de lansare', status: 'Gata', text: 'Android App Bundle semnat, pictograma aplicației, grafica pentru magazin, politica de confidențialitate și termenii publicate pe acest site. Versiunile se construiesc la cerere în GitHub Actions.' },
+    { step: 'Demo web și descărcare pentru Android', status: 'Gata', text: 'Din 27 decembrie 2026 oricine poate încerca DoseMemo în browser, cu un plan și două luni de istoric care se potrivesc calendarului vizitatorului, sau poate instala de acolo aplicația semnată pentru Android. Codul rămâne privat.' },
     { step: 'Play Console', status: 'Urmează', text: 'Un cont de dezvoltator de organizație: echipa Google Play a confirmat că aplicațiile medicale au nevoie de unul, iar mementourile pentru medicamente sunt trecute la Medical. Va fi o PFA cu număr D-U-N-S. Apoi prezentarea din magazin în engleză și română (schițată), formularul de siguranță a datelor („nu se colectează date”) și declarația pentru aplicații de sănătate.' },
     { step: 'Test închis', status: 'Urmează', text: 'Regula Google de 12 testeri timp de 14 zile e scrisă pentru conturile personale, deci n-ar trebui să se aplice unui cont de organizație. Un test scurt cu prieteni și foști colegi rămâne util pentru setările de baterie de pe alte mărci de telefoane.' },
     { step: 'Acces la producție', status: 'Mai târziu', text: 'Lansarea în producție după verificarea contului. Cine a testat aplicația o păstrează și primește actualizări.' },
@@ -589,7 +590,7 @@ type Recurrence =
   currentState: [
     {
       label: 'Construit',
-      text: 'Un motor de reguli în TypeScript pur, testat pe tratamentul de referință; stare cu Signals; doze luate, sărite și ratate; verificări de siguranță pentru dozele la nevoie și reguli de distanță între medicamente; mementouri native cu Am luat, Amână și Sari peste; stocare SQLite criptată; blocare cu PIN și biometrie; pauză, înregistrare ulterioară, estimarea stocului, istoricul dozelor, planificarea călătoriei cu situații proprii, programări cu mementouri; fusuri orare; șase limbi; teme deschise și închise cu culori de stare fixe, testate la contrast, și text care urmează mărimea din telefon; verificarea mementourilor, copii zilnice automate și sugestii de nume din lista EMA; o imagine pentru cardul de urgență desenată pe telefon; corectarea istoricului, previzualizarea restaurării și mutarea unei cure lunare pentru o lună; mai multe cutii per medicament, cu date de expirare proprii, notificări grupate pentru dozele de la aceeași oră, o pagină pentru corectarea datelor menstruației și un editor cu părțile opționale restrânse. 300 de teste unitare și 76 de verificări end-to-end în browser, inclusiv schimbarea orei, luni scurte, copii protejate și deteriorate, fusuri orare și un nume pentru fiecare control, pentru cititoarele de ecran.',
+      text: 'Un motor de reguli în TypeScript pur, testat pe tratamentul de referință; stare cu Signals; doze luate, sărite și ratate; verificări de siguranță pentru dozele la nevoie și reguli de distanță între medicamente; mementouri native cu Am luat, Amână și Sari peste; stocare SQLite criptată; blocare cu PIN și biometrie; pauză, înregistrare ulterioară, estimarea stocului, istoricul dozelor, planificarea călătoriei cu situații proprii, programări cu mementouri; fusuri orare; șase limbi; teme deschise și închise cu culori de stare fixe, testate la contrast, și text care urmează mărimea din telefon; verificarea mementourilor, copii zilnice automate și sugestii de nume din lista EMA; o imagine pentru cardul de urgență desenată pe telefon; corectarea istoricului, previzualizarea restaurării și mutarea unei cure lunare pentru o lună; mai multe cutii per medicament, cu date de expirare proprii, notificări grupate pentru dozele de la aceeași oră, o pagină pentru corectarea datelor menstruației și un editor cu părțile opționale restrânse; limba telefonului sau a browserului, până se alege alta; o versiune demo pentru web, cu plan și istoric inventate. Peste 300 de teste unitare și 76 de verificări end-to-end în browser, inclusiv schimbarea orei, luni scurte, copii protejate și deteriorate, fusuri orare și un nume pentru fiecare control, pentru cititoarele de ecran.',
     },
     { label: 'Încă nu', text: 'Un medicament își păstrează planurile anterioare cu datele lor, nu în tabele Regimen separate; mai este de făcut o verificare completă cu TalkBack pe telefon și nu există widgeturi pe ecranul principal. Urmează: publicarea pe Google Play.' },
   ],

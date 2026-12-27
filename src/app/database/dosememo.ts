@@ -14,7 +14,7 @@ export const DOSEMEMO = {
   formerName: 'DoseSync',
   slogan: "Medication scheduling for treatment plans that don't fit a simple daily reminder.",
   tagline: 'Offline-first · Privacy-first · Android (iOS later)',
-  status: 'In daily use on my Android phone and ready for Google Play',
+  status: 'In daily use on my Android phone. Try the web demo or install the Android app while it waits for Google Play',
   techStack: ['Angular 21', 'Signals', 'Ionic', 'Capacitor', 'TypeScript', 'SQLCipher', 'Vitest'],
 
   // Screenshots use made-up demo medications, never real health data.
@@ -29,7 +29,7 @@ export const DOSEMEMO = {
     headline: 'Your medication plan, the way your doctor actually wrote it.',
     intro:
       'Most reminder apps assume one pill, every day, at the same time. DoseMemo handles the rest: pills only on certain days of the month, a supplement only in winter, a 10-day course that follows your cycle, or a medicine you take only when you need it. It reminds you on time, keeps count of what is left, and keeps a clear record for your doctor.',
-    availability: 'Ready · coming to Google Play (Android)',
+    availability: 'Web demo and Android download · coming to Google Play',
 
     goodFit: [
       'You take several medicines or supplements on different schedules.',
@@ -419,6 +419,7 @@ export const DOSEMEMO = {
   launch: [
     { step: 'Built and used daily', status: 'Done', text: 'Used every day on my own Android phone since November 2026, with my real plan. Declared ready for production on 14 December 2026.' },
     { step: 'Release build', status: 'Done', text: 'Signed Android App Bundle, app icon, store graphics, privacy policy and terms published on this site. Builds run by hand in GitHub Actions.' },
+    { step: 'Web demo and Android download', status: 'Done', text: 'Since 27 December 2026 anyone can try DoseMemo in the browser, with a plan and two months of history that follow the visitor’s calendar, or install the signed Android app from the same place. The code stays private.' },
     { step: 'Play Console', status: 'Next', text: 'An organization developer account: Google Play support confirmed that medical apps need one, and medication reminders are listed under Medical. It will be a sole trader (PFA) with a D-U-N-S number. Then the store listing in English and Romanian (drafted), the data safety form (“no data collected”) and the health apps declaration.' },
     { step: 'Closed test', status: 'Next', text: 'Google’s rule of 12 testers for 14 days is written for personal accounts, so it should not apply to an organization one. A short test with friends and former colleagues is still useful to check battery settings on other phone brands.' },
     { step: 'Production access', status: 'Later', text: 'Release to production once the account is verified. Anyone who tested the app keeps it and gets updates.' },
@@ -601,7 +602,7 @@ type Recurrence =
   currentState: [
     {
       label: 'Built',
-      text: 'A pure TypeScript rule engine tested against the reference regimen; Signals state; taken, skipped and missed doses; PRN safety checks and keep-apart rules between medications; native reminders with Taken, Snooze and Skip actions; encrypted SQLite storage; PIN and biometric lock; pause, retroactive logging, supply estimate, adherence history, trip planner with per-trip situations, appointments with reminders; time zones; six languages; light and dark themes with fixed status colors, contrast-tested, and text that scales with the phone; a reminder check, automatic daily backups and medicine name suggestions from the EMA list; an emergency card image drawn on the phone; history corrections, a restore preview and moving a monthly course for one month; several boxes per medication with their own expiry dates, grouped notifications for doses at the same time, a page to correct period dates, and an editor with optional parts folded. 300 unit tests and 76 end-to-end browser checks, including clock changes, short months, protected and damaged backups, time zones and a name for every control for screen readers.',
+      text: 'A pure TypeScript rule engine tested against the reference regimen; Signals state; taken, skipped and missed doses; PRN safety checks and keep-apart rules between medications; native reminders with Taken, Snooze and Skip actions; encrypted SQLite storage; PIN and biometric lock; pause, retroactive logging, supply estimate, adherence history, trip planner with per-trip situations, appointments with reminders; time zones; six languages; light and dark themes with fixed status colors, contrast-tested, and text that scales with the phone; a reminder check, automatic daily backups and medicine name suggestions from the EMA list; an emergency card image drawn on the phone; history corrections, a restore preview and moving a monthly course for one month; several boxes per medication with their own expiry dates, grouped notifications for doses at the same time, a page to correct period dates, and an editor with optional parts folded; the phone’s or browser’s language until another is chosen; a web demo build with its own invented plan and history. Over 300 unit tests and 76 end-to-end browser checks, including clock changes, short months, protected and damaged backups, time zones and a name for every control for screen readers.',
     },
     { label: 'Not yet', text: 'A medication keeps its earlier plans with their dates rather than separate Regimen tables, a full TalkBack check on a phone is still to do, and there are no home-screen widgets. Next: publishing on Google Play.' },
   ],

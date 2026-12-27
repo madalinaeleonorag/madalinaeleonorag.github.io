@@ -15,7 +15,7 @@ export const PROJECTS: Project[] = [
     type: 'Product Case Study · In Progress',
     group: 'product',
     description:
-      "An offline-first, privacy-first medication app for treatment plans that don't fit a simple daily reminder. From problem discovery and market analysis to a composable schedule rule engine and native reminders, in daily use on Android and ready for Google Play.",
+      "An offline-first, privacy-first medication app for treatment plans that don't fit a simple daily reminder. From problem discovery and market analysis to a composable schedule rule engine and native reminders, in daily use on Android, with a live web demo while it waits for Google Play.",
     techStack: ['Angular 21', 'Signals', 'Ionic', 'Capacitor', 'Product Discovery'],
     imageUrl: 'dosememo/preview.webp',
     caseStudyUrl: '/projects/dosememo',
