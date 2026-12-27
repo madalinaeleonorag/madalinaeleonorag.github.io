@@ -63,8 +63,8 @@ export const HEALTHAPP = {
   screens: [
     {
       image: 'healthapp/evolution.webp',
-      alt: 'Istoricul unei analize: un grafic pe doi ani cu intervalul de referință ca bandă, prima valoare sub el, în roșu, și restul în interval',
-      caption: 'O analiză pe doi ani. Banda este intervalul tipărit pe ultimul buletin.',
+      alt: 'Istoricul unei analize: un grafic pe doi ani cu intervalul de referință al fiecărui buletin ca bandă, prima valoare sub el, în roșu, și restul în interval',
+      caption: 'O analiză pe doi ani. În spatele fiecărui punct, banda este intervalul tipărit pe acel buletin.',
     },
     {
       image: 'healthapp/labs.webp',
@@ -192,6 +192,6 @@ export const HEALTHAPP = {
     { part: 'Un buletin întreg dintr-un PDF sau o poză, citit în browser', state: 'Construit' },
     { part: 'Mai multe analize pe același grafic', state: 'Construit' },
     { part: 'Engleză și română, cu buton de limbă', state: 'Construite' },
-    { part: 'Parolă pentru fișierul de backup', state: 'Planificat' },
+    { part: 'Parolă pentru fișierul de backup, salvat înapoi în același fișier', state: 'Construit' },
   ],
 };

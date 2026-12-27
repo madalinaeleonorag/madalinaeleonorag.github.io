@@ -64,8 +64,8 @@ export const HEALTHAPP = {
   screens: [
     {
       image: 'healthapp/evolution.webp',
-      alt: 'History of one test: a line chart over two years with the reference range as a band, the first value below it in red and the rest inside',
-      caption: 'One test over two years. The band is the range printed on the latest report.',
+      alt: 'History of one test: a line chart over two years with the reference range of each report as a band, the first value below it in red and the rest inside',
+      caption: 'One test over two years. Behind each point, the band is the range printed on that report.',
     },
     {
       image: 'healthapp/labs.webp',
@@ -194,6 +194,6 @@ export const HEALTHAPP = {
     { part: 'A whole lab report from a PDF or a photo, read in the browser', state: 'Built' },
     { part: 'Several tests on one chart', state: 'Built' },
     { part: 'English and Romanian, with a language button', state: 'Built' },
-    { part: 'Password for the backup file', state: 'Planned' },
+    { part: 'Password for the backup file, saved back into the same file', state: 'Built' },
   ],
 };
