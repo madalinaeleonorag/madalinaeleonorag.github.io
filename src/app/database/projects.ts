@@ -19,6 +19,7 @@ export const PROJECTS: Project[] = [
     techStack: ['Angular 21', 'Signals', 'Ionic', 'Capacitor', 'Product Discovery'],
     imageUrl: 'dosememo/preview.webp',
     caseStudyUrl: '/projects/dosememo',
+    liveUrl: 'https://dosememo-demo.madalinaeleonora-gheorghe.workers.dev',
   },
   {
     id: 'knownstate',
@@ -30,6 +31,7 @@ export const PROJECTS: Project[] = [
     techStack: ['Product Thinking', 'Angular 21', 'Signals', 'Node.js', 'GitHub and Jira APIs'],
     imageUrl: 'knownstate/home.webp',
     caseStudyUrl: '/projects/knownstate',
+    liveUrl: 'https://knownstate-demo.madalinaeleonora-gheorghe.workers.dev/',
   },
   {
     id: 'university-rating',
