@@ -125,6 +125,16 @@ export const KNOWNSTATE_PAGE = {
   state: 'State',
 };
 
+export const HEALTHAPP_PAGE = {
+  whereDataLives: 'Where the data lives',
+  screens: 'Screens',
+  decisions: 'Decisions',
+  howItIsBuilt: 'How it is built',
+  today: 'Where it is today',
+  part: 'Part',
+  state: 'State',
+};
+
 /** Waffic and UniversityRating (pages/project-case-study). */
 export const THESIS_PAGE = {
   tabs: { product: 'Product', architecture: 'Architecture & Development', thesis: 'Thesis' },

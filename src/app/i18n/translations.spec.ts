@@ -13,6 +13,8 @@ import * as experience from '../database/experience';
 import * as experienceRo from '../database/ro/experience';
 import * as expertise from '../database/expertise';
 import * as expertiseRo from '../database/ro/expertise';
+import * as healthapp from '../database/healthapp';
+import * as healthappRo from '../database/ro/healthapp';
 import * as knownstate from '../database/knownstate';
 import * as knownstateRo from '../database/ro/knownstate';
 import * as projects from '../database/projects';
@@ -78,6 +80,7 @@ describe('Romanian version', () => {
     ['education', education, educationRo],
     ['experience', experience, experienceRo],
     ['expertise', expertise, expertiseRo],
+    ['healthapp', healthapp, healthappRo],
     ['knownstate', knownstate, knownstateRo],
     ['projects', projects, projectsRo],
     ['reviews', reviews, reviewsRo],

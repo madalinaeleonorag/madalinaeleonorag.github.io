@@ -34,6 +34,18 @@ export const PROJECTS: Project[] = [
     liveUrl: 'https://knownstate-demo.madalinaeleonora-gheorghe.workers.dev/',
   },
   {
+    id: 'healthapp',
+    title: 'HealthApp',
+    type: 'Personal Product · Health Record',
+    group: 'product',
+    description:
+      'A personal health record that brings consultations, lab results and medical documents from every clinic into one place: each value over time with its own lab\'s range, one search, and the check-ups that are due. Local-first: online, the data stays in the browser tab and leaves only as a file I download.',
+    techStack: ['Angular 21', 'Signals', 'IndexedDB', 'Local-first', 'Accessibility'],
+    imageUrl: 'healthapp/home.webp',
+    caseStudyUrl: '/projects/healthapp',
+    liveUrl: 'https://healthapp-demo.madalinaeleonora-gheorghe.workers.dev/',
+  },
+  {
     id: 'university-rating',
     title: 'UniversityRating',
     type: "Master's Thesis · 2020",

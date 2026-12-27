@@ -125,6 +125,16 @@ export const KNOWNSTATE_PAGE = {
   state: 'Stadiu',
 };
 
+export const HEALTHAPP_PAGE = {
+  whereDataLives: 'Unde stau datele',
+  screens: 'Ecrane',
+  decisions: 'Decizii',
+  howItIsBuilt: 'Cum este construit',
+  today: 'Stadiul actual',
+  part: 'Parte',
+  state: 'Stadiu',
+};
+
 export const THESIS_PAGE = {
   tabs: { product: 'Produs', architecture: 'Arhitectură și dezvoltare', thesis: 'Lucrarea' },
   idea: 'Ideea',

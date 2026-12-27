@@ -1,0 +1,32 @@
+@use '../../../styles/breakpoints' as *;
+@use '../../../styles/case-study';
+
+// A web app: wide screenshots instead of phone frames (same layout as Knownstate).
+.shot img {
+  height: auto;
+  aspect-ratio: 16 / 10;
+  border-radius: var(--radius-md);
+}
+
+.hero {
+  @media (min-width: $breakpoint-md) {
+    grid-template-columns: 1fr 1.3fr;
+  }
+
+  &__visual .shot {
+    max-width: none;
+  }
+}
+
+.hero__demo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 16px;
+  margin-top: 24px;
+
+  span {
+    opacity: 0.75;
+    font-size: 0.9rem;
+  }
+}

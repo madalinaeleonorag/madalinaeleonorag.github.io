@@ -198,6 +198,11 @@ export const UI = {
       description:
         'Knownstate is a status hub for following many projects at once: releases, tickets, pull requests, environments and blockers in one place.',
     },
+    healthapp: {
+      title: 'HealthApp: a personal health record from every clinic',
+      description:
+        'HealthApp is a local-first personal health record: consultations, lab results over time and medical documents from every clinic, in one place. Case study and live demo.',
+    },
     waffic: {
       title: 'Waffic: weather and traffic in one web app | Bachelor’s thesis',
       description:

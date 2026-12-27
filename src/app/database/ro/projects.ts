@@ -34,6 +34,18 @@ export const PROJECTS: Project[] = [
     liveUrl: 'https://knownstate-demo.madalinaeleonora-gheorghe.workers.dev/',
   },
   {
+    id: 'healthapp',
+    title: 'HealthApp',
+    type: 'Produs personal · Dosar medical',
+    group: 'product',
+    description:
+      'Un dosar medical personal care adună consultațiile, analizele și documentele medicale de la toate clinicile într-un singur loc: fiecare valoare în timp, cu intervalul laboratorului ei, o singură căutare și controalele care urmează. Datele rămân local: online, stau în fila browserului și ies doar ca fișier descărcat de mine.',
+    techStack: ['Angular 21', 'Signals', 'IndexedDB', 'Local-first', 'Accesibilitate'],
+    imageUrl: 'healthapp/home.webp',
+    caseStudyUrl: '/projects/healthapp',
+    liveUrl: 'https://healthapp-demo.madalinaeleonora-gheorghe.workers.dev/',
+  },
+  {
     id: 'university-rating',
     title: 'UniversityRating',
     type: 'Lucrare de disertație · 2020',

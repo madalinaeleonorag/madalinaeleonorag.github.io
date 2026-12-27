@@ -102,6 +102,16 @@ export const routes: Routes = [
       description: t.knownstate.description,
     },
   },
+  {
+    path: 'projects/healthapp',
+    loadComponent: () => import('./pages/healthapp/healthapp').then((m) => m.Healthapp),
+    title: t.healthapp.title,
+    data: {
+      breadcrumb: 'HealthApp',
+      breadcrumbParent: { label: t.projects.breadcrumb, link: '/projects' },
+      description: t.healthapp.description,
+    },
+  },
   // Addresses from before the renames (14 and 16 December 2026) keep working.
   { path: 'projects/platform-hub', redirectTo: '/projects/knownstate', pathMatch: 'full' },
   { path: 'projects/dosesync', redirectTo: '/projects/dosememo', pathMatch: 'full' },

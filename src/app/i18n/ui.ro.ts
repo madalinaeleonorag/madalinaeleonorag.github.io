@@ -202,6 +202,11 @@ export const UI = {
       description:
         'Knownstate este un panou de stare pentru mai multe proiecte deodată: versiuni, tichete, pull requests, medii și blocaje, într-un singur loc.',
     },
+    healthapp: {
+      title: 'HealthApp: un dosar medical personal, de la toate clinicile',
+      description:
+        'HealthApp este un dosar medical personal care păstrează datele local: consultații, analize în timp și documente medicale de la toate clinicile, într-un singur loc. Studiu de caz și demo.',
+    },
     waffic: {
       title: 'Waffic: vremea și traficul într-o aplicație web | Lucrare de licență',
       description:
