@@ -123,6 +123,22 @@
   </section>
 
   <section class="block">
+    <h2>{{ common.accessibility }}</h2>
+    @for (paragraph of project.accessibility; track $index) {
+      <p>{{ paragraph }}</p>
+    }
+  </section>
+
+  <section class="block">
+    <h2>{{ common.learned }}</h2>
+    <ul class="list">
+      @for (lesson of project.learned; track $index) {
+        <li>{{ lesson }}</li>
+      }
+    </ul>
+  </section>
+
+  <section class="block">
     <h2>{{ t.today }}</h2>
     <div class="table-wrap">
       <table>

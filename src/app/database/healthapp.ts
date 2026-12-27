@@ -45,7 +45,7 @@ export const HEALTHAPP = {
     },
     {
       title: 'Add',
-      text: 'A document, a consultation or a single result, in forms with plain questions. A result shows how it will appear, with its status, before it is saved. What I add can be edited and deleted.',
+      text: 'A lab report from a PDF or a photo: the app reads it in the browser and suggests the results, which I confirm one by one. Or a document, a consultation or a single result, in forms with plain questions. A result shows how it will appear, with its status, before it is saved. What I add can be edited and deleted.',
     },
     {
       title: 'Clinical summary',
@@ -151,7 +151,7 @@ export const HEALTHAPP = {
     {
       title: 'No outside service reads the documents',
       why: 'Sending medical documents to an AI or OCR service would mean they leave my computer.',
-      tradeOff: 'A new result is typed in by hand, which takes a few seconds per value.',
+      tradeOff: 'The text of a report is read inside the browser tab. A scan takes a few seconds, and every value is shown for checking before it is saved.',
     },
     {
       title: 'Accessible forms',
@@ -173,6 +173,16 @@ export const HEALTHAPP = {
       { name: 'Versions', text: 'The personal version keeps data in IndexedDB; the online version and the demo keep it in memory only, behind a strict Content Security Policy.' },
     ],
   },
+  accessibility: [
+    'I checked the public demo with axe-core 4.14, against WCAG 2.2 AA and its best-practice rules: 21 pages, in English and Romanian, in the dark and the light theme. The first run found five kinds of problems: button names that did not contain their visible text, a label on an element that cannot carry one, two landmarks with the same name, a skipped heading level and grey text at 3.5:1 in the light theme. All are fixed, and the run now finds none.',
+    'By hand: the main pages work with the keyboard alone, with a skip link and a visible focus ring, and at 320 pixels wide nothing scrolls sideways. A real screen reader is still to try.',
+  ],
+  learned: [
+    'Real documents are messier than any example. The same test has a different name at every lab, and a range can be printed in many ways. The parser became reliable only once I compared its whole output on my own record before and after every change, so a fix in one place could not quietly break another.',
+    'Privacy shaped the architecture more than any library. Keeping health data off every server led to an online version that stores nothing, to text recognition that runs in the tab, and to a security policy that lets the page contact no other site.',
+    'Automated checks find what can be measured, not everything. Axe found the contrast and naming problems in minutes; the order of the keyboard and the wording still needed a person going through every screen.',
+    'Building for myself first keeps the scope honest: every screen has to answer a question I really ask.',
+  ],
   // Keep in step with ../health-app/docs/development-plan.md.
   roadmap: [
     { part: 'Home, consultations, hospital stays, investigations, documents', state: 'Built, used with my own record' },
@@ -181,7 +191,8 @@ export const HEALTHAPP = {
     { part: 'Adding, editing and deleting documents, consultations and results', state: 'Built' },
     { part: 'Backup file and restore; online version without storage', state: 'Built, online since December 2026' },
     { part: 'Import from documents, with local OCR', state: 'Built, run on my own record' },
-    { part: 'A whole lab report with many results at once', state: 'Planned' },
+    { part: 'A whole lab report from a PDF or a photo, read in the browser', state: 'Built' },
+    { part: 'Several tests on one chart', state: 'Built' },
     { part: 'English and Romanian, with a language button', state: 'Built' },
     { part: 'Password for the backup file', state: 'Planned' },
   ],

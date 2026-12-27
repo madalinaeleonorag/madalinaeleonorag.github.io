@@ -17,6 +17,8 @@ export const CASE_STUDY = {
   tradeOff: 'Compromis',
   systemOverview: 'Privire de ansamblu asupra sistemului',
   layers: 'Straturi',
+  accessibility: 'Verificarea accesibilității',
+  learned: 'Ce am învățat',
 };
 
 export const DOSEMEMO_PAGE = {

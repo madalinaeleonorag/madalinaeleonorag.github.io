@@ -44,7 +44,7 @@ export const HEALTHAPP = {
     },
     {
       title: 'Adaugă',
-      text: 'Un document, o consultație sau un rezultat, în formulare cu întrebări simple. Un rezultat arată cum va apărea, cu statusul lui, înainte de salvare. Ce adaug pot edita și șterge.',
+      text: 'Un buletin de analize dintr-un PDF sau o poză: aplicația îl citește în browser și propune rezultatele, pe care le confirm pe rând. Sau un document, o consultație ori un rezultat, în formulare cu întrebări simple. Un rezultat arată cum va apărea, cu statusul lui, înainte de salvare. Ce adaug pot edita și șterge.',
     },
     {
       title: 'Rezumat clinic',
@@ -150,7 +150,7 @@ export const HEALTHAPP = {
     {
       title: 'Niciun serviciu din afară nu citește documentele',
       why: 'Dacă aș trimite documentele medicale unui serviciu de AI sau de OCR, ele ar pleca de pe calculatorul meu.',
-      tradeOff: 'Un rezultat nou se scrie de mână, câteva secunde pentru fiecare valoare.',
+      tradeOff: 'Textul unui buletin se citește în tabul browserului. O scanare durează câteva secunde, iar fiecare valoare apare spre verificare înainte de salvare.',
     },
     {
       title: 'Formulare accesibile',
@@ -172,6 +172,16 @@ export const HEALTHAPP = {
       { name: 'Versiuni', text: 'Versiunea personală păstrează datele în IndexedDB; versiunea online și demo-ul le țin doar în memorie, în spatele unei politici de securitate stricte (Content Security Policy).' },
     ],
   },
+  accessibility: [
+    'Am verificat demo-ul public cu axe-core 4.14, după WCAG 2.2 AA și regulile lui de bune practici: 21 de pagini, în engleză și în română, în tema întunecată și în cea luminoasă. Prima rulare a găsit cinci feluri de probleme: nume de butoane care nu conțineau textul vizibil, o etichetă pe un element care nu o poate purta, două repere cu același nume, un nivel de titlu sărit și text gri la 3,5:1 în tema luminoasă. Toate sunt reparate, iar acum rularea nu mai găsește nimic.',
+    'De mână: paginile principale merg doar cu tastatura, cu link de sărit la conținut și focus vizibil, iar la 320 de pixeli lățime nimic nu se derulează în lateral. Un cititor de ecran real urmează să-l încerc.',
+  ],
+  learned: [
+    'Documentele reale sunt mai încâlcite decât orice exemplu. Același test are alt nume la fiecare laborator, iar un interval poate fi scris în multe feluri. Parserul a devenit de încredere abia când am comparat tot ce scoate din dosarul meu înainte și după fiecare schimbare, ca o reparație într-un loc să nu strice altceva pe tăcute.',
+    'Confidențialitatea a modelat arhitectura mai mult decât orice bibliotecă. Ca datele de sănătate să nu ajungă pe niciun server, am ajuns la o versiune online care nu păstrează nimic, la recunoașterea textului direct în tab și la o politică de securitate care nu lasă pagina să contacteze alt site.',
+    'Verificările automate găsesc ce se poate măsura, nu tot. Axe a găsit în câteva minute problemele de contrast și de nume; ordinea de la tastatură și formulările au cerut tot un om care să treacă prin fiecare ecran.',
+    'Faptul că o construiesc întâi pentru mine ține scopul cinstit: fiecare ecran trebuie să răspundă la o întrebare pe care chiar mi-o pun.',
+  ],
   roadmap: [
     { part: 'Acasă, consultații, internări, investigații, documente', state: 'Construite, folosite cu dosarul meu' },
     { part: 'Analizele în timp, tabel și CSV', state: 'Construite' },
@@ -179,7 +189,8 @@ export const HEALTHAPP = {
     { part: 'Adăugarea, editarea și ștergerea documentelor, consultațiilor și rezultatelor', state: 'Construite' },
     { part: 'Fișier de backup și restaurare; versiunea online fără stocare', state: 'Construite, online din decembrie 2026' },
     { part: 'Import din documente, cu OCR local', state: 'Construit, rulat pe dosarul meu' },
-    { part: 'Un buletin întreg, cu mai multe rezultate deodată', state: 'Planificat' },
+    { part: 'Un buletin întreg dintr-un PDF sau o poză, citit în browser', state: 'Construit' },
+    { part: 'Mai multe analize pe același grafic', state: 'Construit' },
     { part: 'Engleză și română, cu buton de limbă', state: 'Construite' },
     { part: 'Parolă pentru fișierul de backup', state: 'Planificat' },
   ],

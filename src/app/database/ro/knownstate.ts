@@ -250,6 +250,16 @@ export const KNOWNSTATE = {
       { name: 'Aplicația web', text: 'Arată cea mai recentă stare. Se conectează doar cât timp tabul este vizibil, pentru că un browser permite șase conexiuni la o adresă, iar mai multe taburi deschise ar bloca-o.' },
     ],
   },
+  accessibility: [
+    'Am verificat demo-ul public cu axe-core 4.14, după WCAG 2.2 AA și regulile lui de bune practici: 20 de pagini, în tema întunecată și în cea luminoasă. A găsit o singură problemă: în calendarul de lansări, zilele lunii următoare erau estompate cu totul, așa că numele fazelor scădeau la circa 2.2:1. Acum doar data și bara sunt mai șterse, textul își păstrează contrastul, iar rularea nu mai găsește nimic.',
+    'Fiecare stare are un semn și un cuvânt, nu doar o culoare. O trecere completă cu tastatura și cu un cititor de ecran urmează.',
+  ],
+  learned: [
+    'Necunoscut nu înseamnă zero. Cel mai greu de ținut peste tot a fost să arăt „nu am putut verifica” în loc de un verde, pentru că un verde greșit e mai rău decât un gol.',
+    'Numele libere au nevoie de sensuri fixe. O firmă poate redenumi orice stare, dar regulile se uită doar la ce înseamnă starea, așa că personalizarea nu schimbă niciodată ce cere atenție.',
+    'Un demo care implementează aceeași interfață ca sursele reale ține aplicația cinstită: capturile și înregistrarea vin din codul pe care l-ar rula oamenii.',
+    'Rezumatul săptămânal e un produs în sine: aceleași fapte, scrise ca ce s-a schimbat, ce are nevoie de cineva și cine se ocupă.',
+  ],
   roadmap: [
     { part: 'Acasă, Săptămâna aceasta, Proiecte, paginile proiectelor și Medii', state: 'Gata' },
     { part: 'Versiuni, calendar și Ghiduri', state: 'Gata' },

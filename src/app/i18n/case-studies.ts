@@ -18,6 +18,8 @@ export const CASE_STUDY = {
   tradeOff: 'Trade-off',
   systemOverview: 'System overview',
   layers: 'Layers',
+  accessibility: 'Accessibility check',
+  learned: 'What I learned',
 };
 
 export const DOSEMEMO_PAGE = {

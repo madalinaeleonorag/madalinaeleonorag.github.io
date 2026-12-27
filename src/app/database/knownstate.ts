@@ -251,6 +251,16 @@ export const KNOWNSTATE = {
       { name: 'Web app', text: 'Shows the latest state. It connects only while its tab is visible, because a browser allows six connections to one address and more open tabs would freeze it.' },
     ],
   },
+  accessibility: [
+    'I checked the public demo with axe-core 4.14, against WCAG 2.2 AA and its best-practice rules: 20 pages, in the dark and the light theme. It found one problem: in the release calendar, the days of the next month were faded as a whole, so their phase names dropped to about 2.2:1. Now only the date and the bar are fainter and the text keeps its contrast, and the run finds nothing.',
+    'Every health and state has a sign and a word, not only a colour. A full pass with the keyboard and a screen reader is still to do.',
+  ],
+  learned: [
+    'Unknown is not zero. The hardest rule to keep everywhere was showing "could not check" instead of a green light, because a wrong green is worse than a gap.',
+    'Free names need fixed meanings. A company can rename every state, but the rules look only at what a state means, so customizing never changes what needs attention.',
+    'A demo that implements the same interface as the real sources keeps the app honest: the screenshots and the recording come from the code people would run.',
+    'The weekly summary is its own product: the same facts, written as what changed, what needs someone and who has it.',
+  ],
   // Move each state along as it happens; the source is docs/roadmap.md in the status-hub repo.
   roadmap: [
     { part: 'Home, This week, Projects, project pages and Environments', state: 'Built' },
