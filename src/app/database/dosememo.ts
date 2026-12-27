@@ -70,12 +70,12 @@ export const DOSEMEMO = {
         title: "Taken, skipped or later",
         text: "Real days do not always follow the plan, so the record can say what really happened.",
         shots: [
-          { image: 'dosememo/reasons.webp', alt: "A list asking why a dose is skipped: doctor’s advice, side effects, feeling unwell, ran out, away from home, other", caption: "Skipping asks for a reason" },
+          { image: 'dosememo/reasons.webp', alt: "A list asking why a dose is skipped: doctor’s advice, side effects, feeling unwell, ran out, away from home, other", caption: "A reason, if you want one" },
           { image: 'dosememo/appointments.webp', alt: "Today view with a dentist appointment at 16:30 above the doses, and “Shift times” in the Up next heading", caption: "Today’s appointment first, and Shift times" },
         ],
         features: [
           { title: "One tap, with undo", text: "Record a dose now or at the time you took it. A mistake can be undone." },
-          { title: "Skipped, with a reason", text: "Side effects, ran out, doctor’s advice: useful to know at the next visit." },
+          { title: "Skipped, with a reason if you like", text: "One tap to skip, or add why: side effects, ran out, doctor’s advice. Useful to know at the next visit." },
           { title: "Move today’s doses", text: "A late start or a fasting blood test? Move the remaining doses one to three hours later, reminders included." },
         ],
       },
@@ -86,7 +86,7 @@ export const DOSEMEMO = {
           { image: 'dosememo/reminders.webp', alt: "Last slide of the welcome tour: reminders with Taken, Snooze and Skip", caption: "Taken, Snooze or Skip" },
         ],
         features: [
-          { title: "Answer from the notification", text: "Taken, Snooze and Skip work without opening the app. Medication names can be hidden on the lock screen." },
+          { title: "Answer from the notification", text: "The medication’s name is the title, so a glance says what to take. Taken, Snooze and Skip work without opening the app, and names can be hidden on the lock screen." },
           { title: "It waits for you", text: "Doses at the same time come as one group with one sound. An unanswered one stays on screen and, if you like, rings again every 5 minutes." },
           { title: "Reminder check", text: "One page finds the Android settings that can delay reminders and helps you fix each one." },
         ],
@@ -178,7 +178,7 @@ export const DOSEMEMO = {
         features: [
           { title: "Taken, skipped and missed", text: "Over 7 or 30 days, per medication and day by day." },
           { title: "Patterns, without AI", text: "Plain facts such as “14:00 doses at weekends: 5 of 11 missed”. No judgment and no advice." },
-          { title: "Corrections", text: "Fix a dose that was recorded wrong. The stock follows the change." },
+          { title: "Corrections", text: "Fix a dose that was recorded wrong. The stock follows the change, and the row keeps what it said before." },
         ],
       },
       {
@@ -604,7 +604,7 @@ type Recurrence =
   currentState: [
     {
       label: 'Built',
-      text: 'A pure TypeScript rule engine tested against the reference regimen; Signals state; taken, skipped and missed doses; PRN safety checks and keep-apart rules between medications; native reminders with Taken, Snooze and Skip actions; encrypted SQLite storage; PIN and biometric lock; pause, retroactive logging, supply estimate, adherence history, trip planner with per-trip situations, appointments with reminders; time zones; six languages; light and dark themes with fixed status colors, contrast-tested, and text that scales with the phone; a reminder check, automatic backups (weekly by default) and medicine name suggestions from the EMA list; an emergency card image drawn on the phone; history corrections, a restore preview and moving a monthly course for one month; several boxes per medication with their own expiry dates, grouped notifications for doses at the same time, a page to correct period dates, and an editor with optional parts folded; the phone’s or browser’s language until another is chosen; a web demo build with its own invented plan and history. Over 300 unit tests and 76 end-to-end browser checks, including clock changes, short months, protected and damaged backups, time zones and a name for every control for screen readers.',
+      text: 'A pure TypeScript rule engine tested against the reference regimen; Signals state; taken, skipped and missed doses; PRN safety checks and keep-apart rules between medications; native reminders with Taken, Snooze and Skip actions; encrypted SQLite storage; PIN and biometric lock; pause, retroactive logging, supply estimate, adherence history, trip planner with per-trip situations, appointments with reminders; time zones; six languages; light and dark themes with fixed status colors, contrast-tested, and text that scales with the phone; a reminder check, automatic backups (weekly by default) and medicine name suggestions from the EMA list; an emergency card image drawn on the phone; history corrections that keep what a record said before, a restore preview and moving a monthly course for one month; several boxes per medication with their own expiry dates, grouped notifications for doses at the same time, a page to correct period dates, and an editor with optional parts folded; the phone’s or browser’s language until another is chosen; a web demo build with its own invented plan and history. Over 300 unit tests and 76 end-to-end browser checks, including clock changes, short months, protected and damaged backups, time zones and a name for every control for screen readers.',
     },
     { label: 'Not yet', text: 'A medication keeps its earlier plans with their dates rather than separate Regimen tables, a full TalkBack check on a phone is still to do, and there are no home-screen widgets. Next: publishing on Google Play.' },
   ],

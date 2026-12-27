@@ -65,12 +65,12 @@ export const DOSEMEMO = {
         title: 'Luată, sărită sau mai târziu',
         text: 'Zilele reale nu urmează mereu planul, așa că evidența poate spune ce s-a întâmplat de fapt.',
         shots: [
-          { image: 'dosememo/reasons.webp', alt: 'O listă care întreabă de ce e sărită o doză: sfatul medicului, reacții adverse, stare de rău, s-a terminat, plecat de acasă, altceva', caption: 'Când sari peste, alegi un motiv' },
+          { image: 'dosememo/reasons.webp', alt: 'O listă care întreabă de ce e sărită o doză: sfatul medicului, reacții adverse, stare de rău, s-a terminat, plecat de acasă, altceva', caption: 'Un motiv, dacă vrei' },
           { image: 'dosememo/appointments.webp', alt: 'Ecranul Azi cu o programare la dentist la 16:30 deasupra dozelor și cu mutarea orelor în antetul dozelor care urmează', caption: 'Programarea de azi, prima, și mutarea orelor' },
         ],
         features: [
           { title: 'O atingere, cu anulare', text: 'Înregistrezi o doză acum sau la ora la care ai luat-o. O greșeală se poate anula.' },
-          { title: 'Sărită, cu un motiv', text: 'Reacții adverse, s-a terminat, sfatul medicului: bine de știut la următoarea vizită.' },
+          { title: 'Sărită, cu motiv dacă vrei', text: 'Sari peste dintr-o atingere sau spui de ce: reacții adverse, s-a terminat, sfatul medicului. Bine de știut la următoarea vizită.' },
           { title: 'Muți dozele de azi', text: 'Te trezești târziu sau ai analize pe nemâncate? Muți dozele rămase cu una până la trei ore, cu tot cu mementouri.' },
         ],
       },
@@ -81,7 +81,7 @@ export const DOSEMEMO = {
           { image: 'dosememo/reminders.webp', alt: 'Ultimul ecran din turul de bun venit: mementouri cu Am luat, Amână și Sari peste', caption: 'Am luat, Amână sau Sari peste' },
         ],
         features: [
-          { title: 'Răspunzi din notificare', text: 'Am luat, Amână și Sari peste funcționează fără să deschizi aplicația. Numele medicamentelor pot fi ascunse pe ecranul de blocare.' },
+          { title: 'Răspunzi din notificare', text: 'Titlul e numele medicamentului, așa că dintr-o privire știi ce iei. Am luat, Amână și Sari peste funcționează fără să deschizi aplicația, iar numele pot fi ascunse pe ecranul de blocare.' },
           { title: 'Te așteaptă', text: 'Dozele de la aceeași oră vin într-un singur grup, cu un singur sunet. Una fără răspuns rămâne pe ecran și, dacă vrei, sună din nou la fiecare 5 minute.' },
           { title: 'Verificarea mementourilor', text: 'O pagină găsește setările Android care pot întârzia mementourile și te ajută să le rezolvi pe fiecare.' },
         ],
@@ -173,7 +173,7 @@ export const DOSEMEMO = {
         features: [
           { title: 'Luate, sărite și ratate', text: 'Pe 7 sau 30 de zile, pentru fiecare medicament și zi cu zi.' },
           { title: 'Tipare, fără AI', text: 'Fapte simple, de exemplu „Dozele de la 14:00 în weekend: 5 din 11 ratate”. Fără judecăți și fără sfaturi.' },
-          { title: 'Corecturi', text: 'Repari o doză înregistrată greșit. Stocul ține cont de schimbare.' },
+          { title: 'Corecturi', text: 'Repari o doză înregistrată greșit. Stocul ține cont de schimbare, iar rândul păstrează ce scria înainte.' },
         ],
       },
       {
@@ -592,7 +592,7 @@ type Recurrence =
   currentState: [
     {
       label: 'Construit',
-      text: 'Un motor de reguli în TypeScript pur, testat pe tratamentul de referință; stare cu Signals; doze luate, sărite și ratate; verificări de siguranță pentru dozele la nevoie și reguli de distanță între medicamente; mementouri native cu Am luat, Amână și Sari peste; stocare SQLite criptată; blocare cu PIN și biometrie; pauză, înregistrare ulterioară, estimarea stocului, istoricul dozelor, planificarea călătoriei cu situații proprii, programări cu mementouri; fusuri orare; șase limbi; teme deschise și închise cu culori de stare fixe, testate la contrast, și text care urmează mărimea din telefon; verificarea mementourilor, copii automate (săptămânale implicit) și sugestii de nume din lista EMA; o imagine pentru cardul de urgență desenată pe telefon; corectarea istoricului, previzualizarea restaurării și mutarea unei cure lunare pentru o lună; mai multe cutii per medicament, cu date de expirare proprii, notificări grupate pentru dozele de la aceeași oră, o pagină pentru corectarea datelor menstruației și un editor cu părțile opționale restrânse; limba telefonului sau a browserului, până se alege alta; o versiune demo pentru web, cu plan și istoric inventate. Peste 300 de teste unitare și 76 de verificări end-to-end în browser, inclusiv schimbarea orei, luni scurte, copii protejate și deteriorate, fusuri orare și un nume pentru fiecare control, pentru cititoarele de ecran.',
+      text: 'Un motor de reguli în TypeScript pur, testat pe tratamentul de referință; stare cu Signals; doze luate, sărite și ratate; verificări de siguranță pentru dozele la nevoie și reguli de distanță între medicamente; mementouri native cu Am luat, Amână și Sari peste; stocare SQLite criptată; blocare cu PIN și biometrie; pauză, înregistrare ulterioară, estimarea stocului, istoricul dozelor, planificarea călătoriei cu situații proprii, programări cu mementouri; fusuri orare; șase limbi; teme deschise și închise cu culori de stare fixe, testate la contrast, și text care urmează mărimea din telefon; verificarea mementourilor, copii automate (săptămânale implicit) și sugestii de nume din lista EMA; o imagine pentru cardul de urgență desenată pe telefon; corectarea istoricului, care păstrează ce scria înainte, previzualizarea restaurării și mutarea unei cure lunare pentru o lună; mai multe cutii per medicament, cu date de expirare proprii, notificări grupate pentru dozele de la aceeași oră, o pagină pentru corectarea datelor menstruației și un editor cu părțile opționale restrânse; limba telefonului sau a browserului, până se alege alta; o versiune demo pentru web, cu plan și istoric inventate. Peste 300 de teste unitare și 76 de verificări end-to-end în browser, inclusiv schimbarea orei, luni scurte, copii protejate și deteriorate, fusuri orare și un nume pentru fiecare control, pentru cititoarele de ecran.',
     },
     { label: 'Încă nu', text: 'Un medicament își păstrează planurile anterioare cu datele lor, nu în tabele Regimen separate; mai este de făcut o verificare completă cu TalkBack pe telefon și nu există widgeturi pe ecranul principal. Urmează: publicarea pe Google Play.' },
   ],
