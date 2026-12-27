@@ -10,7 +10,7 @@ export const KNOWNSTATE = {
   demo: {
     url: 'https://knownstate-demo.madalinaeleonora-gheorghe.workers.dev/',
     label: 'Deschide demo-ul live',
-    note: 'Proiecte inventate, doar de citit. Nu trebuie instalat nimic.',
+    note: 'Proiecte inventate și tichetele mele de test, doar de citit. Îl poți încerca și pe un repository public de-al tău de pe GitHub. Nu trebuie instalat nimic.',
   },
   problem: [
     'Ideea a apărut când lucram la 18 proiecte în același timp, fiecare cu mediile, panoul Jira și dezvoltatorii lui, și toate cu versiuni de pregătit. Unele erau deja live, altele se migrau din alte surse, iar altele porneau de la zero, fără măcar un mediu.',
@@ -44,7 +44,7 @@ export const KNOWNSTATE = {
     },
     {
       title: 'Versiuni',
-      text: 'Versiunile trecute, cea actuală și cele viitoare. Fiecare răspunde la „gata de lansare?” pentru fiecare proiect, din blocaje, tichetele versiunii, build-uri, schimbările care încă așteaptă și medii. Apoi note pentru fiecare proiect și tichetele fiecărei versiuni, cu lucrul nou separat de reparații. Un calendar arată etapele și zilele libere din fiecare țară, iar datele pot fi adăugate în Outlook, Google sau Apple Calendar.',
+      text: 'Versiunile trecute, cea actuală și cele viitoare. Fiecare răspunde la „gata de lansare?” pentru fiecare proiect, din blocaje, tichetele versiunii, build-uri, schimbările care încă așteaptă și medii. Apoi note pentru fiecare proiect și tichetele fiecărei versiuni, cu lucrul nou separat de reparații. Un calendar arată etapele și zilele libere din fiecare țară, iar datele pot fi adăugate în Outlook, Google sau Apple Calendar. Un singur buton face din toate acestea un raport de pregătire a lansării: build-ul de pe fiecare mediu, unde mediile nu mai rulează același lucru, blocajele și deciziile pe care le cer, gata de copiat sau de salvat ca PDF.',
     },
     {
       title: 'Ghiduri',
@@ -85,7 +85,7 @@ export const KNOWNSTATE = {
   ],
   personal: [
     'Versiunea personală este o aplicație nouă, construită de la zero. Păstrează esența ideii: proiecte, medii, cod, tichete, versiuni și ghiduri. Rulează pe calculatorul meu și o pregătesc astfel încât o companie să își poată instala propria copie. Primele companii la care mă gândesc sunt agențiile de software, care duc multe proiecte de client în același timp.',
-    'Capturile de ecran sunt din modul demo, cu proiecte inventate și verificări simulate. Interfața este în engleză. Același demo e online, doar de citit, la linkul din partea de sus a paginii.',
+    'Capturile de ecran sunt din modul demo, cu proiecte inventate și verificări simulate. Interfața este în engleză. Același demo e online, doar de citit, la linkul din partea de sus a paginii. Se deschide pe This week, iar acolo poți scrie un repository public de-al tău de pe GitHub ca să-l vezi ca proiect.',
   ],
   hero: {
     image: 'knownstate/home.webp',
@@ -264,6 +264,7 @@ export const KNOWNSTATE = {
     { part: 'Personalizare: aspect, nume, stări, câmpuri proprii și așezare', state: 'Gata, încercată cu proiecte demo' },
     { part: 'Echipe, documentele din repository, schimbări care așteaptă între branch-uri, tichete pe versiune', state: 'Gata, partea de GitHub încercată pe repository-urile mele' },
     { part: 'Mai e adevărat?, gata de lansare, de la ultima vizită, certificate, fișier de calendar, raport PDF, săptămâni pe luni, Start here', state: 'Gata, încercat cu proiecte demo' },
+    { part: 'Raportul de pregătire a unei versiuni; în demo-ul online, încercarea pe propriul repository', state: 'Gata, publicat în demo' },
     { part: 'Container pe care o companie îl poate instala', state: 'Scris, încă neconstruit și neinstalat' },
     { part: 'Mai multe conturi Jira și GitHub, câte unul pentru fiecare client', state: 'Planificat' },
   ],

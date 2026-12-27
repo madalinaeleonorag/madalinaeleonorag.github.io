@@ -11,7 +11,7 @@ export const KNOWNSTATE = {
   demo: {
     url: 'https://knownstate-demo.madalinaeleonora-gheorghe.workers.dev/',
     label: 'Open the live demo',
-    note: 'Invented projects, read only. Nothing to install.',
+    note: 'Invented projects and my own test tickets, read only. You can also try it on a public GitHub repository of yours. Nothing to install.',
   },
   problem: [
     'The idea started when I was working on 18 projects at the same time, each with its own environments, Jira board and developers, and all of them with releases to prepare. Some were already live, some were being migrated from other sources, and some were starting from zero, without even an environment.',
@@ -45,7 +45,7 @@ export const KNOWNSTATE = {
     },
     {
       title: 'Releases',
-      text: 'Past, current and next releases. Each one answers "ready to release?" per project, from blockers, tickets of the version, builds, changes still waiting and environments. Then notes per project and the tickets of each version, new work apart from fixes. A calendar shows the phases and the days off in each country, and the dates can be added to Outlook, Google or Apple Calendar.',
+      text: 'Past, current and next releases. Each one answers "ready to release?" per project, from blockers, tickets of the version, builds, changes still waiting and environments. Then notes per project and the tickets of each version, new work apart from fixes. A calendar shows the phases and the days off in each country, and the dates can be added to Outlook, Google or Apple Calendar. One button turns all of it into a readiness report: the build on each environment, where environments drift apart, blockers and the decisions they ask for, ready to copy or save as a PDF.',
     },
     {
       title: 'Guides',
@@ -86,7 +86,7 @@ export const KNOWNSTATE = {
   ],
   personal: [
     'The personal version is a new app, built from scratch. It keeps the core of the idea: projects, environments, code, tickets, releases and guides. It runs on my computer, and I am preparing it so that a company can install its own copy. The first companies I have in mind are software agencies, which run many client projects at once.',
-    'The screenshots come from its demo mode, with invented projects and simulated checks. The same demo is online, read only, at the link at the top of this page.',
+    'The screenshots come from its demo mode, with invented projects and simulated checks. The same demo is online, read only, at the link at the top of this page. It opens on This week, and you can type a public GitHub repository of your own to see it as a project.',
   ],
   hero: {
     image: 'knownstate/home.webp',
@@ -266,6 +266,7 @@ export const KNOWNSTATE = {
     { part: 'Customize: look, names, states, own fields and layout', state: 'Built, tried with demo projects' },
     { part: 'Teams, repository documents, changes waiting between branches, tickets per version', state: 'Built, the GitHub parts tried on my own repositories' },
     { part: 'Still true?, ready to release, since your last visit, certificates, calendar file, PDF report, weeks by month, Start here', state: 'Built, tried with demo projects' },
+    { part: 'Readiness report of a release; in the online demo, try it on your own repository', state: 'Built, published in the demo' },
     { part: 'Container that a company can install', state: 'Written, not yet built or installed' },
     { part: 'Several Jira and GitHub accounts, one per client', state: 'Planned' },
   ],
