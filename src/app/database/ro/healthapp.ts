@@ -193,5 +193,8 @@ export const HEALTHAPP = {
     { part: 'Mai multe analize pe același grafic', state: 'Construit' },
     { part: 'Engleză și română, cu buton de limbă', state: 'Construite' },
     { part: 'Parolă pentru fișierul de backup, salvat înapoi în același fișier', state: 'Construit' },
+    { part: 'Teste cu un cititor de ecran și cu oameni reali', state: 'Urmează' },
+    { part: 'Aplicație instalabilă (PWA), profiluri de familie, texte de informare per analiză, export PDF', state: 'Planificat' },
+    { part: 'Cont și sincronizare între dispozitive, după o analiză de confidențialitate', state: 'Mai târziu' },
   ],
 };

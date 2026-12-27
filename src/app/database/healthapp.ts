@@ -195,5 +195,8 @@ export const HEALTHAPP = {
     { part: 'Several tests on one chart', state: 'Built' },
     { part: 'English and Romanian, with a language button', state: 'Built' },
     { part: 'Password for the backup file, saved back into the same file', state: 'Built' },
+    { part: 'Tests with a screen reader and with real people', state: 'Next' },
+    { part: 'Installable app (PWA), family profiles, info texts per test, PDF export', state: 'Planned' },
+    { part: 'Accounts and sync across devices, after a privacy review', state: 'Later' },
   ],
 };
