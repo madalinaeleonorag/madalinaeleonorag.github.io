@@ -39,7 +39,7 @@ export const PROJECTS: Project[] = [
     type: 'Personal Product · Health Record',
     group: 'product',
     description:
-      'A personal health record that brings consultations, lab results and medical documents from every clinic into one place: each value over time with its own lab\'s range, one search, and the check-ups that are due. Local-first: online, the data stays in the browser tab and leaves only as a file I download.',
+      "A personal health record that brings consultations, lab results and medical documents from every clinic into one place: each value over time with its own lab's range, one search, and the check-ups that are due. Local-first: online, the data stays in the browser tab and leaves only as a file I download.",
     techStack: ['Angular 21', 'Signals', 'IndexedDB', 'Local-first', 'Accessibility'],
     imageUrl: 'healthapp/home.webp',
     caseStudyUrl: '/projects/healthapp',
@@ -52,7 +52,13 @@ export const PROJECTS: Project[] = [
     group: 'thesis',
     description:
       'A platform for comparing Romanian universities, faculties and study programmes, with three roles: students, verified university representatives and administrators. Every review goes through sentiment analysis in Azure Text Analytics before it is published, and negative ones wait for an administrator.',
-    techStack: ['Angular', 'TypeScript', 'Azure Text Analytics (AI)', 'Firestore', 'Google Maps API'],
+    techStack: [
+      'Angular',
+      'TypeScript',
+      'Azure Text Analytics (AI)',
+      'Firestore',
+      'Google Maps API',
+    ],
     imageUrl: 'university-rating.webp',
     githubUrl: 'https://github.com/madalinaeleonorag/UniversityRating',
     caseStudyUrl: '/projects/university-rating',
@@ -70,15 +76,47 @@ export const PROJECTS: Project[] = [
     caseStudyUrl: '/projects/waffic',
   },
   {
-    id: 'hackathons',
-    title: 'Award-Winning Prototypes',
-    type: 'DevHacks & Rau-DevHack (1st & 2nd Place)',
+    id: 'rapjobs',
+    title: 'RapJobs',
+    type: 'Hackathon · DevHacks 2018 · 1st place',
     group: 'hackathon',
     description:
-      'Rapidly engineered, high-performance prototypes developed under extreme time constraints. Projects like RapJobs, PhotoBooking, and SmileSharing demonstrate the ability to quickly bootstrap robust UI architectures, integrate external services, and deliver polished UX/UI within 24-48 hours.',
-    techStack: ['Angular', 'Rapid Prototyping', 'UX/UI Architecture', 'Third-party APIs'],
-    imageUrl: 'hackathons.webp',
-    githubUrl:
-      'https://github.com/madalinaeleonorag?tab=repositories&q=hackathon&type=&language=&sort=',
+      "A job search app that matches candidates with employers through a personality test. Search jobs and companies by location, industry, benefits and job type, read each employer's page, and use your profile as your CV, so applying takes one step.",
+    techStack: ['Vue.js', 'Vuex', 'Vuetify', 'Firebase'],
+    imageUrl: 'hackathons/rapjobs.webp',
+    githubUrl: 'https://github.com/madalinaeleonorag/RapJobs-Hipo-DevHack-Hackathon',
+  },
+  {
+    id: 'photobooking',
+    title: 'PhotoBooking',
+    type: 'Hackathon · RAU-DevHack 2019 · 2nd place',
+    group: 'hackathon',
+    description:
+      "Recommends a photographer for an event from the customer's visual preferences, budget and dates, through a short test. Customers and photographers each have their own account, profile and list of requests with their status.",
+    techStack: ['Vue.js', 'Vuex', 'Vuetify', 'Firebase'],
+    imageUrl: 'hackathons/photobooking.webp',
+    githubUrl: 'https://github.com/madalinaeleonorag/PhotoBooking-URA-RauDevHack-Hackathon',
+  },
+  {
+    id: 'learningleague',
+    title: 'LearningLeague',
+    type: 'Hackathon · DevHacks 2020',
+    group: 'hackathon',
+    description:
+      'An e-learning platform for teachers and students: shared resources with privacy settings, classrooms with chat, voice and video calls and screen sharing, courses and tests. Students see only what a teacher shares with them.',
+    techStack: ['Vue.js', 'Vuex', 'Vuetify', 'Firebase', 'CometChat'],
+    imageUrl: 'hackathons/learningleague.webp',
+    githubUrl: 'https://github.com/madalinaeleonorag/LearningLeague-Hipo-DevHack-Hackathon',
+  },
+  {
+    id: 'smilesharing',
+    title: 'SmileSharing',
+    type: 'Hackathon · Do IT Girls!, powered by Microsoft',
+    group: 'hackathon',
+    description:
+      'A ride-sharing app: browse rides filtered by departure, destination or car, see the recommended route on the map, book a seat, or offer a ride of your own. Each profile lists the rides as driver and as passenger.',
+    techStack: ['Vue.js', 'Vuetify', 'Google Maps API', 'Firebase'],
+    imageUrl: 'hackathons/smilesharing.webp',
+    githubUrl: 'https://github.com/madalinaeleonorag/SmileSharingApp-Microsoft-DoITGirls-Hackathon',
   },
 ];
