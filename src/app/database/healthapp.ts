@@ -9,7 +9,7 @@ export const HEALTHAPP = {
   tagline:
     'A personal health record that brings consultations, lab results and medical documents from every clinic into one place, searchable and shown over time. I built it for myself first. HealthApp is a working name.',
   demo: {
-    url: 'https://healthapp-demo.madalinaeleonora-gheorghe.workers.dev/',
+    url: 'https://healthapp-demo.madalinaeleonora-gheorghe.workers.dev/?lang=en',
     label: 'Open the live demo',
     note: 'An invented person, clinics and values. Nothing to install.',
   },
@@ -182,7 +182,7 @@ export const HEALTHAPP = {
     { part: 'Backup file and restore; online version without storage', state: 'Built, online since December 2026' },
     { part: 'Import from documents, with local OCR', state: 'Built, run on my own record' },
     { part: 'A whole lab report with many results at once', state: 'Planned' },
-    { part: 'English texts', state: 'Planned' },
+    { part: 'English and Romanian, with a language button', state: 'Built' },
     { part: 'Password for the backup file', state: 'Planned' },
   ],
 };
