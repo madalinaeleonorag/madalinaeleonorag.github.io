@@ -217,7 +217,7 @@ export const DOSEMEMO = {
         features: [
           { title: "Encrypted on your phone", text: "An encrypted database, left out of cloud backups. No account, no ads, no tracking." },
           { title: "PIN and fingerprint lock", text: "Optional. If you forget the PIN, the phone’s own screen lock lets you back in." },
-          { title: "Backups you control", text: "Save everything to a file, emergency card details included, with a password if you like. A daily copy also stays on the phone." },
+          { title: "Backups you control", text: "Save everything to a file, emergency card details included, with a password if you like. An automatic copy (weekly by default) also stays on the phone." },
         ],
       },
     ],
@@ -510,7 +510,7 @@ export const DOSEMEMO = {
       items: [
         'Medication list for doctor visits (done early, shared as text or printed as a PDF)',
         'Plan changes that keep history (done early)',
-        'Automatic daily copies on the phone, sealed with an Android Keystore key (done early)',
+        'Automatic copies on the phone (weekly by default), sealed with an Android Keystore key (done early)',
         'Travel pack quantity calculator (done early, with situations such as flying)',
         'Home-screen widgets (next update)',
         'Optional cloud backup and caregiver sharing, after a privacy review',
@@ -596,7 +596,7 @@ type Recurrence =
   privacy: [
     { title: 'No server', text: 'No account, no analytics. Medication data never leaves the device.' },
     { title: 'Encrypted storage', text: 'SQLCipher database with its key in the Android Keystore. Loaded into Signals at startup and written through. The move from the old storage reads the data back before deleting the original.' },
-    { title: 'User-owned backup', text: 'JSON export and import, optionally password-encrypted (AES-GCM, PBKDF2); a daily automatic copy in app storage, sealed with an AES key from the Android Keystore that works only while the phone is unlocked. Android cloud backup and device transfer excluded.' },
+    { title: 'User-owned backup', text: 'JSON export and import, optionally password-encrypted (AES-GCM, PBKDF2); a weekly automatic copy in app storage (daily or monthly by choice, the last 3 kept), sealed with an AES key from the Android Keystore that works only while the phone is unlocked. Android cloud backup and device transfer excluded.' },
     { title: 'App lock', text: 'Optional PIN stored only as a salted PBKDF2 hash, with fingerprint or face unlock and a growing wait after wrong tries. A forgotten PIN is recovered with the phone’s own screen lock, so older users are never locked out of their data.' },
     { title: 'GDPR-ready path', text: 'Health data is a special category (Art. 9); cloud features need consent and a security review.' },
   ],
@@ -604,7 +604,7 @@ type Recurrence =
   currentState: [
     {
       label: 'Built',
-      text: 'A pure TypeScript rule engine tested against the reference regimen; Signals state; taken, skipped and missed doses; PRN safety checks and keep-apart rules between medications; native reminders with Taken, Snooze and Skip actions; encrypted SQLite storage; PIN and biometric lock; pause, retroactive logging, supply estimate, adherence history, trip planner with per-trip situations, appointments with reminders; time zones; six languages; light and dark themes with fixed status colors, contrast-tested, and text that scales with the phone; a reminder check, automatic daily backups and medicine name suggestions from the EMA list; an emergency card image drawn on the phone; history corrections, a restore preview and moving a monthly course for one month; several boxes per medication with their own expiry dates, grouped notifications for doses at the same time, a page to correct period dates, and an editor with optional parts folded; the phone’s or browser’s language until another is chosen; a web demo build with its own invented plan and history. Over 300 unit tests and 76 end-to-end browser checks, including clock changes, short months, protected and damaged backups, time zones and a name for every control for screen readers.',
+      text: 'A pure TypeScript rule engine tested against the reference regimen; Signals state; taken, skipped and missed doses; PRN safety checks and keep-apart rules between medications; native reminders with Taken, Snooze and Skip actions; encrypted SQLite storage; PIN and biometric lock; pause, retroactive logging, supply estimate, adherence history, trip planner with per-trip situations, appointments with reminders; time zones; six languages; light and dark themes with fixed status colors, contrast-tested, and text that scales with the phone; a reminder check, automatic backups (weekly by default) and medicine name suggestions from the EMA list; an emergency card image drawn on the phone; history corrections, a restore preview and moving a monthly course for one month; several boxes per medication with their own expiry dates, grouped notifications for doses at the same time, a page to correct period dates, and an editor with optional parts folded; the phone’s or browser’s language until another is chosen; a web demo build with its own invented plan and history. Over 300 unit tests and 76 end-to-end browser checks, including clock changes, short months, protected and damaged backups, time zones and a name for every control for screen readers.',
     },
     { label: 'Not yet', text: 'A medication keeps its earlier plans with their dates rather than separate Regimen tables, a full TalkBack check on a phone is still to do, and there are no home-screen widgets. Next: publishing on Google Play.' },
   ],

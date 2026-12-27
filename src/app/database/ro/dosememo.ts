@@ -212,7 +212,7 @@ export const DOSEMEMO = {
         features: [
           { title: 'Criptată pe telefon', text: 'O bază de date criptată, exclusă din copiile în cloud. Fără cont, fără reclame, fără urmărire.' },
           { title: 'PIN și amprentă', text: 'Opționale. Dacă uiți PIN-ul, intri din nou cu blocarea ecranului telefonului.' },
-          { title: 'Copii de siguranță controlate de tine', text: 'Salvezi totul într-un fișier, inclusiv detaliile cardului de urgență, cu parolă dacă vrei. O copie zilnică rămâne și pe telefon.' },
+          { title: 'Copii de siguranță controlate de tine', text: 'Salvezi totul într-un fișier, inclusiv detaliile cardului de urgență, cu parolă dacă vrei. O copie automată (săptămânală implicit) rămâne și pe telefon.' },
         ],
       },
     ],
@@ -499,7 +499,7 @@ export const DOSEMEMO = {
       items: [
         'Listă de medicamente pentru vizite la medic (făcută mai devreme, trimisă ca text sau tipărită ca PDF)',
         'Schimbări de plan care păstrează istoricul (făcute mai devreme)',
-        'Copii zilnice automate pe telefon, sigilate cu o cheie din Android Keystore (făcute mai devreme)',
+        'Copii automate pe telefon (săptămânale implicit), sigilate cu o cheie din Android Keystore (făcute mai devreme)',
         'Calculul cantităților pentru călătorie (făcut mai devreme, cu situații precum zborul)',
         'Widgeturi pe ecranul principal (actualizarea următoare)',
         'Copii opționale în cloud și acces pentru îngrijitori, după o analiză de confidențialitate',
@@ -584,7 +584,7 @@ type Recurrence =
   privacy: [
     { title: 'Fără server', text: 'Fără cont, fără analiză a utilizării. Datele despre medicație nu părăsesc dispozitivul.' },
     { title: 'Stocare criptată', text: 'Bază de date SQLCipher, cu cheia în Android Keystore. Se încarcă în Signals la pornire și fiecare schimbare se scrie imediat. Mutarea din vechea stocare recitește datele înainte de a șterge originalul.' },
-    { title: 'Copie deținută de utilizator', text: 'Export și import JSON, opțional criptate cu parolă (AES-GCM, PBKDF2); o copie zilnică automată în spațiul aplicației, sigilată cu o cheie AES din Android Keystore care funcționează doar cât telefonul este deblocat. Copiile Android în cloud și transferul între dispozitive sunt excluse.' },
+    { title: 'Copie deținută de utilizator', text: 'Export și import JSON, opțional criptate cu parolă (AES-GCM, PBKDF2); o copie automată săptămânală în spațiul aplicației (zilnică sau lunară, la alegere, ultimele 3 păstrate), sigilată cu o cheie AES din Android Keystore care funcționează doar cât telefonul este deblocat. Copiile Android în cloud și transferul între dispozitive sunt excluse.' },
     { title: 'Blocarea aplicației', text: 'PIN opțional, păstrat doar ca hash PBKDF2 cu salt, cu deblocare prin amprentă sau față și o așteptare tot mai lungă după încercări greșite. Un PIN uitat se recuperează cu blocarea ecranului telefonului, deci utilizatorii în vârstă nu își pierd niciodată accesul la date.' },
     { title: 'Pregătită pentru GDPR', text: 'Datele despre sănătate sunt o categorie specială (art. 9); funcțiile în cloud au nevoie de consimțământ și de o analiză de securitate.' },
   ],
@@ -592,7 +592,7 @@ type Recurrence =
   currentState: [
     {
       label: 'Construit',
-      text: 'Un motor de reguli în TypeScript pur, testat pe tratamentul de referință; stare cu Signals; doze luate, sărite și ratate; verificări de siguranță pentru dozele la nevoie și reguli de distanță între medicamente; mementouri native cu Am luat, Amână și Sari peste; stocare SQLite criptată; blocare cu PIN și biometrie; pauză, înregistrare ulterioară, estimarea stocului, istoricul dozelor, planificarea călătoriei cu situații proprii, programări cu mementouri; fusuri orare; șase limbi; teme deschise și închise cu culori de stare fixe, testate la contrast, și text care urmează mărimea din telefon; verificarea mementourilor, copii zilnice automate și sugestii de nume din lista EMA; o imagine pentru cardul de urgență desenată pe telefon; corectarea istoricului, previzualizarea restaurării și mutarea unei cure lunare pentru o lună; mai multe cutii per medicament, cu date de expirare proprii, notificări grupate pentru dozele de la aceeași oră, o pagină pentru corectarea datelor menstruației și un editor cu părțile opționale restrânse; limba telefonului sau a browserului, până se alege alta; o versiune demo pentru web, cu plan și istoric inventate. Peste 300 de teste unitare și 76 de verificări end-to-end în browser, inclusiv schimbarea orei, luni scurte, copii protejate și deteriorate, fusuri orare și un nume pentru fiecare control, pentru cititoarele de ecran.',
+      text: 'Un motor de reguli în TypeScript pur, testat pe tratamentul de referință; stare cu Signals; doze luate, sărite și ratate; verificări de siguranță pentru dozele la nevoie și reguli de distanță între medicamente; mementouri native cu Am luat, Amână și Sari peste; stocare SQLite criptată; blocare cu PIN și biometrie; pauză, înregistrare ulterioară, estimarea stocului, istoricul dozelor, planificarea călătoriei cu situații proprii, programări cu mementouri; fusuri orare; șase limbi; teme deschise și închise cu culori de stare fixe, testate la contrast, și text care urmează mărimea din telefon; verificarea mementourilor, copii automate (săptămânale implicit) și sugestii de nume din lista EMA; o imagine pentru cardul de urgență desenată pe telefon; corectarea istoricului, previzualizarea restaurării și mutarea unei cure lunare pentru o lună; mai multe cutii per medicament, cu date de expirare proprii, notificări grupate pentru dozele de la aceeași oră, o pagină pentru corectarea datelor menstruației și un editor cu părțile opționale restrânse; limba telefonului sau a browserului, până se alege alta; o versiune demo pentru web, cu plan și istoric inventate. Peste 300 de teste unitare și 76 de verificări end-to-end în browser, inclusiv schimbarea orei, luni scurte, copii protejate și deteriorate, fusuri orare și un nume pentru fiecare control, pentru cititoarele de ecran.',
     },
     { label: 'Încă nu', text: 'Un medicament își păstrează planurile anterioare cu datele lor, nu în tabele Regimen separate; mai este de făcut o verificare completă cu TalkBack pe telefon și nu există widgeturi pe ecranul principal. Urmează: publicarea pe Google Play.' },
   ],
