@@ -8,6 +8,11 @@ export const KNOWNSTATE = {
   slogan: '18 projects, one place to see where each of them stands.',
   tagline:
     'A status hub for anyone who manages many projects with overlapping releases. I use the idea for my personal projects, and it has also been turned into an internal company tool.',
+  demo: {
+    url: 'https://knownstate-demo.madalinaeleonora-gheorghe.workers.dev/',
+    label: 'Open the live demo',
+    note: 'Invented projects, read only. Nothing to install.',
+  },
   problem: [
     'The idea started when I was working on 18 projects at the same time, each with its own environments, Jira board and developers, and all of them with releases to prepare. Some were already live, some were being migrated from other sources, and some were starting from zero, without even an environment.',
     'I kept all of this in an Obsidian vault. Every time someone asked how a project was doing, I had to go through my notes and write a summary. Keeping up with what had happened each day and what was left to do took too long, even with AI.',
@@ -81,7 +86,7 @@ export const KNOWNSTATE = {
   ],
   personal: [
     'The personal version is a new app, built from scratch. It keeps the core of the idea: projects, environments, code, tickets, releases and guides. It runs on my computer, and I am preparing it so that a company can install its own copy. The first companies I have in mind are software agencies, which run many client projects at once.',
-    'The screenshots come from its demo mode, with invented projects and simulated checks.',
+    'The screenshots come from its demo mode, with invented projects and simulated checks. The same demo is online, read only, at the link at the top of this page.',
   ],
   hero: {
     image: 'knownstate/home.webp',

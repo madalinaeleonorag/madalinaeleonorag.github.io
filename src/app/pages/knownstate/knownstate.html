@@ -21,6 +21,10 @@
     <h1 class="hdr-text">{{ project.title }}</h1>
     <p class="hero__slogan">{{ project.slogan }}</p>
     <p class="hero__tagline">{{ project.tagline }}</p>
+    <p class="hero__demo">
+      <a class="btn btn-primary" [href]="project.demo.url" target="_blank" rel="noopener">{{ project.demo.label }} ↗</a>
+      <span>{{ project.demo.note }}</span>
+    </p>
   </div>
   <div class="hero__visual" style="view-transition-name: project-knownstate">
     <ng-container *ngTemplateOutlet="shot; context: { $implicit: project.hero, priority: true }" />

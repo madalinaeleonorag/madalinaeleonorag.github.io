@@ -17,3 +17,16 @@
     max-width: none;
   }
 }
+
+.hero__demo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 16px;
+  margin-top: 24px;
+
+  span {
+    opacity: 0.75;
+    font-size: 0.9rem;
+  }
+}

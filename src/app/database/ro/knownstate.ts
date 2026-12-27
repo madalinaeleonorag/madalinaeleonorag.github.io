@@ -7,6 +7,11 @@ export const KNOWNSTATE = {
   slogan: '18 proiecte, un singur loc în care vezi stadiul fiecăruia.',
   tagline:
     'Un panou de stare pentru oricine se ocupă de multe proiecte cu lansări care se suprapun. Folosesc ideea pentru proiectele mele personale și a devenit și un instrument intern de companie.',
+  demo: {
+    url: 'https://knownstate-demo.madalinaeleonora-gheorghe.workers.dev/',
+    label: 'Deschide demo-ul live',
+    note: 'Proiecte inventate, doar de citit. Nu trebuie instalat nimic.',
+  },
   problem: [
     'Ideea a apărut când lucram la 18 proiecte în același timp, fiecare cu mediile, panoul Jira și dezvoltatorii lui, și toate cu versiuni de pregătit. Unele erau deja live, altele se migrau din alte surse, iar altele porneau de la zero, fără măcar un mediu.',
     'Țineam totul într-un seif Obsidian. De fiecare dată când cineva întreba cum merge un proiect, trebuia să trec prin notițe și să scriu un rezumat. Să țin pasul cu ce s-a întâmplat în fiecare zi și cu ce a rămas de făcut dura prea mult, chiar și cu AI.',
@@ -80,7 +85,7 @@ export const KNOWNSTATE = {
   ],
   personal: [
     'Versiunea personală este o aplicație nouă, construită de la zero. Păstrează esența ideii: proiecte, medii, cod, tichete, versiuni și ghiduri. Rulează pe calculatorul meu și o pregătesc astfel încât o companie să își poată instala propria copie. Primele companii la care mă gândesc sunt agențiile de software, care duc multe proiecte de client în același timp.',
-    'Capturile de ecran sunt din modul demo, cu proiecte inventate și verificări simulate. Interfața este în engleză.',
+    'Capturile de ecran sunt din modul demo, cu proiecte inventate și verificări simulate. Interfața este în engleză. Același demo e online, doar de citit, la linkul din partea de sus a paginii.',
   ],
   hero: {
     image: 'knownstate/home.webp',
