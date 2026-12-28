@@ -123,7 +123,7 @@ export const routes: Routes = [
       breadcrumb: 'Handful',
       breadcrumbParent: { label: t.projects.breadcrumb, link: '/projects' },
       description: t.handful.description,
-      previewImage: 'previews/handful.png',
+      previewImage: 'previews/handful-web.png',
     },
   },
   // Addresses from before the renames (14 and 16 December 2026) keep working.

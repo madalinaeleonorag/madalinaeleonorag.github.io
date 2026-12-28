@@ -202,7 +202,7 @@ export const UI = {
     handful: {
       title: 'Handful: a few yearly goals at a time',
       description:
-        'Handful is a yearly goal and focus tracker for web and Android: many ideas, three to five active goals, no streaks, no account, offline. Case study and live demo.',
+        'Handful is a yearly goal and focus tracker for the web, installable on a phone: many ideas, three to five active goals, a calendar, no streaks, no account, offline. Case study and live demo.',
     },
     healthapp: {
       title: 'HealthApp: a personal health record from every clinic',

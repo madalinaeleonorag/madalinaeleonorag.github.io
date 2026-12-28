@@ -1,6 +1,12 @@
 @use '../../../styles/breakpoints' as *;
 @use '../../../styles/case-study';
 
+.hero {
+  @media (min-width: $breakpoint-md) {
+    grid-template-columns: 1fr 1.15fr;
+  }
+}
+
 .hero__demo {
   display: flex;
   flex-wrap: wrap;
@@ -14,14 +20,22 @@
   }
 }
 
+.hero__visual .shot--wide {
+  max-width: none;
+}
+
+.shot--wide img {
+  aspect-ratio: 1440 / 900;
+  border-radius: var(--radius-md);
+}
+
 .phones {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: var(--space-md);
 
   @media (min-width: $breakpoint-md) {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: var(--space-lg);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
 

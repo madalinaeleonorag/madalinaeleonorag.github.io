@@ -6,7 +6,7 @@ import { HANDFUL } from '../../database/handful';
 import { CASE_STUDY, HANDFUL_PAGE } from '../../i18n/case-studies';
 import { AssetPathPipe } from '../../pipes/asset-path-pipe';
 
-/** Short case study without tabs. Phone screenshots come from the public demo. */
+/** Short case study without tabs. Screenshots come from the public demo. */
 @Component({
   selector: 'app-handful',
   changeDetection: ChangeDetectionStrategy.OnPush,

@@ -206,7 +206,7 @@ export const UI = {
     handful: {
       title: 'Handful: câteva obiective pe rând',
       description:
-        'Handful este o aplicație pentru obiectivele anului, pe web și Android: multe idei, trei până la cinci obiective active, fără șiruri de zile, fără cont, și fără internet. Studiu de caz și demo.',
+        'Handful este o aplicație web pentru obiectivele anului, instalabilă pe telefon: multe idei, trei până la cinci obiective active, calendar, fără șiruri de zile, fără cont, și fără internet. Studiu de caz și demo.',
     },
     healthapp: {
       title: 'HealthApp: un dosar medical personal, de la toate clinicile',

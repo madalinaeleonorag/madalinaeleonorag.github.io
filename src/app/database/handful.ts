@@ -6,7 +6,7 @@ export const HANDFUL = {
   title: 'Handful',
   slogan: 'A few goals at a time.',
   tagline:
-    'A yearly goal tracker that keeps every idea but lets you work on only three to five at once. It starts simple, and levels, quests and a map of the year can be turned on. No streaks to break, no account, and it works offline. Handful is a working name.',
+    'A yearly goal tracker that keeps every idea but lets you work on only three to five at once. It starts simple, and levels, quests and a map of the year can be turned on. It is a web app for the computer that also installs on a phone. No streaks to break, no account, and it works offline. Handful is a working name.',
   demo: {
     url: 'https://handful-demo.madalinaeleonora-gheorghe.workers.dev/',
     label: 'Open the Handful site',
@@ -16,7 +16,7 @@ export const HANDFUL = {
   app: {
     url: 'https://handful.madalinaeleonora-gheorghe.workers.dev/',
     label: 'Use the app',
-    note: 'Install it on the home screen, or get the Android app from Settings.',
+    note: 'On a computer it opens in the browser. On a phone it can be added to the home screen.',
   },
   problem: [
     'It started from a list of 60 small goals for the new year with the advice to pick three. Most trackers skip that second part: they accept 25 habits on the first day and then send 25 reminders.',
@@ -26,7 +26,15 @@ export const HANDFUL = {
   pages: [
     {
       title: 'Now',
-      text: 'Only the goals in a slot, each with one big button. At the top is a wheel of eight parts of life, stronger in colour where more happened lately, with the word of the year in the middle. The simple version shows a hand with one finger per slot instead.',
+      text: 'Only the goals in a slot, each with one big button. On a computer, today’s plan and the week stand beside them. At the top is a wheel of eight parts of life, stronger in colour where more happened lately, with the word of the year in the middle. The simple version shows a hand with one finger per slot instead.',
+    },
+    {
+      title: 'Calendar',
+      text: 'A month with what was done and what is planned on each day, and a year of twelve small months. A click on a day opens it: tick a goal that was forgotten, add a plan or make it a day off. It works with the arrow keys too.',
+    },
+    {
+      title: 'Steps and today’s plan',
+      text: 'Optional. A big goal can have small steps, with or without a day. Those for today come together in one short list on Now, next to things that belong to no goal.',
     },
     {
       title: 'Ideas',
@@ -55,33 +63,33 @@ export const HANDFUL = {
   ],
   hero: {
     image: 'handful/now.webp',
-    alt: 'Now screen of the demo: the date, a wheel with eight parts of life around the word of the year, the level and quests, and a daily walk already done',
+    alt: 'Now on a laptop: the date beside a wheel with eight parts of life, goal cards below, and a column with today’s plan and this week',
     caption: 'Now, with the invented goals of the demo',
   },
   screens: [
     {
+      image: 'handful/calendar.webp',
+      alt: 'Calendar: December with coloured labels for each day, and beside it the chosen day with its goals and plans',
+      caption: 'The month: filled labels are done, outlined ones are planned.',
+    },
+    {
+      image: 'handful/year.webp',
+      alt: 'The year in the calendar: twelve small months, darker on the days when more was done',
+      caption: 'The year, darker where more happened.',
+    },
+    {
       image: 'handful/ideas.webp',
-      alt: 'Ideas: tabs for waiting, by month, paused and done, a search box, category filters and a list of ideas, each with a Start button',
+      alt: 'Ideas in two columns, with tabs for waiting, by month, paused and done, a search box and category filters',
       caption: 'Ideas wait here until a slot is free.',
     },
     {
-      image: 'handful/months.webp',
-      alt: 'Ideas by month: a card for each of the next twelve months, some with planned ideas and some free',
-      caption: 'The year ahead, month by month.',
-    },
-    {
       image: 'handful/goal.webp',
-      alt: 'One goal: cooking at home three times a week, its percentage for the last 5 weeks and a month calendar with the days it was done',
-      caption: 'A forgotten day can be corrected.',
-    },
-    {
-      image: 'handful/wins.webp',
-      alt: 'Wins: totals for the year, a square for each week, then the finished goals, written wins and counts of December',
-      caption: 'The year so far, as a list of wins.',
+      alt: 'One goal: cooking at home three times a week, its percentage, its small steps and a month with the days it was done',
+      caption: 'A goal with its steps. A forgotten day can be corrected.',
     },
     {
       image: 'handful/map.webp',
-      alt: 'Year map: 2027 in the middle, eight blocks of eight ideas around it, and the eight ideas for health below',
+      alt: 'Year map: 2027 in the middle and eight blocks of eight ideas around it',
       caption: 'The year on one page: eight parts of life, eight ideas in each.',
     },
     {
@@ -90,17 +98,34 @@ export const HANDFUL = {
       caption: 'The game part: levels, quests, badges and parts of life.',
     },
     {
-      image: 'handful/questions.webp',
-      alt: 'The first of ten questions, in large serif letters with the key words highlighted, above an empty text box and a Skip button',
-      caption: 'Ten questions to close the year with.',
+      image: 'handful/wins.webp',
+      alt: 'Wins: totals for the year, a square for each week, then the finished goals and written wins',
+      caption: 'The year so far, as a list of wins.',
     },
     {
       image: 'handful/customize.webp',
       alt: 'Make it yours: a choice between simple and full, and a switch for each part of the app',
       caption: 'Simple or full, then each part on or off.',
     },
+  ],
+  phones: [
     {
-      image: 'handful/now-dark.webp',
+      image: 'handful/phone-now.webp',
+      alt: 'Now on a phone: the date, the year wheel and a daily walk already done',
+      caption: 'The same app, installed on a phone.',
+    },
+    {
+      image: 'handful/phone-calendar.webp',
+      alt: 'The calendar on a phone: a dot for each thing done or planned, and the chosen day below',
+      caption: 'On a phone the labels become dots.',
+    },
+    {
+      image: 'handful/phone-questions.webp',
+      alt: 'The first of ten questions, in large serif letters with the key words highlighted, above an empty text box',
+      caption: 'Ten questions to close the year with.',
+    },
+    {
+      image: 'handful/phone-dark.webp',
       alt: 'The Now screen in the dark theme with the violet Lavender colours',
       caption: 'Dark theme, in one of eight colour sets.',
     },
@@ -117,8 +142,8 @@ export const HANDFUL = {
   },
   principles: [
     { title: 'Few at a time', text: 'Three slots by default, five at most. The limit is the main feature, not a setting to get around.' },
-    { title: 'No guilt', text: 'No red, no broken streaks, no list of what was missed, and at most one reminder a day.' },
-    { title: 'Yours, on your device', text: 'No account and no analytics in the app. Goals stay on the phone or in the browser, and a backup file moves them.' },
+    { title: 'No guilt', text: 'No red, no broken streaks, no list of what was missed, and no notifications.' },
+    { title: 'Yours, on your device', text: 'No account and no analytics in the app. Goals stay in the browser, and a backup file moves them.' },
   ],
   decisions: [
     {
@@ -152,38 +177,43 @@ export const HANDFUL = {
       tradeOff: 'With nothing to lose, the game pulls people back less than a streak would. That is the intention.',
     },
     {
-      title: 'One code, web and Android',
-      why: 'The web app installs on the home screen of any phone, iPhone included. The Android app adds the daily reminder.',
-      tradeOff: 'The two do not sync. Moving between them takes a backup file.',
+      title: 'Web first, without a store app',
+      why: 'The first versions also had an Android app, whose only extra was a daily reminder. Planning a year is easier on a large screen, so the work went there. One web app now covers the computer and any phone, iPhone included.',
+      tradeOff: 'There is no reminder, and a computer and a phone do not sync. Moving between them takes a backup file.',
+    },
+    {
+      title: 'A calendar without empty red days',
+      why: 'The calendar shows what was done and what is planned. A day with nothing on it is simply blank, and a plan left from an earlier day waits under “From before”.',
+      tradeOff: 'Patterns of missed days are harder to spot. The percentage on each goal covers that.',
     },
   ],
   architecture: {
-    intro: 'One Ionic and Angular app, built three ways from the same code: the web app that works offline, the Android app and the public demo with invented goals.',
-    techStack: ['Angular 22', 'Signals', 'Ionic 9', 'Capacitor 8', 'PWA', 'TypeScript', 'Vitest', 'axe-core', 'Cloudflare'],
+    intro: 'One Ionic and Angular app, built two ways from the same code: the web app that works offline and the public demo with invented goals.',
+    techStack: ['Angular 22', 'Signals', 'Ionic 9', 'PWA', 'TypeScript', 'Vitest', 'axe-core', 'Cloudflare'],
     layers: [
-      { name: 'Domain', text: 'Plain TypeScript with unit tests: periods, percentages, slots, months, the year map, levels and the backup file. Points are always worked out from the history and never stored, so Undo and corrected days stay right.' },
+      { name: 'Domain', text: 'Plain TypeScript with unit tests: periods, percentages, slots, months, the calendar, the year map, levels and the backup file. Points are always worked out from the history and never stored, so Undo and corrected days stay right.' },
       { name: 'Changes', text: 'Every change returns new data and leaves the old one as it was, so Undo only puts the old one back.' },
-      { name: 'Store', text: 'Goals and history in memory as signals, written to the device after each change.' },
-      { name: 'Offline', text: 'A service worker keeps the web app on the device. The Android app carries its files with it.' },
+      { name: 'Store', text: 'Goals and history in memory as signals, written to the browser’s storage after each change. A second tab with the app open follows along, so neither overwrites the other.' },
+      { name: 'Offline', text: 'A service worker keeps the web app on the device, so it opens with no connection.' },
     ],
   },
   accessibility: [
-    'A script walks through the app like a person would, then checks every screen with axe-core against WCAG 2.2 AA and its best-practice rules, in the light and the dark theme, and the main ones in all eight colour sets. The first run found nested page landmarks and menu text that could not be read in the dark theme. Both are fixed, and the run now finds none. axe-core cannot measure text on a gradient, so the script also checks the contrast against every colour the gradients are made of.',
-    'Category colours never carry meaning alone: each comes with an icon and a name. Real screen readers are still to try.',
+    'A script walks through the app like a person would, then checks every screen with axe-core, at phone and computer width, against WCAG 2.2 AA and its best-practice rules, in the light and the dark theme, and the main ones in all eight colour sets. The first run found nested page landmarks and menu text that could not be read in the dark theme. Both are fixed, and the run now finds none. axe-core cannot measure text on a gradient, so the script also checks the contrast against every colour the gradients are made of.',
+    'Category colours never carry meaning alone: each comes with an icon and a name. In the calendar the arrow keys move between days and Page Up and Page Down between months. Real screen readers are still to try.',
   ],
   // Keep in step with ../handful/docs/status.md.
   roadmap: [
     { part: 'Slots, ideas, percentages, “not today” and rest days', state: 'Built' },
+    { part: 'Calendar by month and by year, steps and today’s plan', state: 'Built' },
     { part: 'Ideas by month, wins and the year in numbers', state: 'Built' },
     { part: 'Year wheel, year map with 64 places', state: 'Built' },
     { part: 'Ten questions for the turn of the year', state: 'Built' },
     { part: 'Simple and full version, levels, quests and badges', state: 'Built' },
     { part: 'English and Romanian, eight colour sets, light and dark theme', state: 'Built' },
-    { part: 'Installable web app that works offline', state: 'Built, online since December 2026' },
-    { part: 'Android app with a daily reminder', state: 'Built, installed from the web page' },
+    { part: 'Web app for computer and phone, installable and offline', state: 'Built, online since December 2026' },
     { part: 'Product page in English and Romanian, with the demo one click away', state: 'Built and published' },
     { part: 'Changes from daily use in 2027', state: 'Next' },
-    { part: 'Optional sync between devices', state: 'Being considered' },
-    { part: 'Home screen widget, final name, Google Play', state: 'Later' },
+    { part: 'Android app with a daily reminder', state: 'Built once, set aside; only if people ask for it' },
+    { part: 'Sync between devices', state: 'Not planned; it would need accounts' },
   ],
 };

@@ -3,7 +3,7 @@ export const HANDFUL = {
   title: 'Handful',
   slogan: 'Câteva obiective pe rând.',
   tagline:
-    'O aplicație pentru obiectivele anului, care păstrează toate ideile, dar te lasă să lucrezi la cel mult trei până la cinci deodată. Începe simplu, iar nivelurile, misiunile și harta anului se pot porni la alegere. Fără șiruri care se rup, fără cont, și merge fără internet. Handful este un nume de lucru.',
+    'O aplicație pentru obiectivele anului, care păstrează toate ideile, dar te lasă să lucrezi la cel mult trei până la cinci deodată. Începe simplu, iar nivelurile, misiunile și harta anului se pot porni la alegere. Este o aplicație web pentru calculator, care se instalează și pe telefon. Fără șiruri care se rup, fără cont, și merge fără internet. Handful este un nume de lucru.',
   demo: {
     url: 'https://handful-demo.madalinaeleonora-gheorghe.workers.dev/',
     label: 'Deschide pagina Handful',
@@ -13,7 +13,7 @@ export const HANDFUL = {
   app: {
     url: 'https://handful.madalinaeleonora-gheorghe.workers.dev/',
     label: 'Folosește aplicația',
-    note: 'Se instalează pe ecranul telefonului, iar aplicația Android se ia din Setări.',
+    note: 'Pe calculator se deschide în browser, iar pe telefon se poate adăuga pe ecranul principal.',
   },
   problem: [
     'A pornit de la o listă cu 60 de obiective mici pentru noul an și sfatul de a alege trei. Cele mai multe aplicații sar peste partea a doua: primesc 25 de obiceiuri din prima zi și apoi trimit 25 de notificări.',
@@ -23,7 +23,15 @@ export const HANDFUL = {
   pages: [
     {
       title: 'Acum',
-      text: 'Doar obiectivele care ocupă un loc, fiecare cu un singur buton mare. Sus este o roată cu opt părți din viață, mai colorate acolo unde s-a făcut mai mult în ultima vreme, cu cuvântul anului în mijloc. Versiunea simplă arată în schimb o mână cu câte un deget pentru fiecare loc.',
+      text: 'Doar obiectivele care ocupă un loc, fiecare cu un singur buton mare. Pe calculator, planul de azi și săptămâna stau alături. Sus este o roată cu opt părți din viață, mai colorate acolo unde s-a făcut mai mult în ultima vreme, cu cuvântul anului în mijloc. Versiunea simplă arată în schimb o mână cu câte un deget pentru fiecare loc.',
+    },
+    {
+      title: 'Calendar',
+      text: 'O lună cu ce s-a făcut și ce este planificat în fiecare zi și un an cu douăsprezece luni mici. Un clic pe o zi o deschide: bifezi un obiectiv uitat, adaugi un plan sau o faci zi de pauză. Merge și din săgeți.',
+    },
+    {
+      title: 'Pași și planul de azi',
+      text: 'Opțional. Un obiectiv mare poate avea pași mici, cu sau fără o zi anume. Cei de azi se adună într-o listă scurtă pe ecranul Acum, lângă lucruri care nu țin de niciun obiectiv.',
     },
     {
       title: 'Idei',
@@ -52,33 +60,33 @@ export const HANDFUL = {
   ],
   hero: {
     image: 'handful/now.webp',
-    alt: 'Ecranul Acum din demo: data, o roată cu opt părți din viață în jurul cuvântului anului, nivelul și misiunile, plimbarea zilnică deja bifată',
+    alt: 'Ecranul Acum pe laptop: data lângă o roată cu opt părți din viață, cardurile obiectivelor dedesubt și o coloană cu planul de azi și săptămâna',
     caption: 'Acum, cu obiectivele inventate din demo',
   },
   screens: [
     {
+      image: 'handful/calendar.webp',
+      alt: 'Calendar: luna decembrie cu etichete colorate pe zile, iar alături ziua aleasă, cu obiectivele și planurile ei',
+      caption: 'Luna: etichetele pline sunt făcute, cele cu contur sunt planificate.',
+    },
+    {
+      image: 'handful/year.webp',
+      alt: 'Anul în calendar: douăsprezece luni mici, mai închise la culoare în zilele în care s-a făcut mai mult',
+      caption: 'Anul, mai colorat acolo unde s-a făcut mai mult.',
+    },
+    {
       image: 'handful/ideas.webp',
-      alt: 'Idei: file pentru așteptare, pe luni, pauză și gata, o căutare, filtre pe categorii și lista de idei, fiecare cu un buton Începe',
+      alt: 'Idei pe două coloane, cu file pentru așteptare, pe luni, pauză și gata, o căutare și filtre pe categorii',
       caption: 'Ideile așteaptă aici până se eliberează un loc.',
     },
     {
-      image: 'handful/months.webp',
-      alt: 'Ideile pe luni: câte un card pentru fiecare dintre următoarele douăsprezece luni, unele cu idei planificate, altele libere',
-      caption: 'Anul care urmează, lună cu lună.',
-    },
-    {
       image: 'handful/goal.webp',
-      alt: 'Un obiectiv: gătit acasă de trei ori pe săptămână, procentul din ultimele 5 săptămâni și calendarul lunii cu zilele bifate',
-      caption: 'O zi uitată se poate corecta.',
-    },
-    {
-      image: 'handful/wins.webp',
-      alt: 'Reușite: totalurile anului, câte un pătrățel pentru fiecare săptămână, apoi obiectivele terminate, reușitele notate și numărătorile din decembrie',
-      caption: 'Anul de până acum, ca listă de reușite.',
+      alt: 'Un obiectiv: gătit acasă de trei ori pe săptămână, procentul lui, pașii mici și luna cu zilele bifate',
+      caption: 'Un obiectiv cu pașii lui. O zi uitată se poate corecta.',
     },
     {
       image: 'handful/map.webp',
-      alt: 'Harta anului: 2027 în mijloc, opt blocuri cu câte opt idei în jur și, dedesubt, cele opt idei pentru sănătate',
+      alt: 'Harta anului: 2027 în mijloc și opt blocuri cu câte opt idei în jur',
       caption: 'Anul pe o pagină: opt părți din viață, câte opt idei în fiecare.',
     },
     {
@@ -87,17 +95,34 @@ export const HANDFUL = {
       caption: 'Partea de joc: niveluri, misiuni, insigne și părți din viață.',
     },
     {
-      image: 'handful/questions.webp',
-      alt: 'Prima dintre cele zece întrebări, cu litere mari cu serife și cuvintele importante marcate, deasupra unei casete goale de text și a unui buton de sărit peste',
-      caption: 'Zece întrebări pentru încheierea anului.',
+      image: 'handful/wins.webp',
+      alt: 'Reușite: totalurile anului, câte un pătrățel pentru fiecare săptămână, apoi obiectivele terminate și reușitele notate',
+      caption: 'Anul de până acum, ca listă de reușite.',
     },
     {
       image: 'handful/customize.webp',
       alt: 'Personalizare: alegerea între simplu și complet și câte un comutator pentru fiecare parte a aplicației',
       caption: 'Simplu sau complet, apoi fiecare parte pornită sau oprită.',
     },
+  ],
+  phones: [
     {
-      image: 'handful/now-dark.webp',
+      image: 'handful/phone-now.webp',
+      alt: 'Acum pe telefon: data, roata anului și plimbarea zilnică deja bifată',
+      caption: 'Aceeași aplicație, instalată pe telefon.',
+    },
+    {
+      image: 'handful/phone-calendar.webp',
+      alt: 'Calendarul pe telefon: câte un punct pentru fiecare lucru făcut sau planificat, iar dedesubt ziua aleasă',
+      caption: 'Pe telefon, etichetele devin puncte.',
+    },
+    {
+      image: 'handful/phone-questions.webp',
+      alt: 'Prima dintre cele zece întrebări, cu litere mari cu serife și cuvintele importante marcate, deasupra unei casete goale de text',
+      caption: 'Zece întrebări pentru încheierea anului.',
+    },
+    {
+      image: 'handful/phone-dark.webp',
       alt: 'Ecranul Acum în tema întunecată, cu violetul setului Lavandă',
       caption: 'Tema întunecată, într-unul dintre cele opt seturi de culori.',
     },
@@ -113,8 +138,8 @@ export const HANDFUL = {
   },
   principles: [
     { title: 'Puține deodată', text: 'Trei locuri la început, cel mult cinci. Limita este funcția principală, nu o setare de ocolit.' },
-    { title: 'Fără vinovăție', text: 'Fără roșu, fără șiruri rupte, fără lista lucrurilor ratate și cel mult o notificare pe zi.' },
-    { title: 'Ale tale, pe dispozitivul tău', text: 'Fără cont și fără statistici de utilizare în aplicație. Obiectivele rămân pe telefon sau în browser, iar un fișier de siguranță le mută.' },
+    { title: 'Fără vinovăție', text: 'Fără roșu, fără șiruri rupte, fără lista lucrurilor ratate și fără notificări.' },
+    { title: 'Ale tale, pe dispozitivul tău', text: 'Fără cont și fără statistici de utilizare în aplicație. Obiectivele rămân în browser, iar un fișier de siguranță le mută.' },
   ],
   decisions: [
     {
@@ -148,37 +173,42 @@ export const HANDFUL = {
       tradeOff: 'Când nu ai ce pierde, jocul te cheamă înapoi mai puțin decât un șir de zile. Asta este și intenția.',
     },
     {
-      title: 'Un singur cod, web și Android',
-      why: 'Aplicația web se instalează pe ecranul oricărui telefon, inclusiv iPhone. Aplicația Android are în plus notificarea zilnică.',
-      tradeOff: 'Cele două nu se sincronizează. Mutarea dintr-una în alta cere un fișier de siguranță.',
+      title: 'Întâi web, fără aplicație din magazin',
+      why: 'Primele versiuni aveau și o aplicație Android, care aducea în plus doar o notificare zilnică. Un an se planifică mai ușor pe un ecran mare, așa că munca a mers acolo. O singură aplicație web acoperă acum calculatorul și orice telefon, inclusiv iPhone.',
+      tradeOff: 'Nu există notificări, iar calculatorul și telefonul nu se sincronizează. Mutarea dintr-unul în altul cere un fișier de siguranță.',
+    },
+    {
+      title: 'Un calendar fără zile roșii',
+      why: 'Calendarul arată ce s-a făcut și ce este planificat. O zi fără nimic este pur și simplu goală, iar un plan rămas din urmă așteaptă la „De dinainte”.',
+      tradeOff: 'Zilele ratate se observă mai greu. Pentru asta există procentul fiecărui obiectiv.',
     },
   ],
   architecture: {
-    intro: 'O singură aplicație Ionic și Angular, construită în trei feluri din același cod: aplicația web care merge fără internet, aplicația Android și demo-ul public cu obiective inventate.',
-    techStack: ['Angular 22', 'Signals', 'Ionic 9', 'Capacitor 8', 'PWA', 'TypeScript', 'Vitest', 'axe-core', 'Cloudflare'],
+    intro: 'O singură aplicație Ionic și Angular, construită în două feluri din același cod: aplicația web care merge fără internet și demo-ul public cu obiective inventate.',
+    techStack: ['Angular 22', 'Signals', 'Ionic 9', 'PWA', 'TypeScript', 'Vitest', 'axe-core', 'Cloudflare'],
     layers: [
-      { name: 'Domeniu', text: 'TypeScript simplu, cu teste: perioade, procente, locuri, luni, harta anului, niveluri și fișierul de siguranță. Punctele se calculează mereu din istoric și nu se salvează, așa că Anulează și zilele corectate rămân corecte.' },
+      { name: 'Domeniu', text: 'TypeScript simplu, cu teste: perioade, procente, locuri, luni, calendarul, harta anului, niveluri și fișierul de siguranță. Punctele se calculează mereu din istoric și nu se salvează, așa că Anulează și zilele corectate rămân corecte.' },
       { name: 'Schimbări', text: 'Fiecare schimbare întoarce date noi și le lasă pe cele vechi neatinse, așa că Anulează doar le pune la loc.' },
-      { name: 'Stocare', text: 'Obiectivele și istoricul stau în memorie ca semnale și se scriu pe dispozitiv după fiecare schimbare.' },
-      { name: 'Fără internet', text: 'Un service worker păstrează aplicația web pe dispozitiv. Aplicația Android își are fișierele cu ea.' },
+      { name: 'Stocare', text: 'Obiectivele și istoricul stau în memorie ca semnale și se scriu în memoria browserului după fiecare schimbare. O a doua filă cu aplicația deschisă ține pasul, așa că niciuna nu o suprascrie pe cealaltă.' },
+      { name: 'Fără internet', text: 'Un service worker păstrează aplicația web pe dispozitiv, așa că se deschide și fără conexiune.' },
     ],
   },
   accessibility: [
-    'Un script parcurge aplicația ca un om, apoi verifică fiecare ecran cu axe-core, după WCAG 2.2 AA și regulile lui de bune practici, în tema luminoasă și în cea întunecată, iar ecranele principale în toate cele opt seturi de culori. Prima rulare a găsit repere de pagină puse unul în altul și un meniu ilizibil în tema întunecată. Ambele sunt rezolvate, iar acum nu mai găsește nimic. axe-core nu poate măsura textul pus pe un gradient, așa că scriptul verifică și contrastul față de fiecare culoare din gradiente.',
-    'Culorile categoriilor nu poartă singure un sens: fiecare vine cu o pictogramă și un nume. Cititoarele de ecran reale rămân de încercat.',
+    'Un script parcurge aplicația ca un om, apoi verifică fiecare ecran cu axe-core, la lățime de telefon și de calculator, după WCAG 2.2 AA și regulile lui de bune practici, în tema luminoasă și în cea întunecată, iar ecranele principale în toate cele opt seturi de culori. Prima rulare a găsit repere de pagină puse unul în altul și un meniu ilizibil în tema întunecată. Ambele sunt rezolvate, iar acum nu mai găsește nimic. axe-core nu poate măsura textul pus pe un gradient, așa că scriptul verifică și contrastul față de fiecare culoare din gradiente.',
+    'Culorile categoriilor nu poartă singure un sens: fiecare vine cu o pictogramă și un nume. În calendar, săgețile trec de la o zi la alta, iar Page Up și Page Down de la o lună la alta. Cititoarele de ecran reale rămân de încercat.',
   ],
   roadmap: [
     { part: 'Locuri, idei, procente, „nu azi” și zile de pauză', state: 'Gata' },
+    { part: 'Calendar pe lună și pe an, pași și planul de azi', state: 'Gata' },
     { part: 'Idei pe luni, reușite și anul în cifre', state: 'Gata' },
     { part: 'Roata anului și harta cu 64 de locuri', state: 'Gata' },
     { part: 'Zece întrebări pentru trecerea dintre ani', state: 'Gata' },
     { part: 'Versiune simplă și completă, niveluri, misiuni și insigne', state: 'Gata' },
     { part: 'Engleză și română, opt seturi de culori, temă luminoasă și întunecată', state: 'Gata' },
-    { part: 'Aplicație web instalabilă, care merge fără internet', state: 'Gata, online din decembrie 2026' },
-    { part: 'Aplicație Android cu notificare zilnică', state: 'Gata, se instalează de pe pagina web' },
+    { part: 'Aplicație web pentru calculator și telefon, instalabilă și fără internet', state: 'Gata, online din decembrie 2026' },
     { part: 'Pagină de prezentare în română și engleză, cu demo-ul la un clic distanță', state: 'Gata, publicată' },
     { part: 'Schimbări din folosirea zilnică în 2027', state: 'Urmează' },
-    { part: 'Sincronizare opțională între dispozitive', state: 'În analiză' },
-    { part: 'Widget pe ecranul telefonului, nume final, Google Play', state: 'Mai târziu' },
+    { part: 'Aplicație Android cu notificare zilnică', state: 'A existat, pusă deoparte; doar dacă o cere cineva' },
+    { part: 'Sincronizare între dispozitive', state: 'Neplanificată; ar cere conturi' },
   ],
 };

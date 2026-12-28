@@ -1,4 +1,4 @@
-<ng-template #shot let-item let-priority="priority">
+<ng-template #shot let-item>
   <figure class="shot">
     <img
       [src]="item.image | assetPath"
@@ -7,8 +7,7 @@
       [zoomCaption]="item.caption"
       width="824"
       height="1830"
-      [attr.loading]="priority ? 'eager' : 'lazy'"
-      [attr.fetchpriority]="priority ? 'high' : null"
+      loading="lazy"
       decoding="async"
     />
     <figcaption>{{ item.caption }}</figcaption>
@@ -32,7 +31,20 @@
     </p>
   </div>
   <div class="hero__visual" style="view-transition-name: project-handful">
-    <ng-container *ngTemplateOutlet="shot; context: { $implicit: project.hero, priority: true }" />
+    <figure class="shot shot--wide">
+      <img
+        [src]="project.hero.image | assetPath"
+        [alt]="project.hero.alt"
+        appZoomable="handful"
+        [zoomCaption]="project.hero.caption"
+        width="1440"
+        height="900"
+        loading="eager"
+        fetchpriority="high"
+        decoding="async"
+      />
+      <figcaption>{{ project.hero.caption }}</figcaption>
+    </figure>
   </div>
 </header>
 
@@ -58,8 +70,25 @@
 
   <section class="block">
     <h2>{{ t.screens }}</h2>
-    <div class="phones">
+    <div class="grid grid--2">
       @for (screen of project.screens; track screen.image) {
+        <figure class="shot shot--wide">
+          <img
+            [src]="screen.image | assetPath"
+            [alt]="screen.alt"
+            appZoomable="handful"
+            [zoomCaption]="screen.caption"
+            width="1440"
+            height="900"
+            loading="lazy"
+            decoding="async"
+          />
+          <figcaption>{{ screen.caption }}</figcaption>
+        </figure>
+      }
+    </div>
+    <div class="phones">
+      @for (screen of project.phones; track screen.image) {
         <ng-container *ngTemplateOutlet="shot; context: { $implicit: screen }" />
       }
     </div>
