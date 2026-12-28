@@ -226,6 +226,15 @@
         <p class="hint">{{ common.zoomHint }}</p>
       </section>
 
+      <section class="block site">
+        <div class="site__text">
+          <h2>{{ project.app.site.title }}</h2>
+          <p>{{ project.app.site.text }}</p>
+          <a class="btn btn-secondary" [href]="project.app.tryIt.siteUrl" target="_blank" rel="noopener">{{ t.store.site }} ↗</a>
+        </div>
+        <ng-container *ngTemplateOutlet="shot; context: { $implicit: project.app.site.shot, group: 'dosememo-site' }" />
+      </section>
+
       <section class="cta">
         <h2>{{ t.get }}</h2>
         <p>{{ t.getText }}</p>

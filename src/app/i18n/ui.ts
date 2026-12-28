@@ -138,6 +138,7 @@ export const UI = {
     caseStudy: 'Read case study',
     repository: 'View repository',
     demo: 'Live demo',
+    site: 'Product site',
   },
   notFound: {
     title: 'This page doesn’t exist',

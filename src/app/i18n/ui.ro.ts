@@ -143,6 +143,7 @@ export const UI = {
     caseStudy: 'Citește studiul de caz',
     repository: 'Vezi codul sursă',
     demo: 'Vezi demo-ul',
+    site: 'Site-ul aplicației',
   },
   notFound: {
     title: 'Pagina nu există',

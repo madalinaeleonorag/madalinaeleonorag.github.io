@@ -31,7 +31,7 @@ import * as wafficRo from '../database/ro/waffic';
 /** Keys whose value is not text, so it must be the same in both languages. */
 const SAME = new Set([
   'id', 'image', 'imageUrl', 'url', 'githubUrl', 'caseStudyUrl', 'liveUrl', 'logo', 'icon',
-  'group', 'company', 'reviewIds', 'live', 'highlight', 'featuredOnHomepage', 'isTop',
+  'group', 'company', 'reviewIds', 'live', 'liveIsSite', 'highlight', 'featuredOnHomepage', 'isTop',
 ]);
 /** Names and code that stay as they are, even though they look like sentences. */
 const UNTRANSLATED = new Set(['code', 'regimenModel', 'techStack', 'name', 'tagline', 'position', 'title']);

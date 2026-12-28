@@ -28,7 +28,7 @@ export const DOSEMEMO_PAGE = {
     { id: 'product', label: 'Product' },
     { id: 'architecture', label: 'Architecture & Development' },
   ],
-  store: { getItOn: 'Get it on', soon: 'Coming soon to', soonLabel: 'Coming soon to Google Play', tryDemo: 'Try the web demo', android: 'Download for Android', androidNote: 'APK file', ios: 'iPhone: coming later', install: 'How to install or update', downloads: '{count}+ downloads' },
+  store: { getItOn: 'Get it on', soon: 'Coming soon to', soonLabel: 'Coming soon to Google Play', tryDemo: 'Try the web demo', android: 'Download for Android', androidNote: 'APK file', ios: 'iPhone: coming later', install: 'How to install or update', downloads: '{count}+ downloads', site: 'Open the DoseMemo site' },
   formerly: 'Formerly',
   comingNext: 'Coming next',
   rightForYou: 'Is DoseMemo right for you?',

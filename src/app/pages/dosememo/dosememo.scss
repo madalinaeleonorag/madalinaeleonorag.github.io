@@ -26,6 +26,28 @@
   }
 }
 
+.site {
+  display: grid;
+  gap: var(--space-md);
+  align-items: center;
+
+  @media (min-width: $breakpoint-md) {
+    grid-template-columns: 2fr 3fr;
+  }
+
+  .site__text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-sm);
+  }
+
+  .shot img {
+    aspect-ratio: 1200 / 750;
+    border-radius: var(--radius-md);
+  }
+}
+
 .cta {
   display: flex;
   flex-direction: column;

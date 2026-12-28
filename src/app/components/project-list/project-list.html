@@ -55,7 +55,7 @@
               rel="noopener noreferrer"
               (click)="trackOutbound(project.liveUrl)"
             >
-              {{ t.demo }}<span class="visually-hidden">: {{ project.title }}</span> ↗
+              {{ project.liveIsSite ? t.site : t.demo }}<span class="visually-hidden">: {{ project.title }}</span> ↗
             </a>
           }
         </div>

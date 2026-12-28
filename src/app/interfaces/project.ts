@@ -12,5 +12,7 @@ export interface Project {
   imageUrl: string;
   githubUrl?: string;
   liveUrl?: string;
+  /** The live link is a product site, not a demo: changes the button label. */
+  liveIsSite?: boolean;
   caseStudyUrl?: string;
 }

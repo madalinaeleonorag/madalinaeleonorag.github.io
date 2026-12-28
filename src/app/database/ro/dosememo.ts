@@ -230,10 +230,22 @@ export const DOSEMEMO = {
 
     // Până apare pe Google Play: un demo web cu medicamente inventate și fișierul pentru Android publicat lângă el.
     tryIt: {
-      demoUrl: 'https://dosememo-demo.madalinaeleonora-gheorghe.workers.dev',
+      siteUrl: 'https://dosememo-demo.madalinaeleonora-gheorghe.workers.dev/',
+      demoUrl: 'https://dosememo-demo.madalinaeleonora-gheorghe.workers.dev/demo/',
       androidUrl: 'https://dosememo-demo.madalinaeleonora-gheorghe.workers.dev/download/DoseMemo.apk',
       installUrl: 'https://dosememo-demo.madalinaeleonora-gheorghe.workers.dev/android',
       countUrl: 'https://dosememo-demo.madalinaeleonora-gheorghe.workers.dev/downloads.json',
+    },
+
+    // Site-ul produsului, la rădăcina adresei demo-ului (din 28 decembrie 2026).
+    site: {
+      title: 'Site-ul DoseMemo',
+      text: 'O prezentare pe o singură pagină pentru cine ar putea folosi aplicația: ce poate, ce rămâne privat și cum o obții, în engleză și în română. Demo-ul web și descărcarea pentru Android pornesc de acolo, așa că e linkul de trimis până când aplicația apare pe Google Play.',
+      shot: {
+        image: 'dosememo/site.webp',
+        alt: 'Site-ul DoseMemo: titlul paginii, butoanele pentru demo și pentru instalarea pe Android și trei ecrane de telefon',
+        caption: 'Pagina de trimis înainte de Google Play',
+      } as CaseStudyImage,
     },
 
     privacy: [

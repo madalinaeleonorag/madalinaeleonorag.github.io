@@ -19,7 +19,8 @@ export const PROJECTS: Project[] = [
     techStack: ['Angular 22', 'Signals', 'Ionic', 'Capacitor', 'Product Discovery'],
     imageUrl: 'dosememo/preview.webp',
     caseStudyUrl: '/projects/dosememo',
-    liveUrl: 'https://dosememo-demo.madalinaeleonora-gheorghe.workers.dev',
+    liveUrl: 'https://dosememo-demo.madalinaeleonora-gheorghe.workers.dev/',
+    liveIsSite: true,
   },
   {
     id: 'knownstate',

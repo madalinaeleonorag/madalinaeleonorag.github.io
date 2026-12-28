@@ -236,10 +236,22 @@ export const DOSEMEMO = {
 
     // Until the app is on Google Play: a web demo with invented medications, and the Android file published next to it.
     tryIt: {
-      demoUrl: 'https://dosememo-demo.madalinaeleonora-gheorghe.workers.dev',
+      siteUrl: 'https://dosememo-demo.madalinaeleonora-gheorghe.workers.dev/',
+      demoUrl: 'https://dosememo-demo.madalinaeleonora-gheorghe.workers.dev/demo/',
       androidUrl: 'https://dosememo-demo.madalinaeleonora-gheorghe.workers.dev/download/DoseMemo.apk',
       installUrl: 'https://dosememo-demo.madalinaeleonora-gheorghe.workers.dev/android',
       countUrl: 'https://dosememo-demo.madalinaeleonora-gheorghe.workers.dev/downloads.json',
+    },
+
+    // The product site at the root of the demo address (since 28 December 2026).
+    site: {
+      title: 'The DoseMemo site',
+      text: 'A one-page introduction for people who might use the app: what it handles, what stays private and how to get it, in English and Romanian. The web demo and the Android download start from there, so it is the link to share until the app is on Google Play.',
+      shot: {
+        image: 'dosememo/site.webp',
+        alt: 'The DoseMemo site: the page title, buttons to try the demo or install on Android, and three phone screens',
+        caption: 'The page to share before Google Play',
+      } as CaseStudyImage,
     },
 
     privacy: [
