@@ -127,6 +127,15 @@ export const KNOWNSTATE_PAGE = {
   state: 'Stadiu',
 };
 
+export const HANDFUL_PAGE = {
+  screens: 'Ecrane',
+  decisions: 'Decizii',
+  howItIsBuilt: 'Cum este construit',
+  today: 'Stadiul actual',
+  part: 'Parte',
+  state: 'Stadiu',
+};
+
 export const HEALTHAPP_PAGE = {
   whereDataLives: 'Unde stau datele',
   screens: 'Ecrane',

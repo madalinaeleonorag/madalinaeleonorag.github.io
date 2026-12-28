@@ -127,6 +127,15 @@ export const KNOWNSTATE_PAGE = {
   state: 'State',
 };
 
+export const HANDFUL_PAGE = {
+  screens: 'Screens',
+  decisions: 'Decisions',
+  howItIsBuilt: 'How it is built',
+  today: 'Where it is today',
+  part: 'Part',
+  state: 'State',
+};
+
 export const HEALTHAPP_PAGE = {
   whereDataLives: 'Where the data lives',
   screens: 'Screens',

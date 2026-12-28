@@ -98,6 +98,10 @@
                   "with": "src/app/database/ro/expertise.ts"
                 },
                 {
+                  "replace": "src/app/database/handful.ts",
+                  "with": "src/app/database/ro/handful.ts"
+                },
+                {
                   "replace": "src/app/database/healthapp.ts",
                   "with": "src/app/database/ro/healthapp.ts"
                 },

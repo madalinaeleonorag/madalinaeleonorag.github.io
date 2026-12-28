@@ -198,6 +198,11 @@ export const UI = {
       description:
         'Knownstate is a status hub for following many projects at once: releases, tickets, pull requests, environments and blockers in one place.',
     },
+    handful: {
+      title: 'Handful: a few yearly goals at a time',
+      description:
+        'Handful is a yearly goal and focus tracker for web and Android: many ideas, three to five active goals, no streaks, no account, offline. Case study and live demo.',
+    },
     healthapp: {
       title: 'HealthApp: a personal health record from every clinic',
       description:

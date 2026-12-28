@@ -52,6 +52,18 @@ export const PROJECTS: Project[] = [
     liveUrl: 'https://healthapp-demo.madalinaeleonora-gheorghe.workers.dev/',
   },
   {
+    id: 'handful',
+    title: 'Handful',
+    type: 'Produs personal · Web și Android',
+    group: 'product',
+    description:
+      'O aplicație pentru obiectivele anului, care păstrează toate ideile, dar te lasă să lucrezi la cel mult trei până la cinci deodată. O versiune simplă sau una completă, cu niveluri, misiuni și harta anului. Fără șiruri de zile de pierdut. Se instalează din browser, merge fără internet și nu cere cont.',
+    techStack: ['Angular 22', 'Signals', 'Ionic', 'Capacitor', 'PWA'],
+    imageUrl: 'handful/preview.webp',
+    caseStudyUrl: '/projects/handful',
+    liveUrl: 'https://handful-demo.madalinaeleonora-gheorghe.workers.dev/',
+  },
+  {
     id: 'university-rating',
     title: 'UniversityRating',
     type: 'Lucrare de disertație · 2020',

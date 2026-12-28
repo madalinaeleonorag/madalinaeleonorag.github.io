@@ -1,0 +1,140 @@
+<ng-template #shot let-item let-priority="priority">
+  <figure class="shot">
+    <img
+      [src]="item.image | assetPath"
+      [alt]="item.alt"
+      appZoomable="handful"
+      [zoomCaption]="item.caption"
+      width="824"
+      height="1830"
+      [attr.loading]="priority ? 'eager' : 'lazy'"
+      [attr.fetchpriority]="priority ? 'high' : null"
+      decoding="async"
+    />
+    <figcaption>{{ item.caption }}</figcaption>
+  </figure>
+</ng-template>
+
+<header class="hero">
+  <div class="hero__text">
+    <span class="eyebrow">{{ project.eyebrow }}</span>
+    <h1 class="hdr-text">{{ project.title }}</h1>
+    <p class="hero__slogan">{{ project.slogan }}</p>
+    <p class="hero__tagline">{{ project.tagline }}</p>
+    <p class="hero__demo">
+      <a class="btn btn-primary" [href]="project.demo.url" target="_blank" rel="noopener">{{ project.demo.label }} ↗</a>
+      <span>{{ project.demo.note }}</span>
+    </p>
+    <p class="hero__demo">
+      <a class="btn btn-secondary" [href]="project.app.url" target="_blank" rel="noopener">{{ project.app.label }} ↗</a>
+      <span>{{ project.app.note }}</span>
+    </p>
+  </div>
+  <div class="hero__visual" style="view-transition-name: project-handful">
+    <ng-container *ngTemplateOutlet="shot; context: { $implicit: project.hero, priority: true }" />
+  </div>
+</header>
+
+<div class="tab-body">
+  <section class="block">
+    <h2>{{ common.problem }}</h2>
+    @for (paragraph of project.problem; track $index) {
+      <p>{{ paragraph }}</p>
+    }
+  </section>
+
+  <section class="block">
+    <h2>{{ common.whatItDoes }}</h2>
+    <div class="grid grid--2">
+      @for (page of project.pages; track page.title) {
+        <article class="card">
+          <h3>{{ page.title }}</h3>
+          <p>{{ page.text }}</p>
+        </article>
+      }
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>{{ t.screens }}</h2>
+    <div class="phones">
+      @for (screen of project.screens; track screen.image) {
+        <ng-container *ngTemplateOutlet="shot; context: { $implicit: screen }" />
+      }
+    </div>
+    <p class="hint">{{ common.zoomHint }}</p>
+  </section>
+
+  <section class="block">
+    <h2>{{ common.principles }}</h2>
+    <div class="grid grid--3">
+      @for (principle of project.principles; track principle.title) {
+        <article class="card">
+          <h3>{{ principle.title }}</h3>
+          <p>{{ principle.text }}</p>
+        </article>
+      }
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>{{ t.decisions }}</h2>
+    <div class="grid grid--2">
+      @for (decision of project.decisions; track decision.title) {
+        <article class="card">
+          <h3>{{ decision.title }}</h3>
+          <p>{{ decision.why }}</p>
+          <span class="label">{{ common.tradeOff }}</span>
+          <p>{{ decision.tradeOff }}</p>
+        </article>
+      }
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>{{ t.howItIsBuilt }}</h2>
+    <p>{{ project.architecture.intro }}</p>
+    <div class="chips-wrapper">
+      @for (tech of project.architecture.techStack; track tech) {
+        <app-chip [label]="tech" />
+      }
+    </div>
+    <div class="layers">
+      @for (layer of project.architecture.layers; track layer.name) {
+        <div class="layer">
+          <strong>{{ layer.name }}</strong>
+          <span>{{ layer.text }}</span>
+        </div>
+      }
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>{{ common.accessibility }}</h2>
+    @for (paragraph of project.accessibility; track $index) {
+      <p>{{ paragraph }}</p>
+    }
+  </section>
+
+  <section class="block">
+    <h2>{{ t.today }}</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">{{ t.part }}</th>
+            <th scope="col">{{ t.state }}</th>
+          </tr>
+        </thead>
+        <tbody>
+          @for (step of project.roadmap; track step.part) {
+            <tr>
+              <td>{{ step.part }}</td>
+              <td>{{ step.state }}</td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </div>
+  </section>
+</div>

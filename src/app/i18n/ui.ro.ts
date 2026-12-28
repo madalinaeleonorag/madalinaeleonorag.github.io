@@ -202,6 +202,11 @@ export const UI = {
       description:
         'Knownstate este un panou de stare pentru mai multe proiecte deodată: versiuni, tichete, pull requests, medii și blocaje, într-un singur loc.',
     },
+    handful: {
+      title: 'Handful: câteva obiective pe rând',
+      description:
+        'Handful este o aplicație pentru obiectivele anului, pe web și Android: multe idei, trei până la cinci obiective active, fără șiruri de zile, fără cont, și fără internet. Studiu de caz și demo.',
+    },
     healthapp: {
       title: 'HealthApp: un dosar medical personal, de la toate clinicile',
       description:

@@ -17,7 +17,7 @@ On Windows, run `npm test` from a path with an uppercase drive letter (`C:\...`)
 
 ## Structure
 
-- `src/app/pages/`: `home` (single long page; its sections below the fold are components in `home/sections/`, loaded with `@defer (on viewport; hydrate on viewport)` so their code and data stay out of the first bundle), `work-experience` (overview of the roles; each role has its own page, `work-experience/job`, at `/work-experience/<company slug>` with previous and next links in time order: left is the older job, right the newer one. `work-experience/jobs.ts` prepares the data; route resolvers set the page title, description and breadcrumb, and `app.routes.server.ts` prerenders one page per role), `reviews`, `projects` (all projects at `/projects`, in sections by `group`; the home page shows the first three in `database/projects.ts`), `dosememo` (case study), `knownstate` and `healthapp` (short case studies), `project-case-study` (thesis projects), `not-found`.
+- `src/app/pages/`: `home` (single long page; its sections below the fold are components in `home/sections/`, loaded with `@defer (on viewport; hydrate on viewport)` so their code and data stay out of the first bundle), `work-experience` (overview of the roles; each role has its own page, `work-experience/job`, at `/work-experience/<company slug>` with previous and next links in time order: left is the older job, right the newer one. `work-experience/jobs.ts` prepares the data; route resolvers set the page title, description and breadcrumb, and `app.routes.server.ts` prerenders one page per role), `reviews`, `projects` (all projects at `/projects`, in sections by `group`; the home page shows the first three in `database/projects.ts`), `dosememo` (case study), `knownstate`, `healthapp` and `handful` (short case studies), `project-case-study` (thesis projects), `not-found`.
 - `src/app/database/`: all content as typed TypeScript data. Change text here, not in templates.
 - `src/app/interfaces/`: types for that content.
 - `src/app/components/`: `chip`, `review-card`, `project-list` (project cards, on home and `/projects`), `svg-icon` (inline UI icons; company logos are files in `public/assets/logos/`, mapped by name in `svg-icon.ts`), `tab-bar` (accessible tabs for the case studies), `image-viewer`, `theme-picker` and `language-picker` (the two round buttons at the top right).
@@ -73,6 +73,10 @@ The site is in English at `/` and in Romanian under `/ro/`. Romanian is a second
 ## HealthApp case study
 
 `/projects/healthapp` is a short page without tabs (same layout as Knownstate); content in `src/app/database/healthapp.ts`. The live demo button opens the public demo (`npm run deploy:demo` in `../health-app`), which runs on its own origin with an invented record. Screenshots come only from that demo, 1200 x 750, in `public/assets/healthapp/`. Never add anything about the author's own health (conditions, results, clinics, doctors), and do not link the repo (private). Keep the table "Where it is today" in step with `../health-app/docs/development-plan.md`.
+
+## Handful case study
+
+`/projects/handful` is a short page without tabs (same layout as Knownstate); content in `src/app/database/handful.ts`. Handful is a working name. Screenshots come only from its demo with invented goals: `npm run build:demo`, then `node scripts/portfolio.mjs` in `../handful`, which writes them to `public/assets/handful/`. The repo is private: do not link it. Keep the table "Where it is today" in step with `../handful/docs/status.md`.
 
 ## Thesis case studies
 

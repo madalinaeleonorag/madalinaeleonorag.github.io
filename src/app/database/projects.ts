@@ -46,6 +46,18 @@ export const PROJECTS: Project[] = [
     liveUrl: 'https://healthapp-demo.madalinaeleonora-gheorghe.workers.dev/',
   },
   {
+    id: 'handful',
+    title: 'Handful',
+    type: 'Personal Product · Web and Android',
+    group: 'product',
+    description:
+      'A yearly goal tracker that keeps every idea but lets you work on only three to five at once. A simple version, or a full one with levels, quests and a map of the year. No streaks to lose. It installs from the browser, works offline and needs no account.',
+    techStack: ['Angular 22', 'Signals', 'Ionic', 'Capacitor', 'PWA'],
+    imageUrl: 'handful/preview.webp',
+    caseStudyUrl: '/projects/handful',
+    liveUrl: 'https://handful-demo.madalinaeleonora-gheorghe.workers.dev/',
+  },
+  {
     id: 'university-rating',
     title: 'UniversityRating',
     type: "Master's Thesis · 2020",
