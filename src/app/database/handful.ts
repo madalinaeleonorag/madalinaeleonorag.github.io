@@ -9,8 +9,9 @@ export const HANDFUL = {
     'A yearly goal tracker that keeps every idea but lets you work on only three to five at once. It starts simple, and levels, quests and a map of the year can be turned on. No streaks to break, no account, and it works offline. Handful is a working name.',
   demo: {
     url: 'https://handful-demo.madalinaeleonora-gheorghe.workers.dev/',
-    label: 'Open the live demo',
-    note: 'Invented goals and history. Nothing to install.',
+    label: 'Open the Handful site',
+    note: 'Its product page, with a demo full of invented goals one click away. Nothing to install.',
+    direct: { url: 'https://handful-demo.madalinaeleonora-gheorghe.workers.dev/demo/', label: 'Straight to the demo' },
   },
   app: {
     url: 'https://handful.madalinaeleonora-gheorghe.workers.dev/',
@@ -104,6 +105,16 @@ export const HANDFUL = {
       caption: 'Dark theme, in one of eight colour sets.',
     },
   ],
+  // The landing page at the root of the demo address (since 28 December 2026).
+  site: {
+    title: 'The Handful site',
+    text: 'One page for people who might use the app. The year wheel gets its colours while the page scrolls, the only big movement on it, and with reduced motion it starts full. Then come real screens with invented goals, a short clip and what stays on the device. It opens in English or Romanian, after the language of the browser.',
+    shot: {
+      image: 'handful/site.webp',
+      alt: 'The Handful site: the title Your year, a few goals at a time, buttons for the demo and the app, the line No account. Your goals stay on your device, and the year wheel in full colour',
+      caption: 'The page to share, with the demo one click away',
+    },
+  },
   principles: [
     { title: 'Few at a time', text: 'Three slots by default, five at most. The limit is the main feature, not a setting to get around.' },
     { title: 'No guilt', text: 'No red, no broken streaks, no list of what was missed, and at most one reminder a day.' },
@@ -170,6 +181,7 @@ export const HANDFUL = {
     { part: 'English and Romanian, eight colour sets, light and dark theme', state: 'Built' },
     { part: 'Installable web app that works offline', state: 'Built, online since December 2026' },
     { part: 'Android app with a daily reminder', state: 'Built, installed from the web page' },
+    { part: 'Product page in English and Romanian, with the demo one click away', state: 'Built and published' },
     { part: 'Changes from daily use in 2027', state: 'Next' },
     { part: 'Optional sync between devices', state: 'Being considered' },
     { part: 'Home screen widget, final name, Google Play', state: 'Later' },

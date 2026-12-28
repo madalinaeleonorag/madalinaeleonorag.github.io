@@ -6,8 +6,9 @@ export const HANDFUL = {
     'O aplicație pentru obiectivele anului, care păstrează toate ideile, dar te lasă să lucrezi la cel mult trei până la cinci deodată. Începe simplu, iar nivelurile, misiunile și harta anului se pot porni la alegere. Fără șiruri care se rup, fără cont, și merge fără internet. Handful este un nume de lucru.',
   demo: {
     url: 'https://handful-demo.madalinaeleonora-gheorghe.workers.dev/',
-    label: 'Deschide demo-ul',
-    note: 'Obiective și istoric inventate. Nimic de instalat.',
+    label: 'Deschide pagina Handful',
+    note: 'Pagina de prezentare, cu un demo plin de obiective inventate la un clic distanță. Nimic de instalat.',
+    direct: { url: 'https://handful-demo.madalinaeleonora-gheorghe.workers.dev/demo/', label: 'Direct la demo' },
   },
   app: {
     url: 'https://handful.madalinaeleonora-gheorghe.workers.dev/',
@@ -101,6 +102,15 @@ export const HANDFUL = {
       caption: 'Tema întunecată, într-unul dintre cele opt seturi de culori.',
     },
   ],
+  site: {
+    title: 'Pagina de prezentare',
+    text: 'O singură pagină, pentru cei care ar putea folosi aplicația. Roata anului prinde culoare pe măsură ce derulezi, singura mișcare mare din pagină, iar cu animațiile reduse este plină de la început. Urmează ecrane reale cu obiective inventate, un clip scurt și ce rămâne pe dispozitiv. Se deschide în română sau engleză, după limba browserului.',
+    shot: {
+      image: 'handful/site.webp',
+      alt: 'Pagina Handful în engleză: titlul Your year, a few goals at a time, butoane pentru demo și aplicație, rândul No account. Your goals stay on your device și roata anului cu toate culorile',
+      caption: 'Pagina de dat mai departe, cu demo-ul la un clic distanță',
+    },
+  },
   principles: [
     { title: 'Puține deodată', text: 'Trei locuri la început, cel mult cinci. Limita este funcția principală, nu o setare de ocolit.' },
     { title: 'Fără vinovăție', text: 'Fără roșu, fără șiruri rupte, fără lista lucrurilor ratate și cel mult o notificare pe zi.' },
@@ -166,6 +176,7 @@ export const HANDFUL = {
     { part: 'Engleză și română, opt seturi de culori, temă luminoasă și întunecată', state: 'Gata' },
     { part: 'Aplicație web instalabilă, care merge fără internet', state: 'Gata, online din decembrie 2026' },
     { part: 'Aplicație Android cu notificare zilnică', state: 'Gata, se instalează de pe pagina web' },
+    { part: 'Pagină de prezentare în română și engleză, cu demo-ul la un clic distanță', state: 'Gata, publicată' },
     { part: 'Schimbări din folosirea zilnică în 2027', state: 'Urmează' },
     { part: 'Sincronizare opțională între dispozitive', state: 'În analiză' },
     { part: 'Widget pe ecranul telefonului, nume final, Google Play', state: 'Mai târziu' },

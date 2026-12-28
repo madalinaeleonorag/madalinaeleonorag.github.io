@@ -76,7 +76,7 @@ The site is in English at `/` and in Romanian under `/ro/`. Romanian is a second
 
 ## Handful case study
 
-`/projects/handful` is a short page without tabs (same layout as Knownstate); content in `src/app/database/handful.ts`. Handful is a working name. Screenshots come only from its demo with invented goals: `npm run build:demo`, then `node scripts/portfolio.mjs` in `../handful`, which writes them to `public/assets/handful/`. The repo is private: do not link it. Keep the table "Where it is today" in step with `../handful/docs/status.md`.
+`/projects/handful` is a short page without tabs (same layout as Knownstate); content in `src/app/database/handful.ts`. Handful is a working name. Screenshots come only from its demo with invented goals: `npm run build:demo`, then `node scripts/portfolio.mjs` in `../handful`, which writes them to `public/assets/handful/`; `node scripts/site-portfolio.mjs` makes `site.webp`, the landing page. The main live link is the landing page (root of the demo address), the demo is at `/demo/`. The repo is private: do not link it. Keep the table "Where it is today" in step with `../handful/docs/status.md`.
 
 ## Thesis case studies
 

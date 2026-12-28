@@ -23,6 +23,7 @@
     <p class="hero__tagline">{{ project.tagline }}</p>
     <p class="hero__demo">
       <a class="btn btn-primary" [href]="project.demo.url" target="_blank" rel="noopener">{{ project.demo.label }} ↗</a>
+      <a class="btn btn-secondary" [href]="project.demo.direct.url" target="_blank" rel="noopener">{{ project.demo.direct.label }} ↗</a>
       <span>{{ project.demo.note }}</span>
     </p>
     <p class="hero__demo">
@@ -63,6 +64,27 @@
       }
     </div>
     <p class="hint">{{ common.zoomHint }}</p>
+  </section>
+
+  <section class="block site">
+    <div class="site__text">
+      <h2>{{ project.site.title }}</h2>
+      <p>{{ project.site.text }}</p>
+      <a class="btn btn-secondary" [href]="project.demo.url" target="_blank" rel="noopener">{{ project.demo.label }} ↗</a>
+    </div>
+    <figure class="shot">
+      <img
+        [src]="project.site.shot.image | assetPath"
+        [alt]="project.site.shot.alt"
+        appZoomable="handful-site"
+        [zoomCaption]="project.site.shot.caption"
+        width="1200"
+        height="750"
+        loading="lazy"
+        decoding="async"
+      />
+      <figcaption>{{ project.site.shot.caption }}</figcaption>
+    </figure>
   </section>
 
   <section class="block">
