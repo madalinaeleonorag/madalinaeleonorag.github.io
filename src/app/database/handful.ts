@@ -143,7 +143,7 @@ export const HANDFUL = {
   principles: [
     { title: 'Few at a time', text: 'Three slots by default, five at most. The limit is the main feature, not a setting to get around.' },
     { title: 'No guilt', text: 'No red, no broken streaks, no list of what was missed, and no notifications.' },
-    { title: 'Yours, on your device', text: 'No account and no analytics in the app. Goals stay in the browser, and a backup file moves them.' },
+    { title: 'Yours, on your device', text: 'No account needed and no analytics in the app. Goals stay in the browser, a backup file moves them, and sync is a choice, off from the start.' },
   ],
   decisions: [
     {
@@ -179,7 +179,12 @@ export const HANDFUL = {
     {
       title: 'Web first, without a store app',
       why: 'The first versions also had an Android app, whose only extra was a daily reminder. Planning a year is easier on a large screen, so the work went there. One web app now covers the computer and any phone, iPhone included.',
-      tradeOff: 'There is no reminder, and a computer and a phone do not sync. Moving between them takes a backup file.',
+      tradeOff: 'There is no reminder. Moving between a computer and a phone takes a backup file, or sync.',
+    },
+    {
+      title: 'Sync that joins, not overwrites',
+      why: 'With sync on, each device remembers what it and the cloud last had in common. From that, changes made on two devices without internet are put together, goal by goal and day by day, instead of the last one winning.',
+      tradeOff: 'It means a Google account and a copy of the goals in a Firebase database, and goals can say a lot about a person. So it is optional, can be deleted from the app at any time, and is open only to invited accounts for now.',
     },
     {
       title: 'A calendar without empty red days',
@@ -189,12 +194,13 @@ export const HANDFUL = {
   ],
   architecture: {
     intro: 'One Ionic and Angular app, built two ways from the same code: the web app that works offline and the public demo with invented goals.',
-    techStack: ['Angular 22', 'Signals', 'Ionic 9', 'PWA', 'TypeScript', 'Vitest', 'axe-core', 'Cloudflare'],
+    techStack: ['Angular 22', 'Signals', 'Ionic 9', 'PWA', 'Firebase', 'TypeScript', 'Vitest', 'axe-core', 'Cloudflare'],
     layers: [
       { name: 'Domain', text: 'Plain TypeScript with unit tests: periods, percentages, slots, months, the calendar, the year map, levels and the backup file. Points are always worked out from the history and never stored, so Undo and corrected days stay right.' },
       { name: 'Changes', text: 'Every change returns new data and leaves the old one as it was, so Undo only puts the old one back.' },
       { name: 'Store', text: 'Goals and history in memory as signals, written to the browser’s storage after each change. A second tab with the app open follows along, so neither overwrites the other.' },
       { name: 'Offline', text: 'A service worker keeps the web app on the device, so it opens with no connection.' },
+      { name: 'Sync', text: 'Optional. Google sign-in and one document per person in Firestore, in the EU, with rules that let each account reach only its own. The Firebase code loads only for people who use it.' },
     ],
   },
   accessibility: [
@@ -214,6 +220,7 @@ export const HANDFUL = {
     { part: 'Product page in English and Romanian, with the demo one click away', state: 'Built and published' },
     { part: 'Changes from daily use in 2027', state: 'Next' },
     { part: 'Android app with a daily reminder', state: 'Built once, set aside; only if people ask for it' },
-    { part: 'Sync between devices', state: 'Not planned; it would need accounts' },
+    { part: 'Optional sync between devices, with Google sign-in', state: 'Built, by invitation' },
+    { part: 'Sync for everyone', state: 'Later; needs a privacy policy first' },
   ],
 };

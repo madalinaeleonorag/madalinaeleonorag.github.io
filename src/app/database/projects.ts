@@ -53,7 +53,7 @@ export const PROJECTS: Project[] = [
     group: 'product',
     description:
       'A yearly goal tracker that keeps every idea but lets you work on only three to five at once. A calendar of the month and the year, and levels and quests for those who want them. No streaks to lose. It runs on a computer, installs on a phone, works offline and needs no account.',
-    techStack: ['Angular 22', 'Signals', 'Ionic', 'PWA'],
+    techStack: ['Angular 22', 'Signals', 'Ionic', 'PWA', 'Firebase'],
     imageUrl: 'handful/preview.webp',
     caseStudyUrl: '/projects/handful',
     liveUrl: 'https://handful-demo.madalinaeleonora-gheorghe.workers.dev/',

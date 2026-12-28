@@ -59,7 +59,7 @@ export const PROJECTS: Project[] = [
     group: 'product',
     description:
       'O aplicație pentru obiectivele anului, care păstrează toate ideile, dar te lasă să lucrezi la cel mult trei până la cinci deodată. Un calendar al lunii și al anului, plus niveluri și misiuni pentru cine le vrea. Fără șiruri de zile de pierdut. Merge pe calculator, se instalează pe telefon, funcționează fără internet și nu cere cont.',
-    techStack: ['Angular 22', 'Signals', 'Ionic', 'PWA'],
+    techStack: ['Angular 22', 'Signals', 'Ionic', 'PWA', 'Firebase'],
     imageUrl: 'handful/preview.webp',
     caseStudyUrl: '/projects/handful',
     liveUrl: 'https://handful-demo.madalinaeleonora-gheorghe.workers.dev/',

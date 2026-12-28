@@ -139,7 +139,7 @@ export const HANDFUL = {
   principles: [
     { title: 'Puține deodată', text: 'Trei locuri la început, cel mult cinci. Limita este funcția principală, nu o setare de ocolit.' },
     { title: 'Fără vinovăție', text: 'Fără roșu, fără șiruri rupte, fără lista lucrurilor ratate și fără notificări.' },
-    { title: 'Ale tale, pe dispozitivul tău', text: 'Fără cont și fără statistici de utilizare în aplicație. Obiectivele rămân în browser, iar un fișier de siguranță le mută.' },
+    { title: 'Ale tale, pe dispozitivul tău', text: 'Contul nu este obligatoriu, iar aplicația nu adună statistici de utilizare. Obiectivele rămân în browser, un fișier de siguranță le mută, iar sincronizarea este o alegere, oprită la început.' },
   ],
   decisions: [
     {
@@ -175,7 +175,12 @@ export const HANDFUL = {
     {
       title: 'Întâi web, fără aplicație din magazin',
       why: 'Primele versiuni aveau și o aplicație Android, care aducea în plus doar o notificare zilnică. Un an se planifică mai ușor pe un ecran mare, așa că munca a mers acolo. O singură aplicație web acoperă acum calculatorul și orice telefon, inclusiv iPhone.',
-      tradeOff: 'Nu există notificări, iar calculatorul și telefonul nu se sincronizează. Mutarea dintr-unul în altul cere un fișier de siguranță.',
+      tradeOff: 'Nu există notificări. Mutarea între calculator și telefon cere un fișier de siguranță sau sincronizarea.',
+    },
+    {
+      title: 'O sincronizare care adună, nu suprascrie',
+      why: 'Cu sincronizarea pornită, fiecare dispozitiv ține minte ce avea ultima dată în comun cu cloudul. Așa, schimbările făcute fără internet pe două dispozitive se pun împreună, obiectiv cu obiectiv și zi cu zi, în loc să câștige ultima.',
+      tradeOff: 'Înseamnă un cont Google și o copie a obiectivelor într-o bază de date Firebase, iar obiectivele pot spune multe despre un om. De aceea este opțională, se poate șterge oricând din aplicație și deocamdată este deschisă doar conturilor invitate.',
     },
     {
       title: 'Un calendar fără zile roșii',
@@ -185,12 +190,13 @@ export const HANDFUL = {
   ],
   architecture: {
     intro: 'O singură aplicație Ionic și Angular, construită în două feluri din același cod: aplicația web care merge fără internet și demo-ul public cu obiective inventate.',
-    techStack: ['Angular 22', 'Signals', 'Ionic 9', 'PWA', 'TypeScript', 'Vitest', 'axe-core', 'Cloudflare'],
+    techStack: ['Angular 22', 'Signals', 'Ionic 9', 'PWA', 'Firebase', 'TypeScript', 'Vitest', 'axe-core', 'Cloudflare'],
     layers: [
       { name: 'Domeniu', text: 'TypeScript simplu, cu teste: perioade, procente, locuri, luni, calendarul, harta anului, niveluri și fișierul de siguranță. Punctele se calculează mereu din istoric și nu se salvează, așa că Anulează și zilele corectate rămân corecte.' },
       { name: 'Schimbări', text: 'Fiecare schimbare întoarce date noi și le lasă pe cele vechi neatinse, așa că Anulează doar le pune la loc.' },
       { name: 'Stocare', text: 'Obiectivele și istoricul stau în memorie ca semnale și se scriu în memoria browserului după fiecare schimbare. O a doua filă cu aplicația deschisă ține pasul, așa că niciuna nu o suprascrie pe cealaltă.' },
       { name: 'Fără internet', text: 'Un service worker păstrează aplicația web pe dispozitiv, așa că se deschide și fără conexiune.' },
+      { name: 'Sincronizare', text: 'Opțională. Conectare cu Google și câte un document de persoană în Firestore, în UE, cu reguli care lasă fiecare cont să ajungă doar la al lui. Codul Firebase se încarcă doar pentru cine o folosește.' },
     ],
   },
   accessibility: [
@@ -209,6 +215,7 @@ export const HANDFUL = {
     { part: 'Pagină de prezentare în română și engleză, cu demo-ul la un clic distanță', state: 'Gata, publicată' },
     { part: 'Schimbări din folosirea zilnică în 2027', state: 'Urmează' },
     { part: 'Aplicație Android cu notificare zilnică', state: 'A existat, pusă deoparte; doar dacă o cere cineva' },
-    { part: 'Sincronizare între dispozitive', state: 'Neplanificată; ar cere conturi' },
+    { part: 'Sincronizare opțională între dispozitive, cu cont Google', state: 'Gata, pe bază de invitație' },
+    { part: 'Sincronizare pentru toată lumea', state: 'Mai târziu; cere întâi o politică de confidențialitate' },
   ],
 };
