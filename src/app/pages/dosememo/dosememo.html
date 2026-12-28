@@ -51,7 +51,8 @@
 
 <ng-template #tryLinks>
   <div class="try-links">
-    <a class="btn btn-primary" [href]="project.app.tryIt.demoUrl" target="_blank" rel="noopener">{{ t.store.tryDemo }}</a>
+    <a class="btn btn-primary" [href]="project.app.tryIt.siteUrl" target="_blank" rel="noopener">{{ t.store.site }}</a>
+    <a class="btn btn-secondary" [href]="project.app.tryIt.demoUrl" target="_blank" rel="noopener">{{ t.store.tryDemo }}</a>
     <a class="btn" [href]="project.app.tryIt.androidUrl" download>{{ t.store.android }} <small>({{ t.store.androidNote }})</small></a>
     <a class="try-note" [href]="project.app.tryIt.installUrl" target="_blank" rel="noopener">{{ t.store.install }}</a>
     @if (downloads(); as count) {
