@@ -206,7 +206,7 @@ export const HEALTHAPP = {
     { part: 'Product page at the address of the demo, in English and Romanian', state: 'Built and published' },
     { part: 'Light design in the apricot gold of the app icon, also on the product page', state: 'Built and published' },
     { part: 'Family profiles: one record per person', state: 'Built' },
-    { part: 'General info for the 40 most common tests, with their source; print or save as PDF', state: 'Built' },
+    { part: 'General info for 69 common tests, with their source; print or save as PDF', state: 'Built' },
     { part: 'Accounts and sync across devices, after a privacy review', state: 'Later' },
   ],
 };

@@ -204,7 +204,7 @@ export const HEALTHAPP = {
     { part: 'Pagina de prezentare de la adresa demo-ului, în engleză și română', state: 'Construită și publicată' },
     { part: 'Design luminos în auriul-caisă al iconiței, și pe pagina de prezentare', state: 'Construit și publicat' },
     { part: 'Profiluri de familie: câte un dosar pentru fiecare persoană', state: 'Construite' },
-    { part: 'Informații generale pentru cele mai comune 40 de analize, cu sursa lor; printare sau salvare ca PDF', state: 'Construite' },
+    { part: 'Informații generale pentru 69 de analize frecvente, cu sursa lor; printare sau salvare ca PDF', state: 'Construite' },
     { part: 'Cont și sincronizare între dispozitive, după o analiză de confidențialitate', state: 'Mai târziu' },
   ],
 };
