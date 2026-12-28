@@ -195,7 +195,7 @@ export const UI = {
         'DoseMemo is an offline-first, privacy-first medication app for treatment plans that a simple daily reminder cannot handle. Product case study and architecture.',
     },
     knownstate: {
-      title: 'Knownstate: one place to follow 18 projects',
+      title: 'Knownstate: one place to follow many projects',
       description:
         'Knownstate is a status hub for following many projects at once: releases, tickets, pull requests, environments and blockers in one place.',
     },

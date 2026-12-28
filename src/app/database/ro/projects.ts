@@ -28,7 +28,7 @@ export const PROJECTS: Project[] = [
     type: 'Idee de produs · panou de stare',
     group: 'product',
     description:
-      'Un singur loc în care vezi stadiul a 18 proiecte paralele: versiuni, tichete, pull requests, medii și blocaje. A înlocuit un seif Obsidian și rezumatele pe care le scriam de fiecare dată când cineva întreba de un proiect, iar liderii și managerii pot urmări aceeași muncă.',
+      'Un singur loc în care vezi stadiul mai multor proiecte paralele: versiuni, tichete, pull requests, medii și blocaje. Înlocuiește notițele de stare și rezumatele scrise de mână, iar liderii și managerii pot urmări aceeași muncă.',
     techStack: [
       'Gândire de produs',
       'Angular 22',

@@ -28,7 +28,7 @@ export const PROJECTS: Project[] = [
     type: 'Product Idea · Status Hub',
     group: 'product',
     description:
-      'One place to see where 18 parallel projects stand: releases, tickets, pull requests, environments and blockers. It replaced an Obsidian vault and the summaries I wrote whenever someone asked about a project, and lets leads and managers follow the same work.',
+      'One place to see where many parallel projects stand: releases, tickets, pull requests, environments and blockers. It replaces status notes and summaries written by hand, and lets leads and managers follow the same work.',
     techStack: ['Product Thinking', 'Angular 22', 'Signals', 'Node.js', 'GitHub and Jira APIs'],
     imageUrl: 'knownstate/home.webp',
     caseStudyUrl: '/projects/knownstate',

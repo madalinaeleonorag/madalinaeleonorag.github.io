@@ -1,12 +1,12 @@
 // Romanian version of ../knownstate.ts; replaces it in the Romanian build. Same rules: never add
-// company, product, client, colleague or environment names.
+// company, product, client, colleague or environment names, and do not tie the story to any job.
 
 export const KNOWNSTATE = {
   eyebrow: 'Idee de produs · Panou de stare',
   title: 'Knownstate',
-  slogan: '18 proiecte, un singur loc în care vezi stadiul fiecăruia.',
+  slogan: 'Multe proiecte, un singur loc în care vezi stadiul fiecăruia.',
   tagline:
-    'Un panou de stare pentru oricine se ocupă de multe proiecte cu lansări care se suprapun. Folosesc ideea pentru proiectele mele personale și a devenit și un instrument intern de companie.',
+    'Un panou de stare pentru oricine se ocupă de multe proiecte cu lansări care se suprapun. Un proiect personal, construit de la zero.',
   demo: {
     url: 'https://knownstate-demo.madalinaeleonora-gheorghe.workers.dev/',
     label: 'Deschide Knownstate',
@@ -15,9 +15,9 @@ export const KNOWNSTATE = {
     live: { url: 'https://knownstate-showcase.onrender.com/', label: 'Cu date în timp real' },
   },
   problem: [
-    'Ideea a apărut când lucram la 18 proiecte în același timp, fiecare cu mediile, panoul Jira și dezvoltatorii lui, și toate cu versiuni de pregătit. Unele erau deja live, altele se migrau din alte surse, iar altele porneau de la zero, fără măcar un mediu.',
-    'Țineam totul într-un seif Obsidian. De fiecare dată când cineva întreba cum merge un proiect, trebuia să trec prin notițe și să scriu un rezumat. Să țin pasul cu ce s-a întâmplat în fiecare zi și cu ce a rămas de făcut dura prea mult, chiar și cu AI.',
-    'Munca venise toată odată, cu termene, iar imaginea completă exista doar în notițele mele. Aveam nevoie de un loc în care oricine să găsească răspunsul fără să mă întrebe.',
+    'Cine urmărește multe proiecte în același timp, fiecare cu mediile, panoul Jira și dezvoltatorii lui, și toate cu versiuni de pregătit, pierde mult timp doar ca să afle unde se află fiecare. Unele proiecte sunt live, altele se mută de pe altă platformă, iar altele pornesc de la zero, fără măcar un mediu.',
+    'Răspunsul obișnuit e un document sau un set de notițe pe care o singură persoană le ține la zi, plus un rezumat scris de mână de fiecare dată când întreabă cineva. Se învechește repede, iar imaginea completă există doar în mintea unui singur om.',
+    'Knownstate e un loc în care oricine găsește răspunsul fără să întrebe: citește singur panourile, codul și mediile.',
   ],
   pages: [
     {
@@ -85,14 +85,15 @@ export const KNOWNSTATE = {
       text: 'Văd starea mediilor, fără restul detaliilor despre proiect.',
     },
   ],
+  personalTitle: 'Cum e construit',
   personal: [
-    'Versiunea personală este o aplicație nouă, construită de la zero. Păstrează esența ideii: proiecte, medii, cod, tichete, versiuni și ghiduri. Rulează pe calculatorul meu și o pregătesc astfel încât o companie să își poată instala propria copie. Primele companii la care mă gândesc sunt agențiile de software, care duc multe proiecte de client în același timp.',
+    'Knownstate este o aplicație nouă, construită de la zero: proiecte, medii, cod, tichete, versiuni și ghiduri. Rulează pe calculatorul meu și o pregătesc astfel încât o companie să își poată instala propria copie. Primele companii la care mă gândesc sunt agențiile de software, care duc multe proiecte de client în același timp.',
     'Capturile de ecran sunt din modul demo, cu proiecte inventate și verificări simulate. Interfața este în engleză. Același demo e online, doar de citit, la linkul din partea de sus a paginii. Adresa deschide o pagină de prezentare pentru tech leads și delivery managers, în engleză sau română; demo-ul propriu-zis începe pe This week, iar acolo poți scrie un repository public de-al tău de pe GitHub ca să-l vezi ca proiect.',
   ],
   hero: {
     image: 'knownstate/home.webp',
     alt: 'Pagina principală: câte proiecte sunt blocate și câte medii sunt căzute, la ce proiecte să te uiți întâi, de ce și cine se ocupă de ele, și următoarele date ale fiecărei versiuni',
-    caption: 'Pagina principală din versiunea personală, cu proiecte inventate',
+    caption: 'Pagina principală, cu proiecte inventate',
   },
   screens: [
     {

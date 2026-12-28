@@ -199,7 +199,7 @@ export const UI = {
         'DoseMemo este o aplicație de medicație care funcționează offline și păstrează datele private, pentru tratamente care nu încap într-un simplu memento zilnic. Studiu de caz și arhitectură.',
     },
     knownstate: {
-      title: 'Knownstate: un singur loc pentru a urmări 18 proiecte',
+      title: 'Knownstate: un singur loc pentru a urmări multe proiecte',
       description:
         'Knownstate este un panou de stare pentru mai multe proiecte deodată: versiuni, tichete, pull requests, medii și blocaje, într-un singur loc.',
     },

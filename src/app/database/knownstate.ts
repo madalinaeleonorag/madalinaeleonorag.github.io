@@ -1,13 +1,13 @@
-// Short case study, told as a general idea that is not tied to any company. Never add company,
-// product, client, colleague or environment names, or screenshots of the
-// internal tool. Screenshots come from the demo mode of ../status-hub.
+// Short case study of a personal project. Never add company, product, client, colleague or
+// environment names, and do not tie the story to any job. Screenshots come from the demo mode of
+// ../status-hub.
 
 export const KNOWNSTATE = {
   eyebrow: 'Product idea · Status hub',
   title: 'Knownstate',
-  slogan: '18 projects, one place to see where each of them stands.',
+  slogan: 'Many projects, one place to see where each of them stands.',
   tagline:
-    'A status hub for anyone who manages many projects with overlapping releases. I use the idea for my personal projects, and it has also been turned into an internal company tool.',
+    'A status hub for anyone who manages many projects with overlapping releases. A personal project, built from scratch.',
   demo: {
     url: 'https://knownstate-demo.madalinaeleonora-gheorghe.workers.dev/',
     label: 'Open Knownstate',
@@ -16,9 +16,9 @@ export const KNOWNSTATE = {
     live: { url: 'https://knownstate-showcase.onrender.com/', label: 'With live data' },
   },
   problem: [
-    'The idea started when I was working on 18 projects at the same time, each with its own environments, Jira board and developers, and all of them with releases to prepare. Some were already live, some were being migrated from other sources, and some were starting from zero, without even an environment.',
-    'I kept all of this in an Obsidian vault. Every time someone asked how a project was doing, I had to go through my notes and write a summary. Keeping up with what had happened each day and what was left to do took too long, even with AI.',
-    'The work had arrived all at once, with deadlines, and the full picture existed only in my notes. I needed a place where anyone could find the answer without asking me.',
+    'Someone who follows many projects at once, each with its own environments, Jira board and developers, and all of them with releases to prepare, spends a lot of time just finding out where things stand. Some projects are live, some are being moved from another platform, and some start from zero, without even an environment.',
+    'The usual answer is a document or a set of notes that one person keeps up to date, and a summary written by hand every time someone asks. It goes out of date quickly, and the full picture lives in one person\'s head.',
+    'Knownstate is a place where anyone can find the answer without asking: it reads the boards, the code and the environments by itself.',
   ],
   pages: [
     {
@@ -86,14 +86,15 @@ export const KNOWNSTATE = {
       text: 'They get the state of the environments without the rest of the project detail.',
     },
   ],
+  personalTitle: 'How it is built',
   personal: [
-    'The personal version is a new app, built from scratch. It keeps the core of the idea: projects, environments, code, tickets, releases and guides. It runs on my computer, and I am preparing it so that a company can install its own copy. The first companies I have in mind are software agencies, which run many client projects at once.',
+    'Knownstate is a new app, built from scratch: projects, environments, code, tickets, releases and guides. It runs on my computer, and I am preparing it so that a company can install its own copy. The first companies I have in mind are software agencies, which run many client projects at once.',
     'The screenshots come from its demo mode, with invented projects and simulated checks. The same demo is online, read only, at the link at the top of this page. That address opens on a product page for tech leads and delivery managers, in English or Romanian; the demo itself starts on This week, and you can type a public GitHub repository of your own to see it as a project.',
   ],
   hero: {
     image: 'knownstate/home.webp',
     alt: 'Home page: how many projects are blocked and environments are down, which projects to look at first, why and who has them, and the next dates of every release',
-    caption: 'Home in the personal version, with invented projects',
+    caption: 'Home, with invented projects',
   },
   screens: [
     {
