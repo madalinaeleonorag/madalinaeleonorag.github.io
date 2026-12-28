@@ -8,12 +8,15 @@ import { LANGUAGE, Language, UI } from '../i18n/ui';
 
 export const SITE_URL = 'https://madalinaeleonorag.github.io';
 const DEFAULT_IMAGE = `${SITE_URL}/assets/portfolio-preview.png?v=2026-12-26`;
+// Bump when a preview image changes, so LinkedIn and others fetch it again.
+const PREVIEW_VERSION = '2026-12-28';
 const LOCALES: Record<Language, string> = { en: 'en_US', ro: 'ro_RO' };
 
 /**
  * Per-page description, canonical URL, language and social preview tags.
  * Runs during prerendering too, so every static page ships with its own tags.
  * Pages set `data: { description }` in app.routes.ts; the title comes from the route `title`.
+ * A page can set `data.previewImage` (a 1200 x 630 PNG under public/assets/) for its own link preview.
  */
 @Injectable({ providedIn: 'root' })
 export class Seo {
@@ -42,8 +45,6 @@ export class Seo {
     // index.html is shared by both builds and says lang="en".
     this.document.documentElement.lang = LANGUAGE;
     this.meta.updateTag({ property: 'og:locale', content: LOCALES[LANGUAGE] });
-    this.meta.updateTag({ property: 'og:image:alt', content: UI.routes.previewAlt });
-    this.meta.updateTag({ name: 'twitter:image:alt', content: UI.routes.previewAlt });
     this.meta.updateTag({ name: 'description', content: description });
     this.meta.updateTag({
       name: 'robots',
@@ -52,7 +53,15 @@ export class Seo {
     this.meta.updateTag({ property: 'og:title', content: title });
     this.meta.updateTag({ property: 'og:description', content: description });
     this.meta.updateTag({ property: 'og:url', content: url });
-    this.meta.updateTag({ property: 'og:image', content: DEFAULT_IMAGE });
+    const previewImage: string | undefined = route.data['previewImage'];
+    const image = previewImage
+      ? `${SITE_URL}/assets/${previewImage}?v=${PREVIEW_VERSION}`
+      : DEFAULT_IMAGE;
+    const imageAlt = previewImage ? title : UI.routes.previewAlt;
+    this.meta.updateTag({ property: 'og:image', content: image });
+    this.meta.updateTag({ name: 'twitter:image', content: image });
+    this.meta.updateTag({ property: 'og:image:alt', content: imageAlt });
+    this.meta.updateTag({ name: 'twitter:image:alt', content: imageAlt });
     this.meta.updateTag({ name: 'twitter:title', content: title });
     this.meta.updateTag({ name: 'twitter:description', content: description });
     // The not-found page is served at any URL, so it gets no canonical.
@@ -74,7 +83,11 @@ export class Seo {
     if (path === null) {
       return;
     }
-    const languages: [string, Language][] = [['en', 'en'], ['ro', 'ro'], ['x-default', 'en']];
+    const languages: [string, Language][] = [
+      ['en', 'en'],
+      ['ro', 'ro'],
+      ['x-default', 'en'],
+    ];
     for (const [hreflang, language] of languages) {
       const link = this.document.createElement('link');
       link.rel = 'alternate';

@@ -89,6 +89,7 @@ export const routes: Routes = [
       breadcrumb: 'DoseMemo',
       breadcrumbParent: { label: t.projects.breadcrumb, link: '/projects' },
       description: t.dosememo.description,
+      previewImage: 'previews/dosememo.png',
     },
   },
   {
@@ -100,6 +101,7 @@ export const routes: Routes = [
       noEmployer: true,
       breadcrumbParent: { label: t.projects.breadcrumb, link: '/projects' },
       description: t.knownstate.description,
+      previewImage: 'previews/knownstate.png',
     },
   },
   {
@@ -110,6 +112,7 @@ export const routes: Routes = [
       breadcrumb: 'HealthApp',
       breadcrumbParent: { label: t.projects.breadcrumb, link: '/projects' },
       description: t.healthapp.description,
+      previewImage: 'previews/healthapp.png',
     },
   },
   {
@@ -120,6 +123,7 @@ export const routes: Routes = [
       breadcrumb: 'Handful',
       breadcrumbParent: { label: t.projects.breadcrumb, link: '/projects' },
       description: t.handful.description,
+      previewImage: 'previews/handful.png',
     },
   },
   // Addresses from before the renames (14 and 16 December 2026) keep working.
@@ -137,6 +141,7 @@ export const routes: Routes = [
       breadcrumbParent: { label: t.projects.breadcrumb, link: '/projects' },
       caseStudy: 'waffic',
       description: t.waffic.description,
+      previewImage: 'previews/waffic.png',
     },
   },
   {
@@ -149,6 +154,7 @@ export const routes: Routes = [
       breadcrumbParent: { label: t.projects.breadcrumb, link: '/projects' },
       caseStudy: 'university-rating',
       description: t.universityRating.description,
+      previewImage: 'previews/university-rating.png',
     },
   },
   {
