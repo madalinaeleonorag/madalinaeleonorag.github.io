@@ -9,8 +9,9 @@ export const HEALTHAPP = {
     'Un dosar medical personal care adună consultațiile, analizele și documentele medicale de la toate clinicile într-un singur loc, cu căutare și cu evoluția în timp. L-am construit întâi pentru mine. HealthApp este un nume de lucru.',
   demo: {
     url: 'https://healthapp-demo.madalinaeleonora-gheorghe.workers.dev/',
-    label: 'Deschide demo-ul',
-    note: 'O persoană, clinici și valori inventate. Nu trebuie instalat nimic.',
+    label: 'Deschide HealthApp',
+    note: 'Pagina ei de prezentare, cu demo-ul la un clic distanță. O persoană, clinici și valori inventate. Nu trebuie instalat nimic.',
+    direct: { url: 'https://healthapp-demo.madalinaeleonora-gheorghe.workers.dev/demo/', label: 'Direct la demo' },
   },
   problem: [
     'În România, îngrijirea medicală este împărțită între sistemul de stat și mai multe rețele private. Fiecare are portalul, contul și formatul de PDF propriu, și niciuna nu are imaginea completă.',
@@ -61,6 +62,11 @@ export const HEALTHAPP = {
     caption: 'Acasă, cu dosarul inventat al demo-ului',
   },
   screens: [
+    {
+      image: 'healthapp/landing.webp',
+      alt: 'Pagina de prezentare: titlul Your health record, in one place, on your own device, rândul Nothing leaves your browser, butoanele pentru demo și pentru propriul dosar, și pagina de start a demo-ului',
+      caption: 'Pagina de prezentare de la adresa demo-ului, în engleză și română: la ce folosește HealthApp și de ce nimic nu pleacă din browser, cu demo-ul la un clic distanță. Este linkul pe care îl dau.',
+    },
     {
       image: 'healthapp/evolution.webp',
       alt: 'Istoricul unei analize: un grafic pe doi ani cu intervalul de referință al fiecărui buletin ca bandă, prima valoare sub el, în roșu, și restul în interval',
@@ -195,6 +201,7 @@ export const HEALTHAPP = {
     { part: 'Parolă pentru fișierul de backup, salvat înapoi în același fișier', state: 'Construit' },
     { part: 'Teste cu un cititor de ecran și cu oameni reali', state: 'Urmează' },
     { part: 'Aplicație instalabilă (PWA) care se deschide fără internet', state: 'Construită, publicată în demo' },
+    { part: 'Pagina de prezentare de la adresa demo-ului, în engleză și română', state: 'Construită și publicată' },
     { part: 'Profiluri de familie: câte un dosar pentru fiecare persoană', state: 'Construite' },
     { part: 'Informații generale pentru cele mai comune 40 de analize, cu sursa lor; printare sau salvare ca PDF', state: 'Construite' },
     { part: 'Cont și sincronizare între dispozitive, după o analiză de confidențialitate', state: 'Mai târziu' },

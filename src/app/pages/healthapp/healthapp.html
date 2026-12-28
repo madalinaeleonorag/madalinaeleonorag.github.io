@@ -23,6 +23,7 @@
     <p class="hero__tagline">{{ project.tagline }}</p>
     <p class="hero__demo">
       <a class="btn btn-primary" [href]="project.demo.url" target="_blank" rel="noopener">{{ project.demo.label }} ↗</a>
+      <a class="btn btn-secondary" [href]="project.demo.direct.url" target="_blank" rel="noopener">{{ project.demo.direct.label }} ↗</a>
       <span>{{ project.demo.note }}</span>
     </p>
   </div>

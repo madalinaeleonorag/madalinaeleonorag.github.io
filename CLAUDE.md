@@ -72,7 +72,7 @@ The site is in English at `/` and in Romanian under `/ro/`. Romanian is a second
 
 ## HealthApp case study
 
-`/projects/healthapp` is a short page without tabs (same layout as Knownstate); content in `src/app/database/healthapp.ts`. The live demo button opens the public demo (`npm run deploy:demo` in `../health-app`), which runs on its own origin with an invented record. Screenshots come only from that demo, 1200 x 750, in `public/assets/healthapp/`. Never add anything about the author's own health (conditions, results, clinics, doctors), and do not link the repo (private). Keep the table "Where it is today" in step with `../health-app/docs/development-plan.md`.
+`/projects/healthapp` is a short page without tabs (same layout as Knownstate); content in `src/app/database/healthapp.ts`. The main button opens HealthApp's product page (the root of the demo site, built from `../health-app/demo-site/landing`), the second goes straight to the demo at `/demo/` (`npm run deploy:demo` in `../health-app` publishes both); it runs on its own origin with an invented record. The two links stay the same in both languages (the product page sends a Romanian browser to `/ro/` by itself). Screenshots come only from that demo, 1200 x 750, in `public/assets/healthapp/`. Never add anything about the author's own health (conditions, results, clinics, doctors), and do not link the repo (private). Keep the table "Where it is today" in step with `../health-app/docs/development-plan.md`.
 
 ## Handful case study
 

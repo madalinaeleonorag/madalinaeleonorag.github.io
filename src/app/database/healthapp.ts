@@ -10,8 +10,9 @@ export const HEALTHAPP = {
     'A personal health record that brings consultations, lab results and medical documents from every clinic into one place, searchable and shown over time. I built it for myself first. HealthApp is a working name.',
   demo: {
     url: 'https://healthapp-demo.madalinaeleonora-gheorghe.workers.dev/',
-    label: 'Open the live demo',
-    note: 'An invented person, clinics and values. Nothing to install.',
+    label: 'Open HealthApp',
+    note: 'Its product page, with the demo one click away. An invented person, clinics and values. Nothing to install.',
+    direct: { url: 'https://healthapp-demo.madalinaeleonora-gheorghe.workers.dev/demo/', label: 'Straight to the demo' },
   },
   problem: [
     'Care in Romania is split between state services and several private networks. Each has its own portal, login and PDF format, and none of them holds the whole picture.',
@@ -62,6 +63,11 @@ export const HEALTHAPP = {
     caption: 'Home, with the invented record of the demo',
   },
   screens: [
+    {
+      image: 'healthapp/landing.webp',
+      alt: 'The product page: the title Your health record, in one place, on your own device, the line Nothing leaves your browser, buttons for the demo and for opening your own record, and the home page of the demo',
+      caption: 'The product page at the address of the demo, in English and Romanian: what HealthApp is for and why nothing leaves the browser, with the demo one click away. It is the link I share.',
+    },
     {
       image: 'healthapp/evolution.webp',
       alt: 'History of one test: a line chart over two years with the reference range of each report as a band, the first value below it in red and the rest inside',
@@ -197,6 +203,7 @@ export const HEALTHAPP = {
     { part: 'Password for the backup file, saved back into the same file', state: 'Built' },
     { part: 'Tests with a screen reader and with real people', state: 'Next' },
     { part: 'Installable app (PWA) that opens without internet', state: 'Built, published in the demo' },
+    { part: 'Product page at the address of the demo, in English and Romanian', state: 'Built and published' },
     { part: 'Family profiles: one record per person', state: 'Built' },
     { part: 'General info for the 40 most common tests, with their source; print or save as PDF', state: 'Built' },
     { part: 'Accounts and sync across devices, after a privacy review', state: 'Later' },
