@@ -11,8 +11,9 @@ export const KNOWNSTATE = {
   demo: {
     url: 'https://knownstate-demo.madalinaeleonora-gheorghe.workers.dev/',
     label: 'Open Knownstate',
-    note: 'Its product page, with the demo one click away. Invented projects and my own test tickets, read only. You can also try it on a public GitHub repository of yours. Nothing to install.',
+    note: 'Its product page, with the demo one click away. Invented projects and my own test tickets, read only. You can also try it on a public GitHub repository of yours. Nothing to install. The third link is the same hub on a small server that reads Jira and GitHub live; it may take about a minute to wake up.',
     direct: { url: 'https://knownstate-demo.madalinaeleonora-gheorghe.workers.dev/week', label: 'Straight to the demo' },
+    live: { url: 'https://knownstate-showcase.onrender.com/', label: 'With live data' },
   },
   problem: [
     'The idea started when I was working on 18 projects at the same time, each with its own environments, Jira board and developers, and all of them with releases to prepare. Some were already live, some were being migrated from other sources, and some were starting from zero, without even an environment.',
@@ -284,7 +285,8 @@ export const KNOWNSTATE = {
     { part: 'Still true?, ready to release, since your last visit, certificates, calendar file, PDF report, weeks by month, Start here', state: 'Built, tried with demo projects' },
     { part: 'Readiness report of a release; in the online demo, try it on your own repository', state: 'Built, published in the demo' },
     { part: 'Product page at the address of the demo, in English and Romanian', state: 'Built and published' },
-    { part: 'Container that a company can install', state: 'Written, not yet built or installed' },
+    { part: 'The same hub on a small server, reading Jira and GitHub live', state: 'Published' },
+    { part: 'Container that a company can install', state: 'Built automatically at every change, not yet installed' },
     { part: 'Several Jira and GitHub accounts, one per client; client links; first setup', state: 'Built, tried against a test server' },
   ],
 };

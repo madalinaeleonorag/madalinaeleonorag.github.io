@@ -10,8 +10,9 @@ export const KNOWNSTATE = {
   demo: {
     url: 'https://knownstate-demo.madalinaeleonora-gheorghe.workers.dev/',
     label: 'Deschide Knownstate',
-    note: 'Pagina lui de prezentare, cu demo-ul la un clic distanță. Proiecte inventate și tichetele mele de test, doar de citit. Îl poți încerca și pe un repository public de-al tău de pe GitHub. Nu trebuie instalat nimic.',
+    note: 'Pagina lui de prezentare, cu demo-ul la un clic distanță. Proiecte inventate și tichetele mele de test, doar de citit. Îl poți încerca și pe un repository public de-al tău de pe GitHub. Nu trebuie instalat nimic. Al treilea link e același hub pe un server mic, care citește Jira și GitHub în timp real; poate dura aproximativ un minut până pornește.',
     direct: { url: 'https://knownstate-demo.madalinaeleonora-gheorghe.workers.dev/week', label: 'Direct la demo' },
+    live: { url: 'https://knownstate-showcase.onrender.com/', label: 'Cu date în timp real' },
   },
   problem: [
     'Ideea a apărut când lucram la 18 proiecte în același timp, fiecare cu mediile, panoul Jira și dezvoltatorii lui, și toate cu versiuni de pregătit. Unele erau deja live, altele se migrau din alte surse, iar altele porneau de la zero, fără măcar un mediu.',
@@ -282,7 +283,8 @@ export const KNOWNSTATE = {
     { part: 'Mai e adevărat?, gata de lansare, de la ultima vizită, certificate, fișier de calendar, raport PDF, săptămâni pe luni, Start here', state: 'Gata, încercat cu proiecte demo' },
     { part: 'Raportul de pregătire a unei versiuni; în demo-ul online, încercarea pe propriul repository', state: 'Gata, publicat în demo' },
     { part: 'Pagina de prezentare de la adresa demo-ului, în engleză și română', state: 'Gata și publicată' },
-    { part: 'Container pe care o companie îl poate instala', state: 'Scris, încă neconstruit și neinstalat' },
+    { part: 'Același hub pe un server mic, care citește Jira și GitHub în timp real', state: 'Publicat' },
+    { part: 'Container pe care o companie îl poate instala', state: 'Construit automat la fiecare schimbare, încă neinstalat' },
     { part: 'Mai multe conturi Jira și GitHub, câte unul pentru fiecare client; linkuri pentru clienți; prima configurare', state: 'Gata, încercate cu un server de test' },
   ],
 };
