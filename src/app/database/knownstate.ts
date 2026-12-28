@@ -88,7 +88,7 @@ export const KNOWNSTATE = {
   ],
   personalTitle: 'How it is built',
   personal: [
-    'Knownstate is a new app, built from scratch: projects, environments, code, tickets, releases and guides. It runs on my computer, and I am preparing it so that a company can install its own copy. The first companies I have in mind are software agencies, which run many client projects at once.',
+    'Knownstate is a new app, built from scratch: projects, environments, code, tickets, releases and guides. It runs on one computer, or as one copy on a team\'s own server, packaged as a container. It is a portfolio project: I built it because I liked the idea and wanted to see how far it could go.',
     'The screenshots come from its demo mode, with invented projects and simulated checks. The same demo is online, read only, at the link at the top of this page. That address opens on a product page for tech leads and delivery managers, in English or Romanian; the demo itself starts on This week, and you can type a public GitHub repository of your own to see it as a project.',
   ],
   hero: {
@@ -287,7 +287,7 @@ export const KNOWNSTATE = {
     { part: 'Readiness report of a release; in the online demo, try it on your own repository', state: 'Built, published in the demo' },
     { part: 'Product page at the address of the demo, in English and Romanian', state: 'Built and published' },
     { part: 'The same hub on a small server, reading Jira and GitHub live', state: 'Published' },
-    { part: 'Container that a company can install', state: 'Built automatically at every change, not yet installed' },
+    { part: 'Container for running it on a server', state: 'Built automatically at every change' },
     { part: 'Several Jira and GitHub accounts, one per client; client links; first setup', state: 'Built, tried against a test server' },
   ],
 };

@@ -87,7 +87,7 @@ export const KNOWNSTATE = {
   ],
   personalTitle: 'Cum e construit',
   personal: [
-    'Knownstate este o aplicație nouă, construită de la zero: proiecte, medii, cod, tichete, versiuni și ghiduri. Rulează pe calculatorul meu și o pregătesc astfel încât o companie să își poată instala propria copie. Primele companii la care mă gândesc sunt agențiile de software, care duc multe proiecte de client în același timp.',
+    'Knownstate este o aplicație nouă, construită de la zero: proiecte, medii, cod, tichete, versiuni și ghiduri. Rulează pe un calculator sau ca o copie pe serverul unei echipe, într-un container. E un proiect de portofoliu: l-am construit pentru că mi-a plăcut ideea și am vrut să văd cât de departe o pot duce.',
     'Capturile de ecran sunt din modul demo, cu proiecte inventate și verificări simulate. Interfața este în engleză. Același demo e online, doar de citit, la linkul din partea de sus a paginii. Adresa deschide o pagină de prezentare pentru tech leads și delivery managers, în engleză sau română; demo-ul propriu-zis începe pe This week, iar acolo poți scrie un repository public de-al tău de pe GitHub ca să-l vezi ca proiect.',
   ],
   hero: {
@@ -285,7 +285,7 @@ export const KNOWNSTATE = {
     { part: 'Raportul de pregătire a unei versiuni; în demo-ul online, încercarea pe propriul repository', state: 'Gata, publicat în demo' },
     { part: 'Pagina de prezentare de la adresa demo-ului, în engleză și română', state: 'Gata și publicată' },
     { part: 'Același hub pe un server mic, care citește Jira și GitHub în timp real', state: 'Publicat' },
-    { part: 'Container pe care o companie îl poate instala', state: 'Construit automat la fiecare schimbare, încă neinstalat' },
+    { part: 'Container pentru rularea pe un server', state: 'Construit automat la fiecare schimbare' },
     { part: 'Mai multe conturi Jira și GitHub, câte unul pentru fiecare client; linkuri pentru clienți; prima configurare', state: 'Gata, încercate cu un server de test' },
   ],
 };
