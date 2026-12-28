@@ -9,7 +9,7 @@ import { LANGUAGE, Language, UI } from '../i18n/ui';
 export const SITE_URL = 'https://madalinaeleonorag.github.io';
 const DEFAULT_IMAGE = `${SITE_URL}/assets/portfolio-preview.png?v=2026-12-26`;
 // Bump when a preview image changes, so LinkedIn and others fetch it again.
-const PREVIEW_VERSION = '2026-12-28';
+const PREVIEW_VERSION = '2026-12-28b';
 const LOCALES: Record<Language, string> = { en: 'en_US', ro: 'ro_RO' };
 
 /**

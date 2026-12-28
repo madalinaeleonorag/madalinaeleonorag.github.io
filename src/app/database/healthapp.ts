@@ -109,9 +109,9 @@ export const HEALTHAPP = {
       caption: 'In the online version, the data leaves the tab only as a file I download.',
     },
     {
-      image: 'healthapp/home-light.webp',
-      alt: 'The home page in the light theme',
-      caption: 'The light theme.',
+      image: 'healthapp/home-dark.webp',
+      alt: 'The home page in the dark theme',
+      caption: 'The dark theme, which follows the system or is picked from the top bar.',
     },
   ],
   principles: [
@@ -204,6 +204,7 @@ export const HEALTHAPP = {
     { part: 'Tests with a screen reader and with real people', state: 'Next' },
     { part: 'Installable app (PWA) that opens without internet', state: 'Built, published in the demo' },
     { part: 'Product page at the address of the demo, in English and Romanian', state: 'Built and published' },
+    { part: 'Light design in the apricot gold of the app icon, also on the product page', state: 'Built and published' },
     { part: 'Family profiles: one record per person', state: 'Built' },
     { part: 'General info for the 40 most common tests, with their source; print or save as PDF', state: 'Built' },
     { part: 'Accounts and sync across devices, after a privacy review', state: 'Later' },

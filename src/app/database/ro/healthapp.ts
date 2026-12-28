@@ -108,9 +108,9 @@ export const HEALTHAPP = {
       caption: 'În versiunea online, datele ies din filă doar ca fișier descărcat de mine.',
     },
     {
-      image: 'healthapp/home-light.webp',
-      alt: 'Pagina Acasă în tema luminoasă',
-      caption: 'Tema luminoasă.',
+      image: 'healthapp/home-dark.webp',
+      alt: 'Pagina Acasă în tema întunecată',
+      caption: 'Tema întunecată, care urmează sistemul sau se alege din bara de sus.',
     },
   ],
   principles: [
@@ -202,6 +202,7 @@ export const HEALTHAPP = {
     { part: 'Teste cu un cititor de ecran și cu oameni reali', state: 'Urmează' },
     { part: 'Aplicație instalabilă (PWA) care se deschide fără internet', state: 'Construită, publicată în demo' },
     { part: 'Pagina de prezentare de la adresa demo-ului, în engleză și română', state: 'Construită și publicată' },
+    { part: 'Design luminos în auriul-caisă al iconiței, și pe pagina de prezentare', state: 'Construit și publicat' },
     { part: 'Profiluri de familie: câte un dosar pentru fiecare persoană', state: 'Construite' },
     { part: 'Informații generale pentru cele mai comune 40 de analize, cu sursa lor; printare sau salvare ca PDF', state: 'Construite' },
     { part: 'Cont și sincronizare între dispozitive, după o analiză de confidențialitate', state: 'Mai târziu' },
