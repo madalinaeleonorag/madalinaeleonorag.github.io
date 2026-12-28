@@ -17,7 +17,7 @@ export interface LegalDocument {
 
 export type LegalDocumentId = 'privacy' | 'terms';
 
-export const LEGAL_UPDATED = '2026-12-27';
+export const LEGAL_UPDATED = '2026-12-28';
 export const COPYRIGHT = '© 2026 Mădălina-Eleonora Gheorghe';
 const CONTACT = 'madalinaeleonora.gheorghe@gmail.com';
 
@@ -74,7 +74,7 @@ const privacyEn: LegalDocument = {
         'Alarms and reminders (exact alarms): so reminders arrive on time.',
         'Fingerprint or face: only if you turn on the lock. Android checks it; DoseMemo never receives your fingerprint or face data.',
         'Run at startup: so reminders are planned again after the phone restarts.',
-        'Internet: Android lists it because the app framework (Capacitor) declares it. DoseMemo does not connect to the internet and does not send your information anywhere.',
+        'Internet: none. From build 11, DoseMemo does not ask for internet access, so it cannot connect to the internet. Earlier builds listed it only because the app framework (Capacitor) declared it; they never connected either. Your information is not sent anywhere.',
       ],
     },
     {
@@ -162,7 +162,7 @@ const privacyRo: LegalDocument = {
         'Alarme și mementouri (alarme exacte): ca mementourile să sosească la timp.',
         'Amprentă sau față: doar dacă activezi blocarea. Android face verificarea; DoseMemo nu primește niciodată datele amprentei sau ale feței.',
         'Pornire la deschiderea telefonului: ca mementourile să fie replanificate după repornire.',
-        'Internet: Android o afișează pentru că platforma aplicației (Capacitor) o declară. DoseMemo nu se conectează la internet și nu trimite informațiile tale nicăieri.',
+        'Internet: niciuna. De la build-ul 11, DoseMemo nu mai cere acces la internet, deci nu se poate conecta la internet. Build-urile anterioare îl afișau doar pentru că platforma aplicației (Capacitor) îl declara; nici ele nu se conectau. Informațiile tale nu sunt trimise nicăieri.',
       ],
     },
     {
