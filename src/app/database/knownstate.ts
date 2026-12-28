@@ -271,7 +271,7 @@ export const KNOWNSTATE = {
   roadmap: [
     { part: 'Home, This week, Projects, project pages and Environments', state: 'Built' },
     { part: 'Releases, calendar and Guides', state: 'Built' },
-    { part: 'Search, two themes, phone layout', state: 'Built' },
+    { part: 'Search, two themes, phone layout, one card per project on a phone', state: 'Built' },
     { part: 'Forms for projects, releases, days off, guides and notes', state: 'Built, tried with demo projects' },
     { part: 'Link checks', state: 'Built, tried on my own projects' },
     { part: 'GitHub', state: 'Built, tried on my own repositories' },
@@ -279,7 +279,7 @@ export const KNOWNSTATE = {
     { part: 'Import of projects', state: 'Built, tried with invented accounts' },
     { part: 'Sign-in, roles and history', state: 'Built, sign-in tried only with a test provider' },
     { part: 'Weekly summary to Slack or Teams', state: 'Built, not yet sent to a real channel' },
-    { part: 'Customize: look, names, states, own fields and layout', state: 'Built, tried with demo projects' },
+    { part: 'Customize: look, names, states, own fields and layout', state: 'Built; can be tried in the online demo' },
     { part: 'Teams, repository documents, changes waiting between branches, tickets per version', state: 'Built, the GitHub parts tried on my own repositories' },
     { part: 'Still true?, ready to release, since your last visit, certificates, calendar file, PDF report, weeks by month, Start here', state: 'Built, tried with demo projects' },
     { part: 'Readiness report of a release; in the online demo, try it on your own repository', state: 'Built, published in the demo' },

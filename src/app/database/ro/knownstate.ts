@@ -269,7 +269,7 @@ export const KNOWNSTATE = {
   roadmap: [
     { part: 'Acasă, Săptămâna aceasta, Proiecte, paginile proiectelor și Medii', state: 'Gata' },
     { part: 'Versiuni, calendar și Ghiduri', state: 'Gata' },
-    { part: 'Căutare, două teme, aspect pentru telefon', state: 'Gata' },
+    { part: 'Căutare, două teme, aspect pentru telefon, câte un card pentru fiecare proiect pe telefon', state: 'Gata' },
     { part: 'Formulare pentru proiecte, versiuni, zile libere, ghiduri și note', state: 'Gata, încercate cu proiecte demo' },
     { part: 'Verificarea linkurilor', state: 'Gata, încercată pe proiectele mele' },
     { part: 'GitHub', state: 'Gata, încercat pe repository-urile mele' },
@@ -277,7 +277,7 @@ export const KNOWNSTATE = {
     { part: 'Importul de proiecte', state: 'Gata, încercat cu conturi inventate' },
     { part: 'Autentificare, roluri și istoric', state: 'Gata, autentificarea încercată doar cu un furnizor de test' },
     { part: 'Rezumat săptămânal pe Slack sau Teams', state: 'Gata, încă netrimis pe un canal real' },
-    { part: 'Personalizare: aspect, nume, stări, câmpuri proprii și așezare', state: 'Gata, încercată cu proiecte demo' },
+    { part: 'Personalizare: aspect, nume, stări, câmpuri proprii și așezare', state: 'Gata; se poate încerca în demo-ul online' },
     { part: 'Echipe, documentele din repository, schimbări care așteaptă între branch-uri, tichete pe versiune', state: 'Gata, partea de GitHub încercată pe repository-urile mele' },
     { part: 'Mai e adevărat?, gata de lansare, de la ultima vizită, certificate, fișier de calendar, raport PDF, săptămâni pe luni, Start here', state: 'Gata, încercat cu proiecte demo' },
     { part: 'Raportul de pregătire a unei versiuni; în demo-ul online, încercarea pe propriul repository', state: 'Gata, publicat în demo' },
