@@ -9,8 +9,9 @@ export const KNOWNSTATE = {
     'Un panou de stare pentru oricine se ocupă de multe proiecte cu lansări care se suprapun. Folosesc ideea pentru proiectele mele personale și a devenit și un instrument intern de companie.',
   demo: {
     url: 'https://knownstate-demo.madalinaeleonora-gheorghe.workers.dev/',
-    label: 'Deschide demo-ul live',
-    note: 'Proiecte inventate și tichetele mele de test, doar de citit. Îl poți încerca și pe un repository public de-al tău de pe GitHub. Nu trebuie instalat nimic.',
+    label: 'Deschide Knownstate',
+    note: 'Pagina lui de prezentare, cu demo-ul la un clic distanță. Proiecte inventate și tichetele mele de test, doar de citit. Îl poți încerca și pe un repository public de-al tău de pe GitHub. Nu trebuie instalat nimic.',
+    direct: { url: 'https://knownstate-demo.madalinaeleonora-gheorghe.workers.dev/week', label: 'Direct la demo' },
   },
   problem: [
     'Ideea a apărut când lucram la 18 proiecte în același timp, fiecare cu mediile, panoul Jira și dezvoltatorii lui, și toate cu versiuni de pregătit. Unele erau deja live, altele se migrau din alte surse, iar altele porneau de la zero, fără măcar un mediu.',
@@ -85,7 +86,7 @@ export const KNOWNSTATE = {
   ],
   personal: [
     'Versiunea personală este o aplicație nouă, construită de la zero. Păstrează esența ideii: proiecte, medii, cod, tichete, versiuni și ghiduri. Rulează pe calculatorul meu și o pregătesc astfel încât o companie să își poată instala propria copie. Primele companii la care mă gândesc sunt agențiile de software, care duc multe proiecte de client în același timp.',
-    'Capturile de ecran sunt din modul demo, cu proiecte inventate și verificări simulate. Interfața este în engleză. Același demo e online, doar de citit, la linkul din partea de sus a paginii. Se deschide pe This week, iar acolo poți scrie un repository public de-al tău de pe GitHub ca să-l vezi ca proiect.',
+    'Capturile de ecran sunt din modul demo, cu proiecte inventate și verificări simulate. Interfața este în engleză. Același demo e online, doar de citit, la linkul din partea de sus a paginii. Adresa deschide o pagină de prezentare pentru tech leads și delivery managers, în engleză sau română; demo-ul propriu-zis începe pe This week, iar acolo poți scrie un repository public de-al tău de pe GitHub ca să-l vezi ca proiect.',
   ],
   hero: {
     image: 'knownstate/home.webp',
@@ -93,6 +94,11 @@ export const KNOWNSTATE = {
     caption: 'Pagina principală din versiunea personală, cu proiecte inventate',
   },
   screens: [
+    {
+      image: 'knownstate/landing.webp',
+      alt: 'Pagina de prezentare: titlul Know where every project stands, without asking anyone, butoane pentru demo și pentru încercarea pe un repository, și raportul de pregătire al unei versiuni',
+      caption: 'Pagina de prezentare de la adresa demo-ului: ce face Knownstate și pentru cine, clipul de 60 de secunde și demo-ul la un clic distanță, în engleză sau română.',
+    },
     {
       image: 'knownstate/week.webp',
       alt: 'Săptămâna aceasta: ce are nevoie de ajutor, probleme cunoscute, ce s-a rezolvat, probleme noi, schimbări de stadiu, tichete terminate și următoarele date',
@@ -275,6 +281,7 @@ export const KNOWNSTATE = {
     { part: 'Echipe, documentele din repository, schimbări care așteaptă între branch-uri, tichete pe versiune', state: 'Gata, partea de GitHub încercată pe repository-urile mele' },
     { part: 'Mai e adevărat?, gata de lansare, de la ultima vizită, certificate, fișier de calendar, raport PDF, săptămâni pe luni, Start here', state: 'Gata, încercat cu proiecte demo' },
     { part: 'Raportul de pregătire a unei versiuni; în demo-ul online, încercarea pe propriul repository', state: 'Gata, publicat în demo' },
+    { part: 'Pagina de prezentare de la adresa demo-ului, în engleză și română', state: 'Gata și publicată' },
     { part: 'Container pe care o companie îl poate instala', state: 'Scris, încă neconstruit și neinstalat' },
     { part: 'Mai multe conturi Jira și GitHub, câte unul pentru fiecare client; linkuri pentru clienți; prima configurare', state: 'Gata, încercate cu un server de test' },
   ],

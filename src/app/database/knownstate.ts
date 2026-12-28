@@ -10,8 +10,9 @@ export const KNOWNSTATE = {
     'A status hub for anyone who manages many projects with overlapping releases. I use the idea for my personal projects, and it has also been turned into an internal company tool.',
   demo: {
     url: 'https://knownstate-demo.madalinaeleonora-gheorghe.workers.dev/',
-    label: 'Open the live demo',
-    note: 'Invented projects and my own test tickets, read only. You can also try it on a public GitHub repository of yours. Nothing to install.',
+    label: 'Open Knownstate',
+    note: 'Its product page, with the demo one click away. Invented projects and my own test tickets, read only. You can also try it on a public GitHub repository of yours. Nothing to install.',
+    direct: { url: 'https://knownstate-demo.madalinaeleonora-gheorghe.workers.dev/week', label: 'Straight to the demo' },
   },
   problem: [
     'The idea started when I was working on 18 projects at the same time, each with its own environments, Jira board and developers, and all of them with releases to prepare. Some were already live, some were being migrated from other sources, and some were starting from zero, without even an environment.',
@@ -86,7 +87,7 @@ export const KNOWNSTATE = {
   ],
   personal: [
     'The personal version is a new app, built from scratch. It keeps the core of the idea: projects, environments, code, tickets, releases and guides. It runs on my computer, and I am preparing it so that a company can install its own copy. The first companies I have in mind are software agencies, which run many client projects at once.',
-    'The screenshots come from its demo mode, with invented projects and simulated checks. The same demo is online, read only, at the link at the top of this page. It opens on This week, and you can type a public GitHub repository of your own to see it as a project.',
+    'The screenshots come from its demo mode, with invented projects and simulated checks. The same demo is online, read only, at the link at the top of this page. That address opens on a product page for tech leads and delivery managers, in English or Romanian; the demo itself starts on This week, and you can type a public GitHub repository of your own to see it as a project.',
   ],
   hero: {
     image: 'knownstate/home.webp',
@@ -94,6 +95,11 @@ export const KNOWNSTATE = {
     caption: 'Home in the personal version, with invented projects',
   },
   screens: [
+    {
+      image: 'knownstate/landing.webp',
+      alt: 'The product page: the title Know where every project stands, without asking anyone, buttons for the demo and for trying it on a repository, and the readiness report of a release',
+      caption: 'The product page at the address of the demo: what Knownstate does and for whom, the 60-second clip and the demo one click away, in English or Romanian.',
+    },
     {
       image: 'knownstate/week.webp',
       alt: 'This week: what needs help, known issues, what was solved, new problems, status changes, finished tickets and the next dates',
@@ -277,6 +283,7 @@ export const KNOWNSTATE = {
     { part: 'Teams, repository documents, changes waiting between branches, tickets per version', state: 'Built, the GitHub parts tried on my own repositories' },
     { part: 'Still true?, ready to release, since your last visit, certificates, calendar file, PDF report, weeks by month, Start here', state: 'Built, tried with demo projects' },
     { part: 'Readiness report of a release; in the online demo, try it on your own repository', state: 'Built, published in the demo' },
+    { part: 'Product page at the address of the demo, in English and Romanian', state: 'Built and published' },
     { part: 'Container that a company can install', state: 'Written, not yet built or installed' },
     { part: 'Several Jira and GitHub accounts, one per client; client links; first setup', state: 'Built, tried against a test server' },
   ],
