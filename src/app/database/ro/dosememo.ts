@@ -146,7 +146,7 @@ export const DOSEMEMO = {
         ],
         features: [
           { title: 'Stoc care se numără singur', text: 'Fiecare doză se scade, iar anularea o pune la loc. Ai scăpat o pastilă? Scrii câte sunt de fapt în cutie.' },
-          { title: 'Se termină în jur de…', text: 'Zilele rămase și o dată pentru fiecare medicament, cu o notificare când stocul scade.' },
+          { title: 'Se termină în jur de…', text: 'Data la care se termină fiecare medicament, plus zilele rămase la cele zilnice, cu o notificare când stocul scade.' },
           { title: 'Rețete și expirare', text: 'Ții mai multe cutii, fiecare cu data ei de expirare: prima folosită e cea care expiră prima. Urmărești ridicările de pe rețetă și vezi când o cutie sau o rețetă se termină prea devreme.' },
         ],
       },

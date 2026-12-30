@@ -151,7 +151,7 @@ export const DOSEMEMO = {
         ],
         features: [
           { title: "Stock that counts itself", text: "Every dose is subtracted and undo puts it back. Dropped a pill? Type what is really in the box." },
-          { title: "Runs out around…", text: "Days left and a date for each medication, with a notification when the count gets low." },
+          { title: "Runs out around…", text: "The date each medication runs out, plus days left for daily ones, with a notification when the count gets low." },
           { title: "Refills and expiry", text: "Keep several boxes, each with its own expiry date: the one that expires first is used first. Track refills, and see when a box or prescription ends too soon." },
         ],
       },
